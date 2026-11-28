@@ -33,11 +33,13 @@
   const categoryOf = animal => animal.category || 'dinosaur';
   function matchesCategory(animal, category) {
     return !category || category === 'all' || categoryOf(animal) === category
-      || (category === 'bird' && animal.taxonomy?.includes('Avialae'));
+      || (category === 'bird' && animal.taxonomy?.includes('Avialae'))
+      || (category === 'marine-reptile' && animal.taxonomy?.includes('Mesosauridae'));
   }
   function categoryLabel(animal) {
     if (categoryOf(animal) === 'dinosaur' && matchesCategory(animal, 'bird')) return 'Dinosaurus · raný pták';
     if (categoryOf(animal) === 'early-tetrapod' && animal.taxonomy?.includes('Amphibia')) return 'Obojživelník';
+    if (categoryOf(animal) === 'other-reptile' && animal.taxonomy?.includes('Mesosauridae')) return 'Vodní plaz';
     return CATEGORY_LABELS[categoryOf(animal)];
   }
   function atlasImageClass(animal) {

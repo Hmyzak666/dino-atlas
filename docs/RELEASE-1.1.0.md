@@ -1,6 +1,6 @@
 # Dino Atlas 1.1.0 — souhrn novinek
 
-**28. 11. 2026.** Pracovní větev `feature/paleozoic-1.0.0` obsahuje **286 zvířat a 286 ilustrací** pro verzi 1.1.0 (1010014). Deset nových karet se otevírá v deseti dříve prázdných kombinacích období a skupiny.
+**28. 11. 2026.** Pracovní větev `feature/paleozoic-1.0.0` obsahuje **287 zvířat a 287 ilustrací** pro verzi 1.1.0 (1010015). V dosud prázdných filtrech pro čtvrtohorní rané strunatce a permské mořské plazy přibyla po jedné položce.
 
 ## Nový obsah
 
@@ -23,8 +23,11 @@
 | 12 | Haikouichthys, Archaeothyris, Lystrosaurus, Proganochelys, Rugosodon, Beelzebufo, Simosuchus, Knightia, Purussaurus, štika z Nogaisku | 266 |
 | 13 | Karaurus, Opisthiamimus, Kayentatherium, Fossiomanus, Thaumastosaurus, velemlok Scheuchzerův, leiopelma z Waitoma, Palaeophis, Pacifichelys, Promissum | 276 |
 | 14 | Panderodus, Palmatolepis, Lochriea, Khmeria, Toscanisoma, Didemnum cassianum, Didemnoides moreti, Cystodytes, Bonetia acuta, kožatka velká | 286 |
+| 15 | Micrascidites pauciradiatus | 287 |
 
 Nové ilustrace vycházejí z již vybraných souborů, ve formátu WebP 1536 × 1024. Nové české karty mají základní údaje, poznávací znaky, šest tematických částí a zdroje. Zapojují se do stávajícího hledání, oblíbených, čtení a kvízu.
+
+V dávce 15 přibyla sumka známá podle vápenitých jehlic typu *Micrascidites pauciradiatus* z pozdního pleistocénu Rudého moře. Jedna ilustrace ukazuje čtyři mohutné paprsky ve zvětšení. Dosavadní karta rodu Mesosaurus je nově přístupná také z filtru pro mořské plazy, protože obýval slané vnitrozemské moře. [Ilustrace patnácté dávky](fauna-batch15.json).
 
 Dávka 14 doplňuje do skupiny raných strunatců po jednom zástupci pro každé období od siluru po neogén. U koloniálních sumek karty rozlišují dochované jehlice či destičky a předpokládaný vzhled živé kolonie. Australské nálezy rodu Cystodytes jsou vedené na úrovni rodu. U permské Khmerie je vyznačené nejisté zařazení. Kožatku velkou ve čtvrtohorách dokládají pravěké nálezy z Ománu. [Ilustrace čtrnácté dávky](fauna-batch14.json).
 
@@ -48,6 +51,10 @@ V dávce 9 pochází třicet obrázků z vybraných sad WebP a prvních deset z 
 - Rozpětí křídel u Argentavise a Pelagornise; rozměry konkrétních rekonstrukcí jsou označené jako odhady. Chybějící podklady se nenahrazují vymyšlenými čísly.
 
 Čtyři starší karty mají novou ilustraci. Jde o rody Baryonyx, Corythosaurus, Lambeosaurus a Euoplocephalus. U dalších šesti souhlasil vybraný soubor s dosavadní ilustrací. [Všech 23 vybraných souborů](dinosaur-batch08.json).
+
+## Kontroly zdrojů 1010015
+
+Mobilní prohlížeč otevřel Micrascidites po výběru čtvrtohor, skupiny raných strunatců, potravy a vědeckého jména. Ilustrace se načetla v rozlišení 1536 × 1024. Oba permské filtry otevřely stejnou kartu Mesosaura. Kontrola potvrdila zachování 286 starších záznamů a přítomnost všech 287 ilustrací.
 
 ## Kontroly zdrojů 1010014
 

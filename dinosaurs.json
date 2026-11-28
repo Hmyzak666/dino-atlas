@@ -3708,6 +3708,11 @@
       "title": "NOAA Fisheries · kožatka velká, stavba těla, rozměry a způsob života",
       "shortTitle": "NOAA Fisheries · kožatka velká, stavba těla, rozměry a způsob života",
       "url": "https://www.fisheries.noaa.gov/species/leatherback-turtle"
+    },
+    "fauna15-diversity": {
+      "title": "Shenkar a Swalla · rozmanitost sumek a dochování jehlic",
+      "shortTitle": "Shenkar a Swalla · rozmanitost sumek a dochování jehlic",
+      "url": "https://doi.org/10.1371/journal.pone.0020657"
     }
   },
   "dinosaurs": [
@@ -78674,6 +78679,247 @@
                   "sourceIds": [
                     "fauna14-oman",
                     "fauna14-noaa"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "micrascidites-pauciradiatus",
+      "scientificName": "Micrascidites pauciradiatus",
+      "taxonRank": "species",
+      "category": "early-chordate",
+      "period": "quaternary",
+      "diet": "suspension-feeder",
+      "group": "Micrascidites",
+      "taxonomy": [
+        "Chordata",
+        "Tunicata",
+        "Ascidiacea",
+        "Didemnidae"
+      ],
+      "aliases": [
+        "sumka z Rudého moře",
+        "čtvrtohorní sumka s několika paprsky"
+      ],
+      "reviewedAt": "2026-11-28",
+      "quizEnabled": true,
+      "image": {
+        "src": "images/micrascidites-pauciradiatus.webp",
+        "alt": {
+          "cs": "Zvětšená vápenitá jehlice sumky připomíná prostorovou hvězdičku s několika krátkými kosočtverečnými paprsky."
+        },
+        "status": "working-reconstruction",
+        "facing": "none",
+        "note": {
+          "cs": "Ilustrace ukazuje rekonstrukci jehlice pod mikroskopem. Počet a proporce paprsků vycházejí z nálezu. Okolní měkká tkáň se u typového exempláře nezachovala."
+        },
+        "sourceIds": [
+          "fauna14-spic"
+        ]
+      },
+      "facts": [
+        {
+          "label": {
+            "cs": "Období a stáří"
+          },
+          "value": {
+            "cs": "Čtvrtohory, pozdní pleistocén"
+          },
+          "confidence": "evidence",
+          "sourceIds": [
+            "fauna14-spic"
+          ]
+        },
+        {
+          "label": {
+            "cs": "Oblast nálezů"
+          },
+          "value": {
+            "cs": "Rudé moře, hlubokomořský vrt 229A"
+          },
+          "confidence": "evidence",
+          "sourceIds": [
+            "fauna14-spic"
+          ]
+        },
+        {
+          "label": {
+            "cs": "Délka nebo rozměry"
+          },
+          "value": {
+            "cs": "Typová vápenitá jehlice má průměr 21,5 μm. Rozměry celé sumky z ní nezjistíme."
+          },
+          "confidence": "evidence",
+          "sourceIds": [
+            "fauna14-spic"
+          ]
+        },
+        {
+          "label": {
+            "cs": "Hmotnost"
+          },
+          "value": {
+            "cs": "Hmotnost živého živočicha ani jeho kolonie není doložená."
+          },
+          "confidence": "unknown",
+          "sourceIds": [
+            "fauna14-spic",
+            "fauna15-diversity"
+          ]
+        },
+        {
+          "label": {
+            "cs": "Potrava"
+          },
+          "value": {
+            "cs": "Podle žijících příbuzných z čeledi Didemnidae pravděpodobně filtroval drobné částice z vody."
+          },
+          "confidence": "estimate",
+          "sourceIds": [
+            "fauna14-spic",
+            "fauna14-feed"
+          ]
+        }
+      ],
+      "translations": {
+        "cs": {
+          "displayName": "Micrascidites pauciradiatus",
+          "ageLabel": "Čtvrtohory, pozdní pleistocén",
+          "location": "Rudé moře, hlubokomořský vrt 229A",
+          "groupLabel": "Koloniální sumky známé podle jehlic",
+          "cardSummary": "Pod jménem Micrascidites pauciradiatus rozlišují paleontologové drobné vápenité jehlice sumek. V usazeninách z doby ledové v Rudém moři se zachovaly jako prostorové hvězdičky se třemi až pěti mohutnými paprsky.",
+          "summary": "Pod jménem Micrascidites pauciradiatus rozlišují paleontologové drobné vápenité jehlice sumek. V usazeninách z doby ledové v Rudém moři se zachovaly jako prostorové hvězdičky se třemi až pěti mohutnými paprsky. Jméno popisuje tvar mikrofosilie. Z něj samotného celý vzhled živočicha nevyčteme.",
+          "quizHint": "Každá jehlice má tři až pět širokých paprsků.",
+          "recognition": [
+            {
+              "text": {
+                "cs": "Každá jehlice má tři až pět širokých paprsků."
+              },
+              "confidence": "evidence",
+              "sourceIds": [
+                "fauna14-spic"
+              ]
+            },
+            {
+              "text": {
+                "cs": "Paprsky mají v podélném pohledu kosočtverečný obrys."
+              },
+              "confidence": "evidence",
+              "sourceIds": [
+                "fauna14-spic"
+              ]
+            },
+            {
+              "text": {
+                "cs": "Každý paprsek má jen krátkou srostlou bázi a mnohem delší volnou část."
+              },
+              "confidence": "evidence",
+              "sourceIds": [
+                "fauna14-spic"
+              ]
+            }
+          ],
+          "quizExplanation": {
+            "text": {
+              "cs": "Každá jehlice má tři až pět širokých paprsků. Paprsky mají v podélném pohledu kosočtverečný obrys."
+            },
+            "confidence": "evidence",
+            "sourceIds": [
+              "fauna14-spic"
+            ]
+          },
+          "sections": [
+            {
+              "id": "vrt",
+              "title": "Odkud pochází vzorek",
+              "claims": [
+                {
+                  "text": {
+                    "cs": "Exemplář, podle kterého byla forma popsána, pochází z druhého jádra vrtu 229A v Rudém moři. Badatelé jej nalezli v pozdně pleistocenních usazeninách."
+                  },
+                  "confidence": "evidence",
+                  "sourceIds": [
+                    "fauna14-spic"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "velikost",
+              "title": "Dvě setiny milimetru",
+              "claims": [
+                {
+                  "text": {
+                    "cs": "Celá typová jehlice měří přibližně dvě setiny milimetru. Nejdelší paprsek dosahuje 11 μm a největší šířka paprsku činí 5 μm."
+                  },
+                  "confidence": "evidence",
+                  "sourceIds": [
+                    "fauna14-spic"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "paprsky",
+              "title": "Jak vzniká obrys hvězdičky",
+              "claims": [
+                {
+                  "text": {
+                    "cs": "Široké paprsky mají krátkou společnou část. U popsané formy je volná část každého paprsku alespoň pětkrát delší než srostlá část."
+                  },
+                  "confidence": "evidence",
+                  "sourceIds": [
+                    "fauna14-spic"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "srovnani",
+              "title": "Příbuzný tvar s více paprsky",
+              "claims": [
+                {
+                  "text": {
+                    "cs": "U formy Micrascidites vulgaris vědci napočítali osm až třicet paprsků. Počet pomáhá rozlišit i jehlice, které mají podobný obrys jednotlivých ramen."
+                  },
+                  "confidence": "evidence",
+                  "sourceIds": [
+                    "fauna14-spic"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "jmeno",
+              "title": "Odkud se vzalo jméno",
+              "claims": [
+                {
+                  "text": {
+                    "cs": "Latinská část pauci odkazuje na malý počet. Rozhodující byly pro autory právě nápadně řídké paprsky."
+                  },
+                  "confidence": "evidence",
+                  "sourceIds": [
+                    "fauna14-spic"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "telo",
+              "title": "Co zbylo ze sumky",
+              "claims": [
+                {
+                  "text": {
+                    "cs": "Dnešní sumky z čeledi Didemnidae mají podobné vápenité útvary v tělním obalu. Právě ty mohou přečkat zánik měkkých částí kolonie."
+                  },
+                  "confidence": "evidence",
+                  "sourceIds": [
+                    "fauna14-spic",
+                    "fauna15-diversity"
                   ]
                 }
               ]

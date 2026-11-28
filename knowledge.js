@@ -342,7 +342,7 @@ window.DINO_KNOWLEDGE = {
     "sections": [
       [
         "Co sem patří",
-        "V moři žily různé větve plazů. Vedle druhohorních ryboještěrů a plesiosaurů tu najdeš i eocenního hada Palaeophis a miocenní mořskou želvu Pacifichelys."
+        "Permský Mesosaurus obýval slané vnitrozemské moře. Ve skupině najdeš také druhohorní ryboještěry a plesiosaury, eocenního hada Palaeophis a mořské želvy."
       ],
       [
         "Typické znaky",
@@ -360,7 +360,8 @@ window.DINO_KNOWLEDGE = {
     "sources": [
       "https://www.nhm.ac.uk/discover/the-triassic-period-the-rise-of-the-dinosaurs.html",
       "https://doi.org/10.4202/app.00442.2017",
-      "https://doi.org/10.3390/jmse9111188"
+      "https://doi.org/10.3390/jmse9111188",
+      "https://doi.org/10.7717/peerj.13866"
     ]
   },
   "arthropod": {
