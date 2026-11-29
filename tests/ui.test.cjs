@@ -77,7 +77,8 @@ async function openAnimal(page,id) {
         const fauna13 = require('../docs/fauna-batch13.json');
         const fauna14 = require('../docs/fauna-batch14.json');
         const fauna15 = require('../docs/fauna-batch15.json');
-        for (const {id} of [...batch.added, ...batch.replacements, ...batch.retained, ...previousFauna.images, ...invertebrates.images, ...fauna13.images, ...fauna14.images, ...fauna15.images]) {
+        const fauna16 = require('../docs/fauna-batch16.json');
+        for (const {id} of [...batch.added, ...batch.replacements, ...batch.retained, ...previousFauna.images, ...invertebrates.images, ...fauna13.images, ...fauna14.images, ...fauna15.images, ...fauna16.images]) {
           // The approved Plumulites image faces left. The atlas shows animals with an unknown diet facing right.
           const transform = id === 'plumulites-bengtsoni' ? 'matrix(-1, 0, 0, 1, 0, 0)' : 'none';
           const card = page.locator('#card-' + id);

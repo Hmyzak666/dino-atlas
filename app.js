@@ -121,7 +121,7 @@
       if (categoryOf(dino) === 'marine-reptile' && (dino.taxonomy.some(group => ['Dinosauria', 'Pterosauria'].includes(group)) || !dino.taxonomy.some(group => ['Mosasauridae', 'Plesiosauria', 'Ichthyosauria', 'Nothosauria', 'Atopodentatidae', 'Palaeophiidae', 'Pan-Chelonioidea'].includes(group)))) throw new Error('Mořský plaz má nesprávné zařazení.');
       if (categoryOf(dino) === 'arthropod' && (!dino.taxonomy.includes('Arthropoda') || dino.taxonomy.some(group => ['Dinosauria', 'Pterosauria', 'Chordata'].includes(group)))) throw new Error('Členovec má nesprávné zařazení.');
       if (categoryOf(dino) === 'mammal' && !dino.taxonomy.includes('Mammalia')) throw new Error('Savec má nesprávné zařazení.');
-      if (categoryOf(dino) === 'bird' && !dino.taxonomy.includes('Aves')) throw new Error('Pták má nesprávné zařazení.');
+      if (categoryOf(dino) === 'bird' && !dino.taxonomy.some(group => ['Avialae', 'Aves'].includes(group))) throw new Error('Pták má nesprávné zařazení.');
       if (dino.speechName) speechNames.set(copy(dino).displayName, dino.speechName);
       const text = copy(dino);
       if (!text.displayName || !text.summary || !text.ageLabel || !text.location || !text.quizHint) throw new Error('Heslu chybí text.');

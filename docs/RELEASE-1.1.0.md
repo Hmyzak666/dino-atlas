@@ -1,6 +1,6 @@
 # Dino Atlas 1.1.0 — souhrn novinek
 
-**28. 11. 2026.** Pracovní větev `feature/paleozoic-1.0.0` obsahuje **287 zvířat a 287 ilustrací** pro verzi 1.1.0 (1010015). V dosud prázdných filtrech pro čtvrtohorní rané strunatce a permské mořské plazy přibyla po jedné položce.
+**29. 11. 2026.** Pracovní větev `feature/paleozoic-1.0.0` obsahuje **296 zvířat a 296 ilustrací** pro verzi 1.1.0 (1010016). V každé z devíti doplněných kombinací období a skupiny jsou nyní dvě zvířata.
 
 ## Nový obsah
 
@@ -24,8 +24,11 @@
 | 13 | Karaurus, Opisthiamimus, Kayentatherium, Fossiomanus, Thaumastosaurus, velemlok Scheuchzerův, leiopelma z Waitoma, Palaeophis, Pacifichelys, Promissum | 276 |
 | 14 | Panderodus, Palmatolepis, Lochriea, Khmeria, Toscanisoma, Didemnum cassianum, Didemnoides moreti, Cystodytes, Bonetia acuta, kožatka velká | 286 |
 | 15 | Micrascidites pauciradiatus | 287 |
+| 16 | Sidneyia, Sacabambaspis, Falcatus, Placerias, Leedsichthys, Baminornis, Didelphodon, Waimanu, Stupendemys | 296 |
 
 Nové ilustrace vycházejí z již vybraných souborů, ve formátu WebP 1536 × 1024. Nové české karty mají základní údaje, poznávací znaky, šest tematických částí a zdroje. Zapojují se do stávajícího hledání, oblíbených, čtení a kvízu.
+
+V dávce 16 získali druhého zástupce členovci v kambriu, ryby v ordoviku a karbonu, synapsidi v triasu, ryby a ptáci v juře, savci v křídě, ptáci v paleogénu a skupina dalších plazů v neogénu. Baminornis doplňuje archeopteryxe ve skupině jurských ptáků. U želvy Stupendemys lze hledat i dříve užívané jméno *Stupendemys geographicus*. [Ilustrace šestnácté dávky](fauna-batch16.json).
 
 V dávce 15 přibyla sumka známá podle vápenitých jehlic typu *Micrascidites pauciradiatus* z pozdního pleistocénu Rudého moře. Jedna ilustrace ukazuje čtyři mohutné paprsky ve zvětšení. Dosavadní karta rodu Mesosaurus je nově přístupná také z filtru pro mořské plazy, protože obýval slané vnitrozemské moře. [Ilustrace patnácté dávky](fauna-batch15.json).
 
@@ -51,6 +54,10 @@ V dávce 9 pochází třicet obrázků z vybraných sad WebP a prvních deset z 
 - Rozpětí křídel u Argentavise a Pelagornise; rozměry konkrétních rekonstrukcí jsou označené jako odhady. Chybějící podklady se nenahrazují vymyšlenými čísly.
 
 Čtyři starší karty mají novou ilustraci. Jde o rody Baryonyx, Corythosaurus, Lambeosaurus a Euoplocephalus. U dalších šesti souhlasil vybraný soubor s dosavadní ilustrací. [Všech 23 vybraných souborů](dinosaur-batch08.json).
+
+## Kontroly zdrojů 1010016
+
+Na mobilním zobrazení měla každá z devíti doplněných kombinací období a skupiny dvě karty. Po výběru potravy a zadání vědeckého jména se u všech devíti zvířat otevřel správný detail s ilustrací 1536 × 1024. Testy ověřily vyhledání podle dalších názvů, výběr oblíbených, účast v kvízu, všech 287 dřívějších záznamů i kontrolní součty nových obrázků. Kontrola podkladů pro Android potvrdila 296 karet a 296 ilustrací.
 
 ## Kontroly zdrojů 1010015
 
