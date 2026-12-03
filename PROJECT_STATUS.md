@@ -1,4 +1,4 @@
-> **29. 11. 2026 · Dino Atlas 1.1.0 (1010016)** obsahuje 296 zvířat a 296 ilustrací. Devět skupin s jedinou kartou má nyní ve svém období dva zástupce. Mezi jurskými ptáky jsou Archaeopteryx a Baminornis. [Přehled zvířat](docs/RELEASE-1.1.0.md)
+> **29. 11. 2026 · Dino Atlas 1.1.0 (1010017)** obsahuje 306 zvířat a 306 ilustrací. Jurského ocasatého obojživelníka rodu Karaurus doplňuje pulec rodu Notobatrachus a mezi křídovými rybami přibyl Enchodus. Druhého zástupce získalo také osm dalších skupin ve svém období. [Přehled zvířat](docs/RELEASE-1.1.0.md)
 
 > **27. 11. 2026 · Dino Atlas 1.1.0 (1010010)** obsahuje 246 zvířat a 246 ilustrací. Přibyli tři dinosauři a sedm bezobratlých. [Přehled druhů](docs/RELEASE-1.1.0.md)
 

@@ -3838,6 +3838,136 @@
       "title": "Čínská akademie věd – ramena, pánev a ruka rodu Baminornis",
       "shortTitle": "Čínská akademie věd – ramena, pánev a ruka rodu Baminornis",
       "url": "https://english.cas.ac.cn/research/highlight/palaeontology/202505/t20250513_1043587.shtml"
+    },
+    "fauna17-tad": {
+      "title": "Chuliverová a kol. – jurský pulec a vývoj žab",
+      "shortTitle": "Chuliverová a kol. – jurský pulec a vývoj žab",
+      "url": "https://doi.org/10.1038/s41586-024-08055-y"
+    },
+    "fauna17-tadsize": {
+      "title": "Science News – obří pulec z Patagonie",
+      "shortTitle": "Science News – obří pulec z Patagonie",
+      "url": "https://www.sciencenews.org/article/oldest-known-tadpole-fossil-big-baby"
+    },
+    "fauna17-ench": {
+      "title": "Shimada a Fielitz – soupis ryb z kansaských křídových usazenin",
+      "shortTitle": "Shimada a Fielitz – soupis ryb z kansaských křídových usazenin",
+      "url": "https://www.academia.edu/70620060/Annotated_checklist_of_fossil_fishes_from_the_Smoky_Hill_Chalk_of_the_Niobrara_Chalk_Upper_Cretaceous_in_Kansas"
+    },
+    "fauna17-teeth": {
+      "title": "Mike Everhart – čelisti a zuby ryb z kansaského moře",
+      "shortTitle": "Mike Everhart – čelisti a zuby ryb z kansaského moře",
+      "url": "https://oceansofkansas.com/FieldGuide2.html"
+    },
+    "fauna17-chalk": {
+      "title": "Kansas Geological Survey – usazování vápnitého bahna v křídovém moři",
+      "shortTitle": "Kansas Geological Survey – usazování vápnitého bahna v křídovém moři",
+      "url": "https://journals.ku.edu/kgsbulletin/article/view/20513"
+    },
+    "fauna17-eld": {
+      "title": "Paleontological Research Institution – trilobiti ze západní části státu New York",
+      "shortTitle": "Paleontological Research Institution – trilobiti ze západní části státu New York",
+      "url": "https://www.digitalatlasofancientlife.org/vc/devonian/"
+    },
+    "fauna17-eyes": {
+      "title": "Euan Clarkson a kol. – stavba očí trilobitů",
+      "shortTitle": "Euan Clarkson a kol. – stavba očí trilobitů",
+      "url": "https://doi.org/10.1016/j.asd.2006.08.002"
+    },
+    "fauna17-roll": {
+      "title": "Pennsylvania Geological Survey – příběh státní fosilie",
+      "shortTitle": "Pennsylvania Geological Survey – příběh státní fosilie",
+      "url": "https://elibrary.dcnr.pa.gov/PDFProvider.ashx?action=PDFStream&chksum=&docID=1752420&docName=ag_v43no2&nativeExt=pdf&revision=0"
+    },
+    "fauna17-ery": {
+      "title": "Museum of Evolution – Eryops megacephalus",
+      "shortTitle": "Museum of Evolution – Eryops megacephalus",
+      "url": "https://www.museumofevolution.com/the-permian-period/eryops-megacephalus"
+    },
+    "fauna17-limbs": {
+      "title": "Journal of Paleontology – stavba končetin rodu Eryops",
+      "shortTitle": "Journal of Paleontology – stavba končetin rodu Eryops",
+      "url": "https://www.cambridge.org/core/journals/journal-of-paleontology/article/abs/appendicular-skeleton-of-eryops-megacephalus-cope-1877-temnospondyli-eryopoidea-from-the-lower-permian-of-north-america/46D1B3CE17FEA308DE599085B806B476"
+    },
+    "fauna17-hyp": {
+      "title": "Michael Benton – stavba těla a skus plazů rodu Hyperodapedon z Elginu",
+      "shortTitle": "Michael Benton – stavba těla a skus plazů rodu Hyperodapedon z Elginu",
+      "url": "https://doi.org/10.1098/rstb.1983.0079"
+    },
+    "fauna17-elgin": {
+      "title": "Geological Conservation Review – triasová naleziště ve Velké Británii",
+      "shortTitle": "Geological Conservation Review – triasová naleziště ve Velké Británii",
+      "url": "https://data.jncc.gov.uk/data/574eac76-683c-47c6-a1de-b22439031f4c/gcr-v10-fossil-reptiles-of-great-britain-c4.pdf"
+    },
+    "fauna17-frut": {
+      "title": "Luo a Wible – popis jurského hrabavého savce",
+      "shortTitle": "Luo a Wible – popis jurského hrabavého savce",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15802602/"
+    },
+    "fauna17-fruita": {
+      "title": "Carnegie Museum of Natural History – nález u města Fruita",
+      "shortTitle": "Carnegie Museum of Natural History – nález u města Fruita",
+      "url": "https://carnegiemuseums.org/archive_article/tales-from-the-supporting-cast-winter-2007/"
+    },
+    "fauna17-peg": {
+      "title": "Science News – stavba zubů rodu Fruitafossor",
+      "shortTitle": "Science News – stavba zubů rodu Fruitafossor",
+      "url": "https://www.sciencenews.org/article/early-mammal-had-newfangled-fangs"
+    },
+    "fauna17-mass": {
+      "title": "John Foster – odhady hmotnosti savců ze souvrství Morrison",
+      "shortTitle": "John Foster – odhady hmotnosti savců ze souvrství Morrison",
+      "url": "https://www.academia.edu/10168141/Preliminary_body_mass_estimates_for_mammalian_genera_of_the_Morrison_Formation_Upper_Jurassic_North_America_"
+    },
+    "fauna17-prod": {
+      "title": "Rienk de Jong – zkameněliny motýlů a žilnatina jejich křídel",
+      "shortTitle": "Rienk de Jong – zkameněliny motýlů a žilnatina jejich křídel",
+      "url": "https://repository.naturalis.nl/pub/801941/Jong-2017-Fossil-butterflies.pdf"
+    },
+    "fauna17-lake": {
+      "title": "National Park Service – fosilní hmyz z Florissantu",
+      "shortTitle": "National Park Service – fosilní hmyz z Florissantu",
+      "url": "https://www.nps.gov/flfo/planyourvisit/upload/No6_fossil_insect_508_2023-0711.pdf"
+    },
+    "fauna17-hill": {
+      "title": "National Park Service – Charlotte Hillová a popis florissantského motýla",
+      "shortTitle": "National Park Service – Charlotte Hillová a popis florissantského motýla",
+      "url": "https://www.nps.gov/flfo/learn/historyculture/samuel-scudder.htm"
+    },
+    "fauna17-dipid": {
+      "title": "Fossil Lake – tvar těla a ploutví druhu Diplomystus dentatus",
+      "shortTitle": "Fossil Lake – tvar těla a ploutví druhu Diplomystus dentatus",
+      "url": "https://fossillake.org/taxa/diplomystus-dentatus/"
+    },
+    "fauna17-sal": {
+      "title": "Claesonová a kol. – nové nálezy a rekonstrukce chrupu obřího lososa",
+      "shortTitle": "Claesonová a kol. – nové nálezy a rekonstrukce chrupu obřího lososa",
+      "url": "https://doi.org/10.1371/journal.pone.0300252"
+    },
+    "fauna17-salnhm": {
+      "title": "Natural History Museum – proč měl obří losos zuby do stran",
+      "shortTitle": "Natural History Museum – proč měl obří losos zuby do stran",
+      "url": "https://www.nhm.ac.uk/discover/news/2024/april/worlds-largest-ever-salmon-had-tusk-like-teeth.html"
+    },
+    "fauna17-auk": {
+      "title": "Animal Diversity Web – vzhled, hnízdění a způsob života alky velké",
+      "shortTitle": "Animal Diversity Web – vzhled, hnízdění a způsob života alky velké",
+      "url": "https://animaldiversity.org/accounts/Pinguinus_impennis/"
+    },
+    "fauna17-aukbone": {
+      "title": "International Journal of Osteoarchaeology – kosti alky velké a její výskyt v Norsku",
+      "shortTitle": "International Journal of Osteoarchaeology – kosti alky velké a její výskyt v Norsku",
+      "url": "https://doi.org/10.1002/oa.3161"
+    },
+    "fauna17-aukmass": {
+      "title": "Montgomerie a Birkhead – odhad hmotnosti alky velké",
+      "shortTitle": "Montgomerie a Birkhead – odhad hmotnosti alky velké",
+      "url": "https://doi.org/10.1111/ibi.13350"
+    },
+    "fauna17-aukfood": {
+      "title": "Smithsonian Institution – potrava alky velké na ostrově Funk Island",
+      "shortTitle": "Smithsonian Institution – potrava alky velké na ostrově Funk Island",
+      "url": "https://repository.si.edu/bitstream/handle/10088/6543/VZ_99_Great_Auk_diet.pdf"
     }
   },
   "dinosaurs": [
@@ -81312,6 +81442,2519 @@
                   "sourceIds": [
                     "fauna16-stup",
                     "fauna16-skull"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "notobatrachus-degiustoi",
+      "scientificName": "Notobatrachus degiustoi",
+      "taxonRank": "species",
+      "category": "early-tetrapod",
+      "period": "jurassic",
+      "diet": "suspension-feeder",
+      "group": "Notobatrachus",
+      "taxonomy": [
+        "Chordata",
+        "Vertebrata",
+        "Tetrapoda",
+        "Amphibia",
+        "Salientia"
+      ],
+      "aliases": [
+        "jurský pulec",
+        "žába z Patagonie"
+      ],
+      "reviewedAt": "2026-11-29",
+      "quizEnabled": true,
+      "image": {
+        "src": "images/notobatrachus-degiustoi.webp",
+        "alt": {
+          "cs": "Pulec s mohutným tělem, dlouhým ocasem a vyvíjejícími se zadními končetinami plave nad dnem tůně."
+        },
+        "status": "working-reconstruction",
+        "facing": "right",
+        "note": {
+          "cs": "Dochoval se začátek ocasu a části kostry i měkkých tkání. Ilustrace doplňuje špičku ocasu a barvu kůže."
+        },
+        "sourceIds": [
+          "fauna17-tad"
+        ]
+      },
+      "facts": [
+        {
+          "label": {
+            "cs": "Období a stáří"
+          },
+          "value": {
+            "cs": "Střední jura, přibližně před 168 až 161 miliony let"
+          },
+          "confidence": "evidence",
+          "sourceIds": [
+            "fauna17-tad"
+          ]
+        },
+        {
+          "label": {
+            "cs": "Oblast nálezů"
+          },
+          "value": {
+            "cs": "Estancia La Matilde v provincii Santa Cruz, argentinská Patagonie"
+          },
+          "confidence": "evidence",
+          "sourceIds": [
+            "fauna17-tad"
+          ]
+        },
+        {
+          "label": {
+            "cs": "Délka nebo rozměry"
+          },
+          "value": {
+            "cs": "Pulec mohl od čenichu po špičku ocasu měřit přibližně 16 cm. Konec ocasu se nedochoval."
+          },
+          "confidence": "estimate",
+          "sourceIds": [
+            "fauna17-tad",
+            "fauna17-tadsize"
+          ]
+        },
+        {
+          "label": {
+            "cs": "Hmotnost"
+          },
+          "value": {
+            "cs": "Otisk zachytil část těla a měkkých tkání. Hmotnost pulce z něj přesně určit nelze."
+          },
+          "confidence": "unknown",
+          "sourceIds": [
+            "fauna17-tad"
+          ]
+        },
+        {
+          "label": {
+            "cs": "Potrava"
+          },
+          "value": {
+            "cs": "Stavba žaberního aparátu ukazuje, že pulec filtroval z vody drobné částice. Údaj o potravě platí pro vyobrazenou larvu."
+          },
+          "confidence": "estimate",
+          "sourceIds": [
+            "fauna17-tad"
+          ]
+        }
+      ],
+      "translations": {
+        "cs": {
+          "displayName": "Notobatrachus",
+          "ageLabel": "Střední jura, přibližně před 168 až 161 miliony let",
+          "location": "Estancia La Matilde v provincii Santa Cruz, argentinská Patagonie",
+          "groupLabel": "Žáby a jejich raní příbuzní",
+          "cardSummary": "Už před více než 160 miliony let plavali v patagonských tůních pulci. U jednoho z nich se zachovaly i části aparátu, kterým filtroval potravu z vody.",
+          "summary": "Už před více než 160 miliony let plavali v patagonských tůních pulci. U jednoho z nich se zachovaly i části aparátu, kterým filtroval potravu z vody. Na téže lokalitě vědci znají stovky koster dospělců. Podrobnosti na obratlích jim pomohly přiřadit pulce ke stejnému druhu.",
+          "quizHint": "Za širokým tělem vybíhal svalnatý ocas. Ve zkamenělině lze rozeznat jeho přední část.",
+          "recognition": [
+            {
+              "text": {
+                "cs": "Za širokým tělem vybíhal svalnatý ocas. Ve zkamenělině lze rozeznat jeho přední část."
+              },
+              "confidence": "evidence",
+              "sourceIds": [
+                "fauna17-tad"
+              ]
+            },
+            {
+              "text": {
+                "cs": "U nalezeného pulce už byly vyvinuté zadní končetiny."
+              },
+              "confidence": "evidence",
+              "sourceIds": [
+                "fauna17-tad"
+              ]
+            },
+            {
+              "text": {
+                "cs": "V oblasti hrdla se zachovala jemná kostra podpírající žábry."
+              },
+              "confidence": "evidence",
+              "sourceIds": [
+                "fauna17-tad"
+              ]
+            }
+          ],
+          "quizExplanation": {
+            "text": {
+              "cs": "Za širokým tělem vybíhal svalnatý ocas. Ve zkamenělině lze rozeznat jeho přední část. U nalezeného pulce už byly vyvinuté zadní končetiny."
+            },
+            "confidence": "evidence",
+            "sourceIds": [
+              "fauna17-tad"
+            ]
+          },
+          "sections": [
+            {
+              "id": "promena",
+              "title": "Před proměnou v žábu",
+              "claims": [
+                {
+                  "text": {
+                    "cs": "Stav kostry končetin a lebky odpovídá pozdnímu stadiu pulce. Před proměnou v dospělce měl pořád dlouhý ocas."
+                  },
+                  "confidence": "evidence",
+                  "sourceIds": [
+                    "fauna17-tad"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "potrava",
+              "title": "Jak se hledá jídelníček v kameni",
+              "claims": [
+                {
+                  "text": {
+                    "cs": "Podpěry žaberního aparátu připomínají výbavu dnešních pulců, kteří z vody zachycují drobné částečky. Právě z tohoto srovnání vědci odvodili způsob krmení."
+                  },
+                  "confidence": "estimate",
+                  "sourceIds": [
+                    "fauna17-tad"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "rozmery",
+              "title": "Kam zmizel konec ocasu",
+              "claims": [
+                {
+                  "text": {
+                    "cs": "Na kameni lze změřit tělo, zadní část ocasu ale chybí. Celkovou délku badatelé odvodili srovnáním poměrů těla u dnešních pulců."
+                  },
+                  "confidence": "evidence",
+                  "sourceIds": [
+                    "fauna17-tad",
+                    "fauna17-tadsize"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "lokalita",
+              "title": "Tůně na patagonské pláni",
+              "claims": [
+                {
+                  "text": {
+                    "cs": "Vrstvy u Estancia La Matilde vznikaly v krajině s dočasnými vodními plochami. V takovém prostředí probíhala vodní část životního cyklu."
+                  },
+                  "confidence": "estimate",
+                  "sourceIds": [
+                    "fauna17-tad"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "dospeli",
+              "title": "Jak přiřadit mládě k dospělci",
+              "claims": [
+                {
+                  "text": {
+                    "cs": "Ve stejných vrstvách ležely kostry dospělých jedinců. Se zárodkem žabí kostry v pulci mají společné uspořádání obratlů a žeber."
+                  },
+                  "confidence": "evidence",
+                  "sourceIds": [
+                    "fauna17-tad"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "otisk",
+              "title": "Co ukrývá pískovec",
+              "claims": [
+                {
+                  "text": {
+                    "cs": "Zkamenělina označená MPM-PV 23540 odhaluje zvíře při pohledu shora. Vedle kostí zaznamenal sediment i obrysy některých měkkých tkání."
+                  },
+                  "confidence": "evidence",
+                  "sourceIds": [
+                    "fauna17-tad"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "comparison": {
+        "kind": "length",
+        "valueM": 0.16,
+        "confidence": "estimate",
+        "sourceIds": [
+          "fauna17-tad",
+          "fauna17-tadsize"
+        ],
+        "note": {
+          "cs": "Odhad celkové délky nalezeného pulce včetně chybějícího konce ocasu."
+        }
+      }
+    },
+    {
+      "id": "enchodus-petrosus",
+      "scientificName": "Enchodus petrosus",
+      "taxonRank": "species",
+      "category": "fish",
+      "period": "cretaceous",
+      "diet": "carnivore",
+      "group": "Enchodus",
+      "taxonomy": [
+        "Chordata",
+        "Vertebrata",
+        "Actinopterygii",
+        "Aulopiformes",
+        "Enchodontidae"
+      ],
+      "aliases": [
+        "ryba se šavlovitými zuby"
+      ],
+      "reviewedAt": "2026-11-29",
+      "quizEnabled": true,
+      "image": {
+        "src": "images/enchodus-petrosus.webp",
+        "alt": {
+          "cs": "Štíhlá ryba s pootevřenými čelistmi a nápadnými předními zuby plave nad světlým mořským dnem."
+        },
+        "status": "working-reconstruction",
+        "facing": "left",
+        "note": {
+          "cs": "Uspořádání zubů zachycují kansaské zkameněliny. Barevnost boků a okolí vychází z výtvarné rekonstrukce."
+        },
+        "sourceIds": [
+          "fauna17-teeth",
+          "fauna17-ench"
+        ]
+      },
+      "facts": [
+        {
+          "label": {
+            "cs": "Období a stáří"
+          },
+          "value": {
+            "cs": "Pozdní křída, doba ukládání vrstev Smoky Hill Chalk"
+          },
+          "confidence": "evidence",
+          "sourceIds": [
+            "fauna17-ench",
+            "fauna17-chalk"
+          ]
+        },
+        {
+          "label": {
+            "cs": "Oblast nálezů"
+          },
+          "value": {
+            "cs": "Západní Kansas v USA, souvrství Niobrara"
+          },
+          "confidence": "evidence",
+          "sourceIds": [
+            "fauna17-ench",
+            "fauna17-chalk"
+          ]
+        },
+        {
+          "label": {
+            "cs": "Délka nebo rozměry"
+          },
+          "value": {
+            "cs": "Podle neobvykle velkých čelistí z Kansasu mohl jejich majitel měřit přibližně 1,2 až 1,5 m."
+          },
+          "confidence": "estimate",
+          "sourceIds": [
+            "fauna17-teeth"
+          ]
+        },
+        {
+          "label": {
+            "cs": "Hmotnost"
+          },
+          "value": {
+            "cs": "Z popsaného chrupu nelze spolehlivě určit hmotnost živé ryby."
+          },
+          "confidence": "unknown",
+          "sourceIds": [
+            "fauna17-ench",
+            "fauna17-teeth"
+          ]
+        },
+        {
+          "label": {
+            "cs": "Potrava"
+          },
+          "value": {
+            "cs": "Dlouhé špičaté zuby se hodily k zachycení kořisti. Její přesné složení u tohoto jedince neznáme."
+          },
+          "confidence": "estimate",
+          "sourceIds": [
+            "fauna17-teeth"
+          ]
+        }
+      ],
+      "translations": {
+        "cs": {
+          "displayName": "Enchodus",
+          "ageLabel": "Pozdní křída, doba ukládání vrstev Smoky Hill Chalk",
+          "location": "Západní Kansas v USA, souvrství Niobrara",
+          "groupLabel": "Paprskoploutvé ryby",
+          "cardSummary": "Když Enchodus zavřel tlamu, dlouhé zuby na patře zapadly do mezer mezi zuby dolní čelisti. Právě tyto zuby patří k nejnápadnějším nálezům z někdejšího kansaského moře.",
+          "summary": "Když Enchodus zavřel tlamu, dlouhé zuby na patře zapadly do mezer mezi zuby dolní čelisti. Právě tyto zuby patří k nejnápadnějším nálezům z někdejšího kansaského moře. Podle čelistí poznáme, že šlo o dravou rybu. Poslední jídlo konkrétního zvířete však samotný zub neprozradí.",
+          "quizHint": "Na každé straně přední části patra vyrůstal výrazně prodloužený zub.",
+          "recognition": [
+            {
+              "text": {
+                "cs": "Na každé straně přední části patra vyrůstal výrazně prodloužený zub."
+              },
+              "confidence": "evidence",
+              "sourceIds": [
+                "fauna17-teeth",
+                "fauna17-ench"
+              ]
+            },
+            {
+              "text": {
+                "cs": "Také vpředu na dolní čelisti měla ryba dlouhé špičaté zuby."
+              },
+              "confidence": "evidence",
+              "sourceIds": [
+                "fauna17-teeth"
+              ]
+            },
+            {
+              "text": {
+                "cs": "Při zavřené tlamě se mohly největší zuby obou čelistí navzájem minout."
+              },
+              "confidence": "evidence",
+              "sourceIds": [
+                "fauna17-teeth"
+              ]
+            }
+          ],
+          "quizExplanation": {
+            "text": {
+              "cs": "Na každé straně přední části patra vyrůstal výrazně prodloužený zub. Také vpředu na dolní čelisti měla ryba dlouhé špičaté zuby."
+            },
+            "confidence": "evidence",
+            "sourceIds": [
+              "fauna17-teeth",
+              "fauna17-ench"
+            ]
+          },
+          "sections": [
+            {
+              "id": "patro",
+              "title": "Zub na zvláštní kosti",
+              "claims": [
+                {
+                  "text": {
+                    "cs": "Dlouhý horní zub nesla patrová kost. Když se najde s ní, lze daleko lépe zjistit jeho původní polohu v tlamě."
+                  },
+                  "confidence": "evidence",
+                  "sourceIds": [
+                    "fauna17-ench",
+                    "fauna17-teeth"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "more",
+              "title": "Moře uprostřed kontinentu",
+              "claims": [
+                {
+                  "text": {
+                    "cs": "Tam, kde dnes leží západní Kansas, se v pozdní křídě ukládalo jemné vápnité bahno na dně vnitrozemského moře."
+                  },
+                  "confidence": "evidence",
+                  "sourceIds": [
+                    "fauna17-chalk"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "velikost",
+              "title": "Co napoví velké čelisti",
+              "claims": [
+                {
+                  "text": {
+                    "cs": "Délka přes metr vychází ze srovnání mimořádně velkého nálezu čelistí. U menšího jedince by byl odhad jiný."
+                  },
+                  "confidence": "estimate",
+                  "sourceIds": [
+                    "fauna17-teeth"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "korist",
+              "title": "Jak udržet kluzké sousto",
+              "claims": [
+                {
+                  "text": {
+                    "cs": "Dlouhé zuby mohly bránit kořisti vyklouznout z tlamy. Jako možná kořist připadají v úvahu také měkkotělí mořští živočichové."
+                  },
+                  "confidence": "estimate",
+                  "sourceIds": [
+                    "fauna17-teeth"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "sbirky",
+              "title": "Co tvoří typový nález",
+              "claims": [
+                {
+                  "text": {
+                    "cs": "K vědeckému popisu druhu se váže exemplář AMNH FF 1608. Zahrnuje část lebky a patrovou kost."
+                  },
+                  "confidence": "evidence",
+                  "sourceIds": [
+                    "fauna17-ench"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "soused",
+              "title": "Kansaské rybí společenství",
+              "claims": [
+                {
+                  "text": {
+                    "cs": "Ve stejném sledu vrstev nacházíme i kostnatou rybu Xiphactinus. Oba druhy dnes můžeš v atlasu vyhledat mezi křídovými rybami."
+                  },
+                  "confidence": "evidence",
+                  "sourceIds": [
+                    "fauna17-ench"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "eldredgeops-rana",
+      "scientificName": "Eldredgeops rana",
+      "taxonRank": "species",
+      "category": "arthropod",
+      "period": "devonian",
+      "diet": "unknown",
+      "group": "Eldredgeops",
+      "taxonomy": [
+        "Arthropoda",
+        "Trilobita",
+        "Phacopida",
+        "Phacopidae"
+      ],
+      "aliases": [
+        "Phacops rana",
+        "trilobit se složenýma očima"
+      ],
+      "reviewedAt": "2026-11-29",
+      "quizEnabled": true,
+      "image": {
+        "src": "images/eldredgeops-rana.webp",
+        "alt": {
+          "cs": "Trilobit s vypouklýma očima a článkovaným krunýřem se pohybuje po jemném mořském sedimentu."
+        },
+        "status": "working-reconstruction",
+        "facing": "right",
+        "note": {
+          "cs": "Tvar krunýře a vystouplých očí vychází z fosilií. Zbarvení je výtvarným odhadem."
+        },
+        "sourceIds": [
+          "fauna17-eyes",
+          "fauna17-eld"
+        ]
+      },
+      "facts": [
+        {
+          "label": {
+            "cs": "Období a stáří"
+          },
+          "value": {
+            "cs": "Střední devon"
+          },
+          "confidence": "evidence",
+          "sourceIds": [
+            "fauna17-eld",
+            "fauna17-eyes",
+            "fauna17-roll"
+          ]
+        },
+        {
+          "label": {
+            "cs": "Oblast nálezů"
+          },
+          "value": {
+            "cs": "Souvrství Ludlowville v okrese Genesee ve státě New York, USA"
+          },
+          "confidence": "evidence",
+          "sourceIds": [
+            "fauna17-eld"
+          ]
+        },
+        {
+          "label": {
+            "cs": "Délka nebo rozměry"
+          },
+          "value": {
+            "cs": "Exemplář PRI 49811 měří přibližně 3 cm."
+          },
+          "confidence": "evidence",
+          "sourceIds": [
+            "fauna17-eld"
+          ]
+        },
+        {
+          "label": {
+            "cs": "Hmotnost"
+          },
+          "value": {
+            "cs": "Z délky krunýře samotné hmotnost živého trilobita přesně neznáme."
+          },
+          "confidence": "unknown",
+          "sourceIds": [
+            "fauna17-eld"
+          ]
+        },
+        {
+          "label": {
+            "cs": "Potrava"
+          },
+          "value": {
+            "cs": "U uvedených muzejních exemplářů chybí přímý doklad o konkrétní potravě."
+          },
+          "confidence": "unknown",
+          "sourceIds": [
+            "fauna17-eld"
+          ]
+        }
+      ],
+      "translations": {
+        "cs": {
+          "displayName": "Eldredgeops",
+          "ageLabel": "Střední devon",
+          "location": "Souvrství Ludlowville v okrese Genesee ve státě New York, USA",
+          "groupLabel": "Trilobiti",
+          "cardSummary": "Oko tohoto trilobita připomíná pod lupou plochu posetou samostatnými čočkami. Jsou tak dobře zachované, že se jejich uspořádání dá zkoumat i po stovkách milionů let.",
+          "summary": "Oko tohoto trilobita připomíná pod lupou plochu posetou samostatnými čočkami. Jsou tak dobře zachované, že se jejich uspořádání dá zkoumat i po stovkách milionů let. Článkovaný krunýř dovoloval tělo svinout. Takové jedince paleontologové opravdu našli.",
+          "quizHint": "Na každé straně hlavy sedělo vystouplé oko s velkými oddělenými čočkami.",
+          "recognition": [
+            {
+              "text": {
+                "cs": "Na každé straně hlavy sedělo vystouplé oko s velkými oddělenými čočkami."
+              },
+              "confidence": "evidence",
+              "sourceIds": [
+                "fauna17-eyes"
+              ]
+            },
+            {
+              "text": {
+                "cs": "Přední střed hlavového štítu tvořila vypouklá, hrbolatá část zvaná glabela."
+              },
+              "confidence": "evidence",
+              "sourceIds": [
+                "fauna17-eld"
+              ]
+            },
+            {
+              "text": {
+                "cs": "Na článkovanou hruď vzadu navazoval zaoblený ocasní štít."
+              },
+              "confidence": "evidence",
+              "sourceIds": [
+                "fauna17-eld"
+              ]
+            }
+          ],
+          "quizExplanation": {
+            "text": {
+              "cs": "Na každé straně hlavy sedělo vystouplé oko s velkými oddělenými čočkami. Přední střed hlavového štítu tvořila vypouklá, hrbolatá část zvaná glabela."
+            },
+            "confidence": "evidence",
+            "sourceIds": [
+              "fauna17-eyes",
+              "fauna17-eld"
+            ]
+          },
+          "sections": [
+            {
+              "id": "zrak",
+              "title": "Oko pod mikroskopem",
+              "claims": [
+                {
+                  "text": {
+                    "cs": "Na devonštích exemplářích z Ohia vědci zobrazili řady čoček elektronovým mikroskopem. Jednotlivé čočky od sebe oddělovala část vnější kostry oka."
+                  },
+                  "confidence": "evidence",
+                  "sourceIds": [
+                    "fauna17-eyes"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "obrana",
+              "title": "Krunýř do klubíčka",
+              "claims": [
+                {
+                  "text": {
+                    "cs": "Z Pensylvánie je doložený i svinutý jedinec. Pohyblivé články hrudi umožnily přiblížit ocasní štít k hlavě."
+                  },
+                  "confidence": "evidence",
+                  "sourceIds": [
+                    "fauna17-roll",
+                    "fauna17-eld"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "tri",
+              "title": "Odkud pocházejí tři laloky",
+              "claims": [
+                {
+                  "text": {
+                    "cs": "Podél zad se táhl střední vyvýšený pruh. Po obou jeho stranách se rozkládala nižší boční pole, která jsou dobře vidět i na drobném exempláři."
+                  },
+                  "confidence": "evidence",
+                  "sourceIds": [
+                    "fauna17-eld",
+                    "fauna17-roll"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "vzorek",
+              "title": "Tři centimetry zkameněliny",
+              "claims": [
+                {
+                  "text": {
+                    "cs": "V digitální sbírce uchovává Paleontological Research Institution trojrozměrný model jedince PRI 49811. Samotný trilobit má přibližně délku posledního článku lidského palce."
+                  },
+                  "confidence": "evidence",
+                  "sourceIds": [
+                    "fauna17-eld"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "jmeno",
+              "title": "Dvě jména na štítcích",
+              "claims": [
+                {
+                  "text": {
+                    "cs": "Ve starších sbírkách a knihách najdeš tento druh jako Phacops rana. Rodové jméno Eldredgeops připomíná paleontologa Nilese Eldredge."
+                  },
+                  "confidence": "evidence",
+                  "sourceIds": [
+                    "fauna17-eld",
+                    "fauna17-roll"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "misto",
+              "title": "Trilobit ze státu New York",
+              "claims": [
+                {
+                  "text": {
+                    "cs": "Dva z muzejních exemplářů pocházejí ze souvrství Ludlowville v okrese Genesee. Další nálezy stejného druhu známe z Pensylvánie a Ohia."
+                  },
+                  "confidence": "evidence",
+                  "sourceIds": [
+                    "fauna17-eld",
+                    "fauna17-roll",
+                    "fauna17-eyes"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "comparison": {
+        "kind": "length",
+        "valueM": 0.03,
+        "confidence": "evidence",
+        "sourceIds": [
+          "fauna17-eld"
+        ],
+        "note": {
+          "cs": "Délka vystaveného exempláře PRI 49811 bez okolní horniny."
+        }
+      }
+    },
+    {
+      "id": "eryops-megacephalus",
+      "scientificName": "Eryops megacephalus",
+      "taxonRank": "species",
+      "category": "early-tetrapod",
+      "period": "permian",
+      "diet": "carnivore",
+      "group": "Eryops",
+      "taxonomy": [
+        "Chordata",
+        "Vertebrata",
+        "Tetrapoda",
+        "Temnospondyli",
+        "Eryopidae"
+      ],
+      "aliases": [
+        "permský obojživelník z Texasu"
+      ],
+      "reviewedAt": "2026-11-29",
+      "quizEnabled": true,
+      "image": {
+        "src": "images/eryops-megacephalus.webp",
+        "alt": {
+          "cs": "Zavalitý čtyřnožec s velkou plochou hlavou odpočívá na bahnitém břehu permské tůně."
+        },
+        "status": "working-reconstruction",
+        "facing": "left",
+        "note": {
+          "cs": "Kostra dokládá rozměrnou lebku a robustní končetiny. Povrch a odstín vlhké kůže na obrázku jsou rekonstrukce."
+        },
+        "sourceIds": [
+          "fauna17-ery",
+          "fauna17-limbs"
+        ]
+      },
+      "facts": [
+        {
+          "label": {
+            "cs": "Období a stáří"
+          },
+          "value": {
+            "cs": "Časný perm"
+          },
+          "confidence": "evidence",
+          "sourceIds": [
+            "fauna17-limbs",
+            "fauna17-ery"
+          ]
+        },
+        {
+          "label": {
+            "cs": "Oblast nálezů"
+          },
+          "value": {
+            "cs": "Texas a Nové Mexiko, USA"
+          },
+          "confidence": "evidence",
+          "sourceIds": [
+            "fauna17-ery"
+          ]
+        },
+        {
+          "label": {
+            "cs": "Délka nebo rozměry"
+          },
+          "value": {
+            "cs": "Velcí dospělci mohli dosáhnout délky až 3 m. Lebka měřila i přes půl metru."
+          },
+          "confidence": "estimate",
+          "sourceIds": [
+            "fauna17-ery"
+          ]
+        },
+        {
+          "label": {
+            "cs": "Hmotnost"
+          },
+          "value": {
+            "cs": "Museum of Evolution uvádí pro velkého jedince odhad kolem 200 kg."
+          },
+          "confidence": "estimate",
+          "sourceIds": [
+            "fauna17-ery"
+          ]
+        },
+        {
+          "label": {
+            "cs": "Potrava"
+          },
+          "value": {
+            "cs": "Masožravec se širokou tlamou a mnoha špičatými zuby."
+          },
+          "confidence": "evidence",
+          "sourceIds": [
+            "fauna17-ery"
+          ]
+        }
+      ],
+      "translations": {
+        "cs": {
+          "displayName": "Eryops",
+          "ageLabel": "Časný perm",
+          "location": "Texas a Nové Mexiko, USA",
+          "groupLabel": "Temnospondylní obojživelníci",
+          "cardSummary": "Eryops měl tak širokou tlamu, že lebka velkého jedince mohla přesáhnout půl metru. V tlamě se ukrývalo mnoho špičatých zubů.",
+          "summary": "Eryops měl tak širokou tlamu, že lebka velkého jedince mohla přesáhnout půl metru. V tlamě se ukrývalo mnoho špičatých zubů. Sílu jeho nohou prozrazují nápadná místa na kostech, kde se upínaly svaly. Jeho kostra mu poskytovala oporu i na souši.",
+          "quizHint": "Předek těla nesl širokou, zploštělou lebku s rozměrnou tlamou.",
+          "recognition": [
+            {
+              "text": {
+                "cs": "Předek těla nesl širokou, zploštělou lebku s rozměrnou tlamou."
+              },
+              "confidence": "evidence",
+              "sourceIds": [
+                "fauna17-ery"
+              ]
+            },
+            {
+              "text": {
+                "cs": "U čelistí se táhly řady ostrých, špičatých zubů."
+              },
+              "confidence": "evidence",
+              "sourceIds": [
+                "fauna17-ery"
+              ]
+            },
+            {
+              "text": {
+                "cs": "Čtyři robustní končetiny měly velké plochy pro úpony svalů."
+              },
+              "confidence": "evidence",
+              "sourceIds": [
+                "fauna17-limbs"
+              ]
+            }
+          ],
+          "quizExplanation": {
+            "text": {
+              "cs": "Předek těla nesl širokou, zploštělou lebku s rozměrnou tlamou. U čelistí se táhly řady ostrých, špičatých zubů."
+            },
+            "confidence": "evidence",
+            "sourceIds": [
+              "fauna17-ery"
+            ]
+          },
+          "sections": [
+            {
+              "id": "skus",
+              "title": "Sousto v široké tlamě",
+              "claims": [
+                {
+                  "text": {
+                    "cs": "Podle anatomie lebky mohl Eryops kořist uchopit a prudkým pohybem hlavy ji posunout hlouběji do tlamy."
+                  },
+                  "confidence": "estimate",
+                  "sourceIds": [
+                    "fauna17-ery"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "kosti",
+              "title": "Kde se upínal sval",
+              "claims": [
+                {
+                  "text": {
+                    "cs": "Na kostech končetin vystupují výrazné výběžky, ke kterým se upínaly svaly. Tyto stopy lze zkoumat, i když se svaly samy nezachovaly."
+                  },
+                  "confidence": "evidence",
+                  "sourceIds": [
+                    "fauna17-limbs"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "sous",
+              "title": "Opora i mimo vodu",
+              "claims": [
+                {
+                  "text": {
+                    "cs": "Dobře zkostnatělé končetiny pomáhaly nést tělo mimo vodu. Jejich stavba proto poskytuje vodítko k tomu, jak se zvíře pohybovalo na břehu."
+                  },
+                  "confidence": "estimate",
+                  "sourceIds": [
+                    "fauna17-limbs"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "hlava",
+              "title": "Půlmetrová lebka",
+              "claims": [
+                {
+                  "text": {
+                    "cs": "Podle muzejních údajů přesahovala lebka u velkých jedinců půl metru. V dlouhém těle tak na samotnou hlavu připadala značná část délky."
+                  },
+                  "confidence": "evidence",
+                  "sourceIds": [
+                    "fauna17-ery"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "prostredi",
+              "title": "Život u vody",
+              "claims": [
+                {
+                  "text": {
+                    "cs": "Rekonstrukce spojují tohoto amerického dravce se sladkou vodou a jejími břehy. Ve vodě část jeho tělesné váhy nesl vztlak."
+                  },
+                  "confidence": "estimate",
+                  "sourceIds": [
+                    "fauna17-ery",
+                    "fauna17-limbs"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "pribuzenstvo",
+              "title": "Kdo byli temnospondylové",
+              "claims": [
+                {
+                  "text": {
+                    "cs": "Eryops patřil mezi temnospondyly. Srovnání kostry ukazuje, že jeho nohy byly mohutné dokonce i ve srovnání s řadou dalších členů této skupiny."
+                  },
+                  "confidence": "evidence",
+                  "sourceIds": [
+                    "fauna17-limbs"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "comparison": {
+        "kind": "length",
+        "valueM": 3.0,
+        "confidence": "estimate",
+        "sourceIds": [
+          "fauna17-ery"
+        ],
+        "note": {
+          "cs": "Přibližná horní délka dospělce podle Museum of Evolution."
+        }
+      }
+    },
+    {
+      "id": "hyperodapedon-gordoni",
+      "scientificName": "Hyperodapedon gordoni",
+      "taxonRank": "species",
+      "category": "other-reptile",
+      "period": "triassic",
+      "diet": "herbivore",
+      "group": "Hyperodapedon",
+      "taxonomy": [
+        "Chordata",
+        "Vertebrata",
+        "Reptilia",
+        "Diapsida",
+        "Archosauromorpha",
+        "Rhynchosauria",
+        "Rhynchosauridae"
+      ],
+      "aliases": [
+        "rynchosaur z Elginu"
+      ],
+      "reviewedAt": "2026-11-29",
+      "quizEnabled": true,
+      "image": {
+        "src": "images/hyperodapedon-gordoni.webp",
+        "alt": {
+          "cs": "Zavalitý plaz se širokou hlavou a zahnutým zobákem kráčí po písčité zemi."
+        },
+        "status": "working-reconstruction",
+        "facing": "right",
+        "note": {
+          "cs": "Lebka, zobák a rozdílné postavení předních a zadních nohou vycházejí z kostry. Zbarvení šupin je odhadnuté."
+        },
+        "sourceIds": [
+          "fauna17-hyp",
+          "fauna17-elgin"
+        ]
+      },
+      "facts": [
+        {
+          "label": {
+            "cs": "Období a stáří"
+          },
+          "value": {
+            "cs": "Pozdní trias"
+          },
+          "confidence": "evidence",
+          "sourceIds": [
+            "fauna17-hyp",
+            "fauna17-elgin"
+          ]
+        },
+        {
+          "label": {
+            "cs": "Oblast nálezů"
+          },
+          "value": {
+            "cs": "Elgin a okolí Lossiemouth v severovýchodním Skotsku"
+          },
+          "confidence": "evidence",
+          "sourceIds": [
+            "fauna17-hyp",
+            "fauna17-elgin"
+          ]
+        },
+        {
+          "label": {
+            "cs": "Délka nebo rozměry"
+          },
+          "value": {
+            "cs": "Tento zavalitý čtyřnohý plaz měřil přibližně 1,3 m."
+          },
+          "confidence": "estimate",
+          "sourceIds": [
+            "fauna17-hyp"
+          ]
+        },
+        {
+          "label": {
+            "cs": "Hmotnost"
+          },
+          "value": {
+            "cs": "Z částečných koster ze Skotska nelze přesně určit hmotnost živého jedince."
+          },
+          "confidence": "unknown",
+          "sourceIds": [
+            "fauna17-hyp",
+            "fauna17-elgin"
+          ]
+        },
+        {
+          "label": {
+            "cs": "Potrava"
+          },
+          "value": {
+            "cs": "Opotřebení chrupu svědčí pro stříhání tuhé rostlinné potravy."
+          },
+          "confidence": "estimate",
+          "sourceIds": [
+            "fauna17-hyp"
+          ]
+        }
+      ],
+      "translations": {
+        "cs": {
+          "displayName": "Hyperodapedon",
+          "ageLabel": "Pozdní trias",
+          "location": "Elgin a okolí Lossiemouth v severovýchodním Skotsku",
+          "groupLabel": "Rynchosauři",
+          "cardSummary": "Hyperodapedon ukusoval potravu zahnutým zobákem. Dál v tlamě po sobě klouzaly plochy s řadami zubů a střihaly tuhá sousta.",
+          "summary": "Hyperodapedon ukusoval potravu zahnutým zobákem. Dál v tlamě po sobě klouzaly plochy s řadami zubů a střihaly tuhá sousta. Opotřebení těchto ploch zůstává viditelné i ve skotských nálezech z pozdního triasu.",
+          "quizHint": "Vpředu vyčníval dolů zahnutý zobák, který vyrůstal z přední části horní čelisti.",
+          "recognition": [
+            {
+              "text": {
+                "cs": "Vpředu vyčníval dolů zahnutý zobák, který vyrůstal z přední části horní čelisti."
+              },
+              "confidence": "evidence",
+              "sourceIds": [
+                "fauna17-hyp",
+                "fauna17-elgin"
+              ]
+            },
+            {
+              "text": {
+                "cs": "Lebka byla při pohledu shora široká hlavně vzadu, za očima."
+              },
+              "confidence": "evidence",
+              "sourceIds": [
+                "fauna17-hyp",
+                "fauna17-elgin"
+              ]
+            },
+            {
+              "text": {
+                "cs": "Tělo bylo nízké a robustní. Přední a zadní končetiny se při chůzi opíraly pod odlišným úhlem."
+              },
+              "confidence": "evidence",
+              "sourceIds": [
+                "fauna17-hyp"
+              ]
+            }
+          ],
+          "quizExplanation": {
+            "text": {
+              "cs": "Vpředu vyčníval dolů zahnutý zobák, který vyrůstal z přední části horní čelisti. Lebka byla při pohledu shora široká hlavně vzadu, za očima."
+            },
+            "confidence": "evidence",
+            "sourceIds": [
+              "fauna17-hyp",
+              "fauna17-elgin"
+            ]
+          },
+          "sections": [
+            {
+              "id": "chrup",
+              "title": "Řady zubů místo stoliček",
+              "claims": [
+                {
+                  "text": {
+                    "cs": "Na horní čelisti ležely vedle sebe řady zubů. Ostrý okraj dolní čelisti při skusu přesně zapadal do drážky proti nim."
+                  },
+                  "confidence": "evidence",
+                  "sourceIds": [
+                    "fauna17-hyp",
+                    "fauna17-elgin"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "potrava",
+              "title": "Co prozradí ohlazený zub",
+              "claims": [
+                {
+                  "text": {
+                    "cs": "Podle směru opotřebení dokázala čelist stříhat. Takový pohyb by se hodil ke zpracování tuhých částí rostlin."
+                  },
+                  "confidence": "estimate",
+                  "sourceIds": [
+                    "fauna17-hyp"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "krok",
+              "title": "Jiný krok vpředu a vzadu",
+              "claims": [
+                {
+                  "text": {
+                    "cs": "Klouby předních nohou dovolovaly krok více do stran. Zadní nohy se podle tvaru kostí pohybovaly ve vzpřímenější poloze."
+                  },
+                  "confidence": "estimate",
+                  "sourceIds": [
+                    "fauna17-hyp"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "oci",
+              "title": "Kostěný prstenec v oku",
+              "claims": [
+                {
+                  "text": {
+                    "cs": "Kolem oka se zachovaly malé kostěné destičky. Pomáhají rekonstruovat velikost oka uvnitř lebky."
+                  },
+                  "confidence": "evidence",
+                  "sourceIds": [
+                    "fauna17-hyp"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "otisky",
+              "title": "Kostra, po níž zůstal otisk",
+              "claims": [
+                {
+                  "text": {
+                    "cs": "V tvrdém pískovci z okolí Lossiemouthu často zůstane po kosti dutina. Badatelé z ní pořizovali odlitky, na kterých lze prohlížet i jemné povrchové znaky."
+                  },
+                  "confidence": "evidence",
+                  "sourceIds": [
+                    "fauna17-elgin",
+                    "fauna17-hyp"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "sbirka",
+              "title": "Srovnání různě velkých jedinců",
+              "claims": [
+                {
+                  "text": {
+                    "cs": "Při podrobném popisu skotského druhu vědec porovnal částečné pozůstatky zhruba 35 jedinců. Rozdíly zachytil i v proporcích kostry."
+                  },
+                  "confidence": "evidence",
+                  "sourceIds": [
+                    "fauna17-hyp"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "comparison": {
+        "kind": "length",
+        "valueM": 1.3,
+        "confidence": "estimate",
+        "sourceIds": [
+          "fauna17-hyp"
+        ],
+        "note": {
+          "cs": "Přibližná délka skotského druhu rekonstruovaná z kosterních nálezů."
+        }
+      }
+    },
+    {
+      "id": "fruitafossor-windscheffeli",
+      "scientificName": "Fruitafossor windscheffeli",
+      "taxonRank": "species",
+      "category": "mammal",
+      "period": "jurassic",
+      "diet": "carnivore",
+      "group": "Fruitafossor",
+      "taxonomy": [
+        "Chordata",
+        "Vertebrata",
+        "Synapsida",
+        "Mammalia",
+        "Fruitafossoridae"
+      ],
+      "aliases": [
+        "hrabavý savec z Fruity"
+      ],
+      "reviewedAt": "2026-11-29",
+      "quizEnabled": true,
+      "image": {
+        "src": "images/fruitafossor-windscheffeli.webp",
+        "alt": {
+          "cs": "Drobný krátkosrstý savec se silnými předními tlapkami rozhrabává půdu u padlého kmene."
+        },
+        "status": "working-reconstruction",
+        "facing": "left",
+        "note": {
+          "cs": "Z fosilie známe části lebky, zuby, obratle a silné přední končetiny. Barvu srsti i vnější tvar uší doplňuje ilustrace."
+        },
+        "sourceIds": [
+          "fauna17-frut",
+          "fauna17-fruita",
+          "fauna17-peg"
+        ]
+      },
+      "facts": [
+        {
+          "label": {
+            "cs": "Období a stáří"
+          },
+          "value": {
+            "cs": "Pozdní jura, přibližně před 150 miliony let"
+          },
+          "confidence": "evidence",
+          "sourceIds": [
+            "fauna17-frut",
+            "fauna17-fruita"
+          ]
+        },
+        {
+          "label": {
+            "cs": "Oblast nálezů"
+          },
+          "value": {
+            "cs": "Okolí města Fruita v Coloradu, USA, souvrství Morrison"
+          },
+          "confidence": "evidence",
+          "sourceIds": [
+            "fauna17-frut",
+            "fauna17-fruita"
+          ]
+        },
+        {
+          "label": {
+            "cs": "Délka nebo rozměry"
+          },
+          "value": {
+            "cs": "Malý savec s drobnou lebkou. Nález tvoří části lebky, dolní čelist a neúplná kostra těla."
+          },
+          "confidence": "evidence",
+          "sourceIds": [
+            "fauna17-frut",
+            "fauna17-peg"
+          ]
+        },
+        {
+          "label": {
+            "cs": "Hmotnost"
+          },
+          "value": {
+            "cs": "Přepočet z délky dolní čelisti dává přibližně 6 g. Výsledek závisí na srovnání s dnešními druhy."
+          },
+          "confidence": "estimate",
+          "sourceIds": [
+            "fauna17-mass"
+          ]
+        },
+        {
+          "label": {
+            "cs": "Potrava"
+          },
+          "value": {
+            "cs": "Tvar zubů a hrabavé končetiny naznačují, že vyhledával drobné bezobratlé, například společenský hmyz."
+          },
+          "confidence": "estimate",
+          "sourceIds": [
+            "fauna17-frut",
+            "fauna17-fruita"
+          ]
+        }
+      ],
+      "translations": {
+        "cs": {
+          "displayName": "Fruitafossor",
+          "ageLabel": "Pozdní jura, přibližně před 150 miliony let",
+          "location": "Okolí města Fruita v Coloradu, USA, souvrství Morrison",
+          "groupLabel": "Hrabaví druhohorní savci",
+          "cardSummary": "Pod nohama jurských dinosaurů žil i savec, který by se vešel do lidské dlaně. Na rozdíl mezi jeho drobnými rozměry a mohutnými předními končetinami upozornila už jeho první kostra.",
+          "summary": "Pod nohama jurských dinosaurů žil i savec, který by se vešel do lidské dlaně. Na rozdíl mezi jeho drobnými rozměry a mohutnými předními končetinami upozornila už jeho první kostra. Zvláštní zuby a klouby páteře prozradily, že své drobné tělo používal k hrabání.",
+          "quizHint": "Přední končetiny byly vzhledem k velikosti těla mimořádně robustní.",
+          "recognition": [
+            {
+              "text": {
+                "cs": "Přední končetiny byly vzhledem k velikosti těla mimořádně robustní."
+              },
+              "confidence": "evidence",
+              "sourceIds": [
+                "fauna17-frut",
+                "fauna17-fruita"
+              ]
+            },
+            {
+              "text": {
+                "cs": "Kosti přední tlapky nesly silné hrabavé drápy."
+              },
+              "confidence": "evidence",
+              "sourceIds": [
+                "fauna17-frut",
+                "fauna17-fruita"
+              ]
+            },
+            {
+              "text": {
+                "cs": "V zadní části čelisti seděly jednoduché válcovité zuby s otevřeným kořenem."
+              },
+              "confidence": "evidence",
+              "sourceIds": [
+                "fauna17-frut",
+                "fauna17-peg"
+              ]
+            }
+          ],
+          "quizExplanation": {
+            "text": {
+              "cs": "Přední končetiny byly vzhledem k velikosti těla mimořádně robustní. Kosti přední tlapky nesly silné hrabavé drápy."
+            },
+            "confidence": "evidence",
+            "sourceIds": [
+              "fauna17-frut",
+              "fauna17-fruita"
+            ]
+          },
+          "sections": [
+            {
+              "id": "chrup",
+              "title": "Otevřený konec kořene",
+              "claims": [
+                {
+                  "text": {
+                    "cs": "Stoličky měly vždy jeden dutý kořen s otevřeným koncem. Taková stavba naznačuje, že zuby mohly průběžně dorůstat."
+                  },
+                  "confidence": "evidence",
+                  "sourceIds": [
+                    "fauna17-frut",
+                    "fauna17-peg"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "opora",
+              "title": "Zpevnění podél páteře",
+              "claims": [
+                {
+                  "text": {
+                    "cs": "Bederní obratle nesly přídatné kloubní plochy. Při záběru předních nohou tak spojení mezi obratli pomáhalo omezit kroucení trupu."
+                  },
+                  "confidence": "evidence",
+                  "sourceIds": [
+                    "fauna17-frut",
+                    "fauna17-peg"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "lov",
+              "title": "Co hledal pod zemí",
+              "claims": [
+                {
+                  "text": {
+                    "cs": "Výzkumníci přirovnali jeho končetiny a zuby k savcům, kteří rozhrabávají hnízda společenského hmyzu. Termiti představují jednu z navržených možností potravy."
+                  },
+                  "confidence": "estimate",
+                  "sourceIds": [
+                    "fauna17-frut",
+                    "fauna17-fruita"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "jmeno",
+              "title": "Hrabáč z Fruity",
+              "claims": [
+                {
+                  "text": {
+                    "cs": "Rodové jméno spojuje město Fruita, u něhož se kostra našla, s latinským slovem pro kopáče. Právě přední nohy název dobře vystihují."
+                  },
+                  "confidence": "evidence",
+                  "sourceIds": [
+                    "fauna17-fruita"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "rozmery",
+              "title": "Savce prozradí i čelist",
+              "claims": [
+                {
+                  "text": {
+                    "cs": "Délku kosti lze převést na přibližnou hmotnost pomocí vztahu naměřeného u malých žijících savců. Odhad funguje jen do té míry, do jaké si obě zvířata odpovídají proporcemi."
+                  },
+                  "confidence": "estimate",
+                  "sourceIds": [
+                    "fauna17-mass"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "pribuzenstvo",
+              "title": "Podobnost se současnými hrabáči",
+              "claims": [
+                {
+                  "text": {
+                    "cs": "Výrazně zpevněná bedra známe také u pásovců. Podobné nástroje k hrabání se vyvinuly v různých větvích savců nezávisle."
+                  },
+                  "confidence": "evidence",
+                  "sourceIds": [
+                    "fauna17-frut",
+                    "fauna17-fruita"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "prodryas-persephone",
+      "scientificName": "Prodryas persephone",
+      "taxonRank": "species",
+      "category": "arthropod",
+      "period": "paleogene",
+      "diet": "unknown",
+      "group": "Prodryas",
+      "taxonomy": [
+        "Arthropoda",
+        "Insecta",
+        "Lepidoptera",
+        "Nymphalidae"
+      ],
+      "aliases": [
+        "babočka z Florissantu"
+      ],
+      "reviewedAt": "2026-11-29",
+      "quizEnabled": true,
+      "image": {
+        "src": "images/prodryas-persephone.webp",
+        "alt": {
+          "cs": "Motýl s širokými křídly, jemnou žilnatinou a paličkovitými tykadly sedí na listu u jezera."
+        },
+        "status": "working-reconstruction",
+        "facing": "right",
+        "note": {
+          "cs": "Žilnatina a obrys křídel vycházejí ze zkameněliny. Věrnost hnědých a rezavých odstínů nelze ověřit."
+        },
+        "sourceIds": [
+          "fauna17-prod"
+        ]
+      },
+      "facts": [
+        {
+          "label": {
+            "cs": "Období a stáří"
+          },
+          "value": {
+            "cs": "Pozdní eocén, přibližně před 34 miliony let"
+          },
+          "confidence": "evidence",
+          "sourceIds": [
+            "fauna17-lake",
+            "fauna17-prod"
+          ]
+        },
+        {
+          "label": {
+            "cs": "Oblast nálezů"
+          },
+          "value": {
+            "cs": "Florissant v Coloradu, USA"
+          },
+          "confidence": "evidence",
+          "sourceIds": [
+            "fauna17-lake",
+            "fauna17-prod"
+          ]
+        },
+        {
+          "label": {
+            "cs": "Délka nebo rozměry"
+          },
+          "value": {
+            "cs": "Přední křídlo popsaného exempláře měří 24,5 mm."
+          },
+          "confidence": "evidence",
+          "sourceIds": [
+            "fauna17-prod"
+          ]
+        },
+        {
+          "label": {
+            "cs": "Hmotnost"
+          },
+          "value": {
+            "cs": "Z otisku v jezerní usazenině hmotnost živého motýla neurčíme."
+          },
+          "confidence": "unknown",
+          "sourceIds": [
+            "fauna17-prod"
+          ]
+        },
+        {
+          "label": {
+            "cs": "Potrava"
+          },
+          "value": {
+            "cs": "Konkrétní živnou rostlinu housenky ani potravu vyobrazeného dospělce popsaný nález přímo nedokládá."
+          },
+          "confidence": "unknown",
+          "sourceIds": [
+            "fauna17-prod",
+            "fauna17-lake"
+          ]
+        }
+      ],
+      "translations": {
+        "cs": {
+          "displayName": "Prodryas",
+          "ageLabel": "Pozdní eocén, přibližně před 34 miliony let",
+          "location": "Florissant v Coloradu, USA",
+          "groupLabel": "Motýli z čeledi babočkovitých",
+          "cardSummary": "Tento motýl se v jezerním bahně zachoval s tak jemnými podrobnostmi, že vědci mohou sledovat průběh jednotlivých žilek v křídle. Přední křídlo měří jen necelé dva a půl centimetru.",
+          "summary": "Tento motýl se v jezerním bahně zachoval s tak jemnými podrobnostmi, že vědci mohou sledovat průběh jednotlivých žilek v křídle. Přední křídlo měří jen necelé dva a půl centimetru. V místě nálezu u dnešního Florissantu žili v pozdním eocénu pavouci, hmyz i rostliny, jejichž otisky se uchovaly v jemných vrstvách.",
+          "quizHint": "Široká křídla dospělce nesou dobře rozlišitelné větvící se žilky.",
+          "recognition": [
+            {
+              "text": {
+                "cs": "Široká křídla dospělce nesou dobře rozlišitelné větvící se žilky."
+              },
+              "confidence": "evidence",
+              "sourceIds": [
+                "fauna17-prod"
+              ]
+            },
+            {
+              "text": {
+                "cs": "Okraj zadního křídla je lehce vroubkovaný s drobným výběžkem."
+              },
+              "confidence": "evidence",
+              "sourceIds": [
+                "fauna17-prod"
+              ]
+            },
+            {
+              "text": {
+                "cs": "Podle stavby křídel patří tento motýl do čeledi babočkovitých."
+              },
+              "confidence": "evidence",
+              "sourceIds": [
+                "fauna17-prod"
+              ]
+            }
+          ],
+          "quizExplanation": {
+            "text": {
+              "cs": "Široká křídla dospělce nesou dobře rozlišitelné větvící se žilky. Okraj zadního křídla je lehce vroubkovaný s drobným výběžkem."
+            },
+            "confidence": "evidence",
+            "sourceIds": [
+              "fauna17-prod"
+            ]
+          },
+          "sections": [
+            {
+              "id": "nalezeni",
+              "title": "Kdo motýla našel",
+              "claims": [
+                {
+                  "text": {
+                    "cs": "Na florissantské naleziště upozornily i sběry místní obyvatelky Charlotte Hillové. Právě ona objevila exemplář, který později popsal Samuel Scudder."
+                  },
+                  "confidence": "evidence",
+                  "sourceIds": [
+                    "fauna17-hill"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "zily",
+              "title": "Mapa uvnitř křídla",
+              "claims": [
+                {
+                  "text": {
+                    "cs": "Paleontologové při porovnávání motýlů sledují, odkud se jednotlivé žilky větví a které části plochy křídla uzavírají. Na tomto otisku je lze sledovat i u předního křídla."
+                  },
+                  "confidence": "evidence",
+                  "sourceIds": [
+                    "fauna17-prod"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "pribuzni",
+              "title": "Kam patří mezi motýly",
+              "claims": [
+                {
+                  "text": {
+                    "cs": "Příslušnost k babočkovitým je doložená. Přesnější postavení uvnitř čeledi je obtížnější určit, protože některé stejné znaky mají různé skupiny."
+                  },
+                  "confidence": "evidence",
+                  "sourceIds": [
+                    "fauna17-prod"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "sirka",
+              "title": "Jedno křídlo pod pravítkem",
+              "claims": [
+                {
+                  "text": {
+                    "cs": "Hodnota 24,5 mm popisuje délku předního křídla fosilie. Celkové rozpětí by bylo nutné určit také z polohy obou křídel a šířky trupu."
+                  },
+                  "confidence": "evidence",
+                  "sourceIds": [
+                    "fauna17-prod"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "jezero",
+              "title": "Jak se uchová jemné křídlo",
+              "claims": [
+                {
+                  "text": {
+                    "cs": "V jemném sedimentu dávného jezera se zachovaly i velmi křehké organismy. Dnešní naleziště proto nabízí neobvykle pestrý pohled na eocenní hmyz."
+                  },
+                  "confidence": "evidence",
+                  "sourceIds": [
+                    "fauna17-lake"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "barva",
+              "title": "Co můžeme přenést do obrázku",
+              "claims": [
+                {
+                  "text": {
+                    "cs": "Otisk dokládá obrys a podrobnosti křídel. Barvy živého motýla jsou na ilustraci podané jako jedna z možných rekonstrukcí."
+                  },
+                  "confidence": "evidence",
+                  "sourceIds": [
+                    "fauna17-prod",
+                    "fauna17-lake"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "diplomystus-dentatus",
+      "scientificName": "Diplomystus dentatus",
+      "taxonRank": "species",
+      "category": "fish",
+      "period": "paleogene",
+      "diet": "carnivore",
+      "group": "Diplomystus",
+      "taxonomy": [
+        "Chordata",
+        "Vertebrata",
+        "Actinopterygii",
+        "Teleostei",
+        "Ellimmichthyiformes"
+      ],
+      "aliases": [
+        "ryba z Fossil Lake"
+      ],
+      "reviewedAt": "2026-11-29",
+      "quizEnabled": true,
+      "image": {
+        "src": "images/diplomystus-dentatus.webp",
+        "alt": {
+          "cs": "Stříbřitá ryba s vysokým bokem a ústy obrácenými nahoru plave těsně pod hladinou jezera."
+        },
+        "status": "working-reconstruction",
+        "facing": "left",
+        "note": {
+          "cs": "Tvar těla a postavení úst dokládají úplné kostry. Stříbřité zbarvení a odlesky pod hladinou jsou výtvarné."
+        },
+        "sourceIds": [
+          "fauna12-kn-fish",
+          "fauna17-dipid"
+        ]
+      },
+      "facts": [
+        {
+          "label": {
+            "cs": "Období a stáří"
+          },
+          "value": {
+            "cs": "Raný eocén, přibližně před 52 miliony let"
+          },
+          "confidence": "evidence",
+          "sourceIds": [
+            "fauna12-kn-fish"
+          ]
+        },
+        {
+          "label": {
+            "cs": "Oblast nálezů"
+          },
+          "value": {
+            "cs": "Fossil Lake na území dnešního Wyomingu, USA, souvrství Green River"
+          },
+          "confidence": "evidence",
+          "sourceIds": [
+            "fauna12-kn-fish",
+            "fauna17-dipid"
+          ]
+        },
+        {
+          "label": {
+            "cs": "Délka nebo rozměry"
+          },
+          "value": {
+            "cs": "Vyobrazená muzejní fosilie měří 45,5 cm. Velcí dospělci dosahovali přibližně 65 cm."
+          },
+          "confidence": "evidence",
+          "sourceIds": [
+            "fauna12-kn-fish",
+            "fauna17-dipid"
+          ]
+        },
+        {
+          "label": {
+            "cs": "Hmotnost"
+          },
+          "value": {
+            "cs": "Délka fosilie je měřitelná, živá hmotnost konkrétní vyobrazené ryby známá není."
+          },
+          "confidence": "unknown",
+          "sourceIds": [
+            "fauna12-kn-fish"
+          ]
+        },
+        {
+          "label": {
+            "cs": "Potrava"
+          },
+          "value": {
+            "cs": "Zkameněliny mají v ústech menší ryby, někdy i jiného jedince stejného druhu."
+          },
+          "confidence": "evidence",
+          "sourceIds": [
+            "fauna12-kn-fish"
+          ]
+        }
+      ],
+      "translations": {
+        "cs": {
+          "displayName": "Diplomystus",
+          "ageLabel": "Raný eocén, přibližně před 52 miliony let",
+          "location": "Fossil Lake na území dnešního Wyomingu, USA, souvrství Green River",
+          "groupLabel": "Paprskoploutvé ryby",
+          "cardSummary": "Někteří jedinci rodu Diplomystus zkameněli s jinou rybou přímo v tlamě. U jednoho takového dravce můžeš i po 52 milionech let rozeznat, které sousto naposledy polykal.",
+          "summary": "Někteří jedinci rodu Diplomystus zkameněli s jinou rybou přímo v tlamě. U jednoho takového dravce můžeš i po 52 milionech let rozeznat, které sousto naposledy polykal. Nahoru obrácená ústa naznačují, že často sbíral kořist u hladiny velkého sladkovodního jezera.",
+          "quizHint": "Ústa mířila šikmo vzhůru, směrem k hladině.",
+          "recognition": [
+            {
+              "text": {
+                "cs": "Ústa mířila šikmo vzhůru, směrem k hladině."
+              },
+              "confidence": "evidence",
+              "sourceIds": [
+                "fauna12-kn-fish"
+              ]
+            },
+            {
+              "text": {
+                "cs": "Při pohledu z boku vynikne vysoký trup. Při pohledu zepředu by byl mnohem užší."
+              },
+              "confidence": "evidence",
+              "sourceIds": [
+                "fauna17-dipid"
+              ]
+            },
+            {
+              "text": {
+                "cs": "Před hřbetní ploutví se řadily drobné kostěné štítky."
+              },
+              "confidence": "evidence",
+              "sourceIds": [
+                "fauna17-dipid"
+              ]
+            }
+          ],
+          "quizExplanation": {
+            "text": {
+              "cs": "Ústa mířila šikmo vzhůru, směrem k hladině. Při pohledu z boku vynikne vysoký trup. Při pohledu zepředu by byl mnohem užší."
+            },
+            "confidence": "evidence",
+            "sourceIds": [
+              "fauna12-kn-fish",
+              "fauna17-dipid"
+            ]
+          },
+          "sections": [
+            {
+              "id": "korist",
+              "title": "Ryba uvízlá v tlamě",
+              "claims": [
+                {
+                  "text": {
+                    "cs": "V nalezišti Fossil Lake se zachovali jedinci s jinou rybou v ústech. Mezi jejich kořistí se podařilo rozpoznat také ryby stejného druhu."
+                  },
+                  "confidence": "evidence",
+                  "sourceIds": [
+                    "fauna12-kn-fish"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "rust",
+              "title": "Od zárodku po velkého lovce",
+              "claims": [
+                {
+                  "text": {
+                    "cs": "Ve sbírkách jsou zastoupená stadia od zárodků dlouhých přibližně 1,8 cm až po dospělé ryby přes půl metru dlouhé."
+                  },
+                  "confidence": "evidence",
+                  "sourceIds": [
+                    "fauna12-kn-fish"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "mladata",
+              "title": "Kde žily nejmenší rybky",
+              "claims": [
+                {
+                  "text": {
+                    "cs": "Malí jedinci jsou častější ve vrstvách ze středu jezera než u břehu. Vědci z toho usuzují, že se ryby mohly třít ve volné vodě."
+                  },
+                  "confidence": "evidence",
+                  "sourceIds": [
+                    "fauna12-kn-fish"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "tvar",
+              "title": "Tlama jako vodítko",
+              "claims": [
+                {
+                  "text": {
+                    "cs": "Při plavání pod hladinou by ryba mohla chytit kořist nad sebou jen malým pohybem hlavy. Přesně tím směrem směřoval otvor tlamy."
+                  },
+                  "confidence": "estimate",
+                  "sourceIds": [
+                    "fauna12-kn-fish"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "soused",
+              "title": "Vedle hejnové ryby Knightia",
+              "claims": [
+                {
+                  "text": {
+                    "cs": "Knightia i Diplomystus patří mezi často nalézané ryby této lokality. Na některých fosiliích lze štíhlejší rybu rodu Knightia rozpoznat jako kořist v tlamě jejího většího souseda."
+                  },
+                  "confidence": "evidence",
+                  "sourceIds": [
+                    "fauna12-kn-fish",
+                    "fauna17-dipid"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "doklad",
+              "title": "Život jednoho jezera",
+              "claims": [
+                {
+                  "text": {
+                    "cs": "V souvrství Green River na západě USA se ukládaly sedimenty několika jezer. Právě z jezera zvaného Fossil Lake pocházejí zde uvedené nálezy."
+                  },
+                  "confidence": "evidence",
+                  "sourceIds": [
+                    "fauna12-kn-fish",
+                    "fauna17-dipid"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "comparison": {
+        "kind": "length",
+        "valueM": 0.455,
+        "confidence": "evidence",
+        "sourceIds": [
+          "fauna12-kn-fish"
+        ],
+        "note": {
+          "cs": "Délka jednoho muzejního exempláře na stránce Fossil Butte National Monument."
+        }
+      }
+    },
+    {
+      "id": "oncorhynchus-rastrosus",
+      "scientificName": "Oncorhynchus rastrosus",
+      "taxonRank": "species",
+      "category": "fish",
+      "period": "neogene",
+      "diet": "suspension-feeder",
+      "group": "Oncorhynchus",
+      "taxonomy": [
+        "Chordata",
+        "Vertebrata",
+        "Actinopterygii",
+        "Salmoniformes",
+        "Salmonidae"
+      ],
+      "aliases": [
+        "Smilodonichthys rastrosus",
+        "losos s postranními zuby"
+      ],
+      "reviewedAt": "2026-11-29",
+      "quizEnabled": true,
+      "image": {
+        "src": "images/oncorhynchus-rastrosus.webp",
+        "alt": {
+          "cs": "Velký losos plave v proudu nad štěrkem. U přední části tlamy mu do stran vyčnívají zvětšené zuby."
+        },
+        "status": "working-reconstruction",
+        "facing": "right",
+        "note": {
+          "cs": "Polohu zubů dokládají lebky s kostmi dochovanými v původní poloze. Vnější zbarvení lososa je rekonstrukce."
+        },
+        "sourceIds": [
+          "fauna17-sal"
+        ]
+      },
+      "facts": [
+        {
+          "label": {
+            "cs": "Období a stáří"
+          },
+          "value": {
+            "cs": "Pozdní miocén, nálezy ze západu Severní Ameriky"
+          },
+          "confidence": "evidence",
+          "sourceIds": [
+            "fauna17-sal",
+            "fauna17-salnhm"
+          ]
+        },
+        {
+          "label": {
+            "cs": "Oblast nálezů"
+          },
+          "value": {
+            "cs": "Okolí obce Gateway v Oregonu, USA, sladkovodní usazeniny souvrství Madras"
+          },
+          "confidence": "evidence",
+          "sourceIds": [
+            "fauna17-sal"
+          ]
+        },
+        {
+          "label": {
+            "cs": "Délka nebo rozměry"
+          },
+          "value": {
+            "cs": "Odhadovaná délka velkých jedinců byla přibližně 2,4 až 2,7 m."
+          },
+          "confidence": "estimate",
+          "sourceIds": [
+            "fauna17-sal",
+            "fauna17-salnhm"
+          ]
+        },
+        {
+          "label": {
+            "cs": "Hmotnost"
+          },
+          "value": {
+            "cs": "Kostry umožňují odhadnout délku, přesnou hmotnost vyobrazeného jedince neznáme."
+          },
+          "confidence": "unknown",
+          "sourceIds": [
+            "fauna17-sal"
+          ]
+        },
+        {
+          "label": {
+            "cs": "Potrava"
+          },
+          "value": {
+            "cs": "Početné tyčinky na žaberních obloucích ukazují na filtrování drobné kořisti z vody."
+          },
+          "confidence": "estimate",
+          "sourceIds": [
+            "fauna17-sal",
+            "fauna17-salnhm"
+          ]
+        }
+      ],
+      "translations": {
+        "cs": {
+          "displayName": "Obří losos rodu Oncorhynchus",
+          "ageLabel": "Pozdní miocén, nálezy ze západu Severní Ameriky",
+          "location": "Okolí obce Gateway v Oregonu, USA, sladkovodní usazeniny souvrství Madras",
+          "groupLabel": "Lososovité ryby",
+          "cardSummary": "Každý ze dvou velkých předních zubů tohoto lososa vyčníval do strany. Ukázaly to až trojrozměrně zachované lebky z Oregonu, na kterých zuby stále seděly na svém místě.",
+          "summary": "Každý ze dvou velkých předních zubů tohoto lososa vyčníval do strany. Ukázaly to až trojrozměrně zachované lebky z Oregonu, na kterých zuby stále seděly na svém místě. Přes nápadný chrup svědčí jemné součásti žaberních oblouků pro filtrování drobné potravy z vody.",
+          "quizHint": "Na levé i pravé straně předního konce horní čelisti vyrůstal jeden nápadně zvětšený zub.",
+          "recognition": [
+            {
+              "text": {
+                "cs": "Na levé i pravé straně předního konce horní čelisti vyrůstal jeden nápadně zvětšený zub."
+              },
+              "confidence": "evidence",
+              "sourceIds": [
+                "fauna17-sal"
+              ]
+            },
+            {
+              "text": {
+                "cs": "Hroty zubů mířily šikmo ven po stranách čenichu."
+              },
+              "confidence": "evidence",
+              "sourceIds": [
+                "fauna17-sal"
+              ]
+            },
+            {
+              "text": {
+                "cs": "První žaberní oblouk nesl více než sto hustě uspořádaných tyčinek."
+              },
+              "confidence": "evidence",
+              "sourceIds": [
+                "fauna17-sal"
+              ]
+            }
+          ],
+          "quizExplanation": {
+            "text": {
+              "cs": "Na levé i pravé straně předního konce horní čelisti vyrůstal jeden nápadně zvětšený zub. Hroty zubů mířily šikmo ven po stranách čenichu."
+            },
+            "confidence": "evidence",
+            "sourceIds": [
+              "fauna17-sal"
+            ]
+          },
+          "sections": [
+            {
+              "id": "poloha",
+              "title": "Kterým směrem zuby rostly",
+              "claims": [
+                {
+                  "text": {
+                    "cs": "První rekonstrukce vycházely z oddělených kostí. Nové nálezy z Gateway zachovaly sousední kosti pohromadě. Počítačová tomografie umožnila jejich vzájemnou polohu zkontrolovat."
+                  },
+                  "confidence": "evidence",
+                  "sourceIds": [
+                    "fauna17-sal"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "filtr",
+              "title": "Zuby a drobná potrava",
+              "claims": [
+                {
+                  "text": {
+                    "cs": "Pro způsob krmení jsou důležitější tyčinky u žaber než zuby na čenichu. Hustá soustava mohla při průchodu vody zachycovat plankton."
+                  },
+                  "confidence": "estimate",
+                  "sourceIds": [
+                    "fauna17-sal",
+                    "fauna17-salnhm"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "tah",
+              "title": "Z moře do řeky",
+              "claims": [
+                {
+                  "text": {
+                    "cs": "Nálezy pocházejí z mořských i sladkovodních sedimentů. Rozdíly mezi kostmi odpovídají představě, že tento losos táhl z moře za rozmnožováním do řek."
+                  },
+                  "confidence": "estimate",
+                  "sourceIds": [
+                    "fauna17-sal"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "pohlavi",
+              "title": "Zuby u obou pohlaví",
+              "claims": [
+                {
+                  "text": {
+                    "cs": "Na lebkách, které vědci přiřadili samci a samici, jsou zvětšené zuby přítomné u obou. Rozdíly mezi pohlavími hledali také ve tvaru dolní čelisti."
+                  },
+                  "confidence": "evidence",
+                  "sourceIds": [
+                    "fauna17-sal"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "ucel",
+              "title": "K čemu mohly hroty sloužit",
+              "claims": [
+                {
+                  "text": {
+                    "cs": "Autoři zvažují například souboje nebo obranu. Z dochovaných kostí zatím nelze určit, kdy a jak zvíře zuby skutečně používalo."
+                  },
+                  "confidence": "estimate",
+                  "sourceIds": [
+                    "fauna17-sal",
+                    "fauna17-salnhm"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "nalezy",
+              "title": "Oregonský říční štěrk",
+              "claims": [
+                {
+                  "text": {
+                    "cs": "Typové nálezy pocházejí ze sladkovodní lokality u obce Gateway. Právě v této oblasti byly později nalezeny i lebky důležité pro novou rekonstrukci."
+                  },
+                  "confidence": "evidence",
+                  "sourceIds": [
+                    "fauna17-sal"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "comparison": {
+        "kind": "length",
+        "valueM": 2.7,
+        "confidence": "estimate",
+        "sourceIds": [
+          "fauna17-sal"
+        ],
+        "note": {
+          "cs": "Horní hranice publikovaného odhadu délky velkých jedinců."
+        }
+      }
+    },
+    {
+      "id": "pinguinus-impennis",
+      "scientificName": "Pinguinus impennis",
+      "taxonRank": "species",
+      "category": "bird",
+      "period": "quaternary",
+      "diet": "carnivore",
+      "group": "Pinguinus",
+      "taxonomy": [
+        "Chordata",
+        "Vertebrata",
+        "Aves",
+        "Charadriiformes",
+        "Alcidae"
+      ],
+      "aliases": [
+        "alka obrovská",
+        "great auk"
+      ],
+      "reviewedAt": "2026-11-29",
+      "quizEnabled": true,
+      "image": {
+        "src": "images/pinguinus-impennis.webp",
+        "alt": {
+          "cs": "Černobílá alka s bílou skvrnou před okem a mohutným černým zobákem stojí na skále u severního Atlantiku."
+        },
+        "status": "working-reconstruction",
+        "facing": "left",
+        "note": {
+          "cs": "Letní opeření, tvar zobáku i krátká křídla jsou známé z historických popisů a muzejních exemplářů. Scéna u islandského pobřeží je rekonstrukce."
+        },
+        "sourceIds": [
+          "fauna17-auk"
+        ]
+      },
+      "facts": [
+        {
+          "label": {
+            "cs": "Období a stáří"
+          },
+          "value": {
+            "cs": "Čtvrtohory, holocén. Poslední spolehlivě doložený pár byl usmrcen roku 1844."
+          },
+          "confidence": "evidence",
+          "sourceIds": [
+            "fauna17-aukbone"
+          ]
+        },
+        {
+          "label": {
+            "cs": "Oblast nálezů"
+          },
+          "value": {
+            "cs": "Severní Atlantik, například ostrov Eldey u Islandu. Kosterní nálezy pocházejí také z Norska."
+          },
+          "confidence": "evidence",
+          "sourceIds": [
+            "fauna17-aukbone",
+            "fauna17-auk"
+          ]
+        },
+        {
+          "label": {
+            "cs": "Délka nebo rozměry"
+          },
+          "value": {
+            "cs": "Ve vzpřímeném postoji dosahovala přibližně 70 cm."
+          },
+          "confidence": "evidence",
+          "sourceIds": [
+            "fauna17-auk"
+          ]
+        },
+        {
+          "label": {
+            "cs": "Hmotnost"
+          },
+          "value": {
+            "cs": "Dva modely založené na kostře a na objemu vejce dávají odhady přibližně 3,4 a 3,7 kg."
+          },
+          "confidence": "estimate",
+          "sourceIds": [
+            "fauna17-aukmass"
+          ]
+        },
+        {
+          "label": {
+            "cs": "Potrava"
+          },
+          "value": {
+            "cs": "Živila se rybami. Rybí kosti a šupiny jsou dochované i na někdejší hnízdní lokalitě Funk Island."
+          },
+          "confidence": "evidence",
+          "sourceIds": [
+            "fauna17-aukfood",
+            "fauna17-auk"
+          ]
+        }
+      ],
+      "translations": {
+        "cs": {
+          "displayName": "Alka velká",
+          "ageLabel": "Čtvrtohory, holocén. Poslední spolehlivě doložený pár byl usmrcen roku 1844.",
+          "location": "Severní Atlantik, například ostrov Eldey u Islandu. Kosterní nálezy pocházejí také z Norska.",
+          "groupLabel": "Alkovití ptáci",
+          "cardSummary": "Krátkými křídly se alka velká při potápění poháněla pod vodou. V létě ji šlo poznat podle velké bílé skvrny před okem a hlubokých rýh na černém zobáku.",
+          "summary": "Krátkými křídly se alka velká při potápění poháněla pod vodou. V létě ji šlo poznat podle velké bílé skvrny před okem a hlubokých rýh na černém zobáku. Hnízdila na skalnatých ostrůvcích v severním Atlantiku. Kosti z norských nálezů uchovaly příběh jejích populací dávno před posledním záznamem z Islandu.",
+          "quizHint": "Mezi okem a zobákem dospělé alky byla ve svatebním šatu výrazná bílá skvrna.",
+          "recognition": [
+            {
+              "text": {
+                "cs": "Mezi okem a zobákem dospělé alky byla ve svatebním šatu výrazná bílá skvrna."
+              },
+              "confidence": "evidence",
+              "sourceIds": [
+                "fauna17-auk"
+              ]
+            },
+            {
+              "text": {
+                "cs": "Mohutný tmavý zobák nesl nápadné příčné rýhy."
+              },
+              "confidence": "evidence",
+              "sourceIds": [
+                "fauna17-auk"
+              ]
+            },
+            {
+              "text": {
+                "cs": "Krátká křídla přiléhala k černému hřbetu nad bílým břichem."
+              },
+              "confidence": "evidence",
+              "sourceIds": [
+                "fauna17-auk"
+              ]
+            }
+          ],
+          "quizExplanation": {
+            "text": {
+              "cs": "Mezi okem a zobákem dospělé alky byla ve svatebním šatu výrazná bílá skvrna. Mohutný tmavý zobák nesl nápadné příčné rýhy."
+            },
+            "confidence": "evidence",
+            "sourceIds": [
+              "fauna17-auk"
+            ]
+          },
+          "sections": [
+            {
+              "id": "potapeni",
+              "title": "Křídla používaná pod vodou",
+              "claims": [
+                {
+                  "text": {
+                    "cs": "Ve vzduchu alka létat nedokázala. Při ponoru jí však stejná křídla sloužila jako účinné ploutve při pronásledování ryb."
+                  },
+                  "confidence": "evidence",
+                  "sourceIds": [
+                    "fauna17-auk"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "potrava",
+              "title": "Co prozradily rybí šupiny",
+              "claims": [
+                {
+                  "text": {
+                    "cs": "Zbytky ryb z ostrova Funk Island pomohly určit kořist těchto velkých alek. Mezi nálezy jsou šupiny i kosti několika druhů."
+                  },
+                  "confidence": "evidence",
+                  "sourceIds": [
+                    "fauna17-aukfood"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "hnizdo",
+              "title": "Jediné velké vejce",
+              "claims": [
+                {
+                  "text": {
+                    "cs": "Samice snášela jedno velké vejce. Dochovaná muzejní vejce tak poskytují i další cestu, jak odhadnout tělesnou hmotnost tohoto vyhynulého druhu."
+                  },
+                  "confidence": "evidence",
+                  "sourceIds": [
+                    "fauna17-auk",
+                    "fauna17-aukmass"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "rozsireni",
+              "title": "Kosti z norského pobřeží",
+              "claims": [
+                {
+                  "text": {
+                    "cs": "Archeologická naleziště v Norsku umožňují sledovat, kde se alka vyskytovala v průběhu holocénu. Záznam mapuje ústup druhu dlouho před jeho celosvětovým vyhynutím."
+                  },
+                  "confidence": "evidence",
+                  "sourceIds": [
+                    "fauna17-aukbone"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "sezona",
+              "title": "Nápadný letní šat",
+              "claims": [
+                {
+                  "text": {
+                    "cs": "Bílá skvrna před okem pomáhala poznat dospělého ptáka v hnízdní sezoně. Spolu se siluetou zobáku patří k dobře patrným znakům rekonstrukce."
+                  },
+                  "confidence": "evidence",
+                  "sourceIds": [
+                    "fauna17-auk"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "eld",
+              "title": "Poslední doložený pár",
+              "claims": [
+                {
+                  "text": {
+                    "cs": "Dva poslední bezpečně zaznamenaní dospělci byli usmrceni 3. června 1844 na ostrově Eldey u jihozápadního pobřeží Islandu."
+                  },
+                  "confidence": "evidence",
+                  "sourceIds": [
+                    "fauna17-aukbone"
                   ]
                 }
               ]

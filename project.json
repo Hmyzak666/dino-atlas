@@ -1,6 +1,6 @@
 {
   "version": "1.1.0",
-  "versionCode": 1010016,
+  "versionCode": 1010017,
   "android": {
     "platform": 35,
     "buildTools": "35.0.1",

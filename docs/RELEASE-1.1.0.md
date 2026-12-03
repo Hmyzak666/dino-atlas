@@ -1,6 +1,6 @@
 # Dino Atlas 1.1.0 — souhrn novinek
 
-**29. 11. 2026.** Pracovní větev `feature/paleozoic-1.0.0` obsahuje **296 zvířat a 296 ilustrací** pro verzi 1.1.0 (1010016). V každé z devíti doplněných kombinací období a skupiny jsou nyní dvě zvířata.
+**29. 11. 2026.** Pracovní větev `feature/paleozoic-1.0.0` obsahuje **306 zvířat a 306 ilustrací** pro verzi 1.1.0 (1010017). Deset dalších skupin má ve svém období dvě karty.
 
 ## Nový obsah
 
@@ -25,8 +25,11 @@
 | 14 | Panderodus, Palmatolepis, Lochriea, Khmeria, Toscanisoma, Didemnum cassianum, Didemnoides moreti, Cystodytes, Bonetia acuta, kožatka velká | 286 |
 | 15 | Micrascidites pauciradiatus | 287 |
 | 16 | Sidneyia, Sacabambaspis, Falcatus, Placerias, Leedsichthys, Baminornis, Didelphodon, Waimanu, Stupendemys | 296 |
+| 17 | Notobatrachus, Enchodus, Eldredgeops, Eryops, Hyperodapedon, Fruitafossor, Prodryas, Diplomystus, obří losos Oncorhynchus rastrosus, alka velká | 306 |
 
-Nové ilustrace vycházejí z již vybraných souborů, ve formátu WebP 1536 × 1024. Nové české karty mají základní údaje, poznávací znaky, šest tematických částí a zdroje. Zapojují se do stávajícího hledání, oblíbených, čtení a kvízu.
+Ilustrace mají formát WebP a rozměry 1536 × 1024. Nové české karty mají základní údaje, poznávací znaky, šest tematických částí a zdroje. Zapojují se do stávajícího hledání, oblíbených, čtení a kvízu.
+
+V dávce 17 přibyl do jurských obojživelníků pulec rodu *Notobatrachus* a do křídových ryb *Enchodus petrosus*. V neogénu se vedle megalodona objeví také obří losos s postranními zuby, který pravděpodobně filtroval drobnou potravu z vody. Čtvrtohorní ptáky doplňuje alka velká. [Ilustrace sedmnácté dávky](fauna-batch17.json).
 
 V dávce 16 získali druhého zástupce členovci v kambriu, ryby v ordoviku a karbonu, synapsidi v triasu, ryby a ptáci v juře, savci v křídě, ptáci v paleogénu a skupina dalších plazů v neogénu. Baminornis doplňuje archeopteryxe ve skupině jurských ptáků. U želvy Stupendemys lze hledat i dříve užívané jméno *Stupendemys geographicus*. [Ilustrace šestnácté dávky](fauna-batch16.json).
 
@@ -54,6 +57,10 @@ V dávce 9 pochází třicet obrázků z vybraných sad WebP a prvních deset z 
 - Rozpětí křídel u Argentavise a Pelagornise; rozměry konkrétních rekonstrukcí jsou označené jako odhady. Chybějící podklady se nenahrazují vymyšlenými čísly.
 
 Čtyři starší karty mají novou ilustraci. Jde o rody Baryonyx, Corythosaurus, Lambeosaurus a Euoplocephalus. U dalších šesti souhlasil vybraný soubor s dosavadní ilustrací. [Všech 23 vybraných souborů](dinosaur-batch08.json).
+
+## Kontroly zdrojů 1010017
+
+V mobilním zobrazení o šířce 393 px měla každá z deseti doplněných kombinací dvě karty. U každého nového druhu se po výběru potravy a zadání vědeckého jména otevřel detail s pěti základními údaji a ilustrací WebP 1536 × 1024. Obsahové testy ověřily vyhledávání, oblíbené, kvíz a zachování všech 296 starších karet. Kontrola podkladů pro Android potvrdila 306 karet a 306 ilustrací.
 
 ## Kontroly zdrojů 1010016
 
