@@ -30,7 +30,7 @@
 
 Ilustrace mají formát WebP a rozměry 1536 × 1024. Nové české karty mají základní údaje, poznávací znaky, šest tematických částí a zdroje. Zapojují se do stávajícího hledání, oblíbených, čtení a kvízu.
 
-Dávka 18 přidává například australského obojživelníka *Koolasuchus cleelandi*, tanzanského plaza *Pakasuchus kapilimai* a klínatku *Lindenia heeri*. Klínatku známe podle jediného předního křídla. Na její ilustraci lze ve zvětšení rozlišit šest nohou, kterými se drží stébla. [Ilustrace osmnácté dávky](fauna-batch18.json).
+Dávka 18 přidává například australského obojživelníka *Koolasuchus cleelandi*, tanzanského plaza *Pakasuchus kapilimai* a klínatku *Lindenia heeri*. Klínatku známe podle jediného předního křídla. Ilustrace zachycuje klínatku na kameni. Postoj vychází z pozorování žijící příbuzné *Lindenia tetraphylla*. [Ilustrace osmnácté dávky](fauna-batch18.json).
 
 V dávce 17 přibyl do jurských obojživelníků pulec rodu *Notobatrachus* a do křídových ryb *Enchodus petrosus*. V neogénu se vedle megalodona objeví také obří losos s postranními zuby, který pravděpodobně filtroval drobnou potravu z vody. Čtvrtohorní ptáky doplňuje alka velká. [Ilustrace sedmnácté dávky](fauna-batch17.json).
 
@@ -63,7 +63,7 @@ V dávce 9 pochází třicet obrázků z vybraných sad WebP a prvních deset z 
 
 ## Kontroly zdrojů 1010018
 
-V mobilním zobrazení o šířce 393 px měla každá z deseti vybraných kombinací období a skupiny dva zástupce. Všech deset karet šlo otevřít podle vědeckého jména a ověřit pět základních údajů i načtení ilustrace 1536 × 1024. U klínatky byly samostatně zkontrolovány tři páry nohou, jejich dosednutí na stéblo a čtyři křídla. Obsahové testy pokryly vyhledávání, oblíbené, kvíz i zachování 306 starších karet. Kontrola podkladů pro Android ověřila 316 karet a 316 obrázků.
+V mobilním zobrazení o šířce 393 px měla každá z deseti vybraných kombinací období a skupiny dva zástupce. Všech deset karet šlo otevřít podle vědeckého jména a ověřit pět základních údajů i načtení ilustrace 1536 × 1024. U klínatky se kontrolovalo nasazení nohou pod přední částí hrudi a kontakt chodidel s kamenem. Obsahové testy pokryly vyhledávání, oblíbené, kvíz i zachování 306 starších karet. Kontrola podkladů pro Android ověřila 316 karet a 316 obrázků.
 
 ## Kontroly zdrojů 1010017
 

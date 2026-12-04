@@ -4108,6 +4108,16 @@
       "title": "Brown a Moll – přehled dokladů o způsobu života rohatých želv",
       "shortTitle": "Brown a Moll – přehled dokladů o způsobu života rohatých želv",
       "url": "https://www.thebhs.org/publications/the-herpetological-journal/volume-29-number-4-october-2019/1979-08-the-enigmatic-palaeoecology-and-palaeobiogeography-of-the-giant-horned-fossil-turtles-of-australasia-a-review-and-reanalysis-of-the-data/file"
+    },
+    "fauna18-odonata-thorax": {
+      "title": "Royal Entomological Society – stavba hrudi vážek",
+      "shortTitle": "Royal Entomological Society – stavba hrudi vážek",
+      "url": "https://www.royensoc.co.uk/understanding-insects/classification-of-insects/odonata/"
+    },
+    "fauna18-lindenia-postoj": {
+      "title": "John a Carol Curd – živá klínatka Lindenia tetraphylla na kameni",
+      "shortTitle": "John a Carol Curd – živá klínatka Lindenia tetraphylla na kameni",
+      "url": "https://www.odonata.org.uk/photos/Anisoptera/Lindenia%20tetraphylla/slides/Lindenia%20tetraphylla%20%28Bladetail%29%20male%202.htm"
     }
   },
   "dinosaurs": [
@@ -86144,16 +86154,18 @@
       "image": {
         "src": "images/lindenia-heeri.webp",
         "alt": {
-          "cs": "Klínatka s roztaženými čtyřmi křídly sedí na šikmém stéble. Tři páry článkovaných nohou objímají stéblo na šesti místech."
+          "cs": "Klínatka sedí nízko na plochém kameni u jezera. Pokrčené nohy se opírají o povrch blízko pod hrudí a dlouhý zadeček směřuje doprava."
         },
         "status": "working-reconstruction",
         "facing": "left",
         "note": {
-          "cs": "Z tohoto druhu se dochovalo jediné přední křídlo. Nohy, tělo, ostatní křídla i barvy jsou rekonstrukcí podle příbuzných vážek."
+          "cs": "Z druhu Lindenia heeri známe jediné přední křídlo. Postoj na kameni a polohu nohou ilustrace doplňuje podle žijící příbuzné Lindenia tetraphylla. Odhadem je také zbarvení těla."
         },
         "sourceIds": [
           "fauna18-lind",
-          "fauna18-legs"
+          "fauna18-legs",
+          "fauna18-odonata-thorax",
+          "fauna18-lindenia-postoj"
         ]
       },
       "facts": [
@@ -86303,12 +86315,13 @@
               "claims": [
                 {
                   "text": {
-                    "cs": "Dnešní dospělé vážky mají na hrudi tři páry článkovaných nohou a dva páry křídel. Těchto proporcí se drží rekonstrukce. Zkamenělina druhu Lindenia heeri nohy nezachovala."
+                    "cs": "Dospělé vážky mají tři páry nohou. Hruď je skloněná tak, že nohy vyrůstají blízko hlavy, zatímco křídla jsou nasazená více vzadu. U druhu Lindenia heeri se nohy nezachovaly."
                   },
                   "confidence": "evidence",
                   "sourceIds": [
                     "fauna18-legs",
-                    "fauna18-lind"
+                    "fauna18-lind",
+                    "fauna18-odonata-thorax"
                   ]
                 }
               ]
