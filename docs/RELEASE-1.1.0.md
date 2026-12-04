@@ -63,7 +63,7 @@ V dávce 9 pochází třicet obrázků z vybraných sad WebP a prvních deset z 
 
 ## Kontroly zdrojů 1010018
 
-V mobilním zobrazení o šířce 393 px měla každá z deseti vybraných kombinací období a skupiny dva zástupce. Všech deset karet šlo otevřít podle vědeckého jména a ověřit pět základních údajů i načtení ilustrace 1536 × 1024. U klínatky se kontrolovalo nasazení nohou pod přední částí hrudi a kontakt chodidel s kamenem. Obsahové testy pokryly vyhledávání, oblíbené, kvíz i zachování 306 starších karet. Kontrola podkladů pro Android ověřila 316 karet a 316 obrázků.
+V mobilním zobrazení o šířce 393 px měla každá z deseti vybraných kombinací období a skupiny dva zástupce. Všech deset karet šlo otevřít podle vědeckého jména a ověřit pět základních údajů i načtení ilustrace 1536 × 1024. U klínatky se kontrolovalo nasazení nohou pod přední částí hrudi, kontakt chodidel s kamenem a viditelnost všech čtyř křídel v mobilním náhledu. Obsahové testy pokryly vyhledávání, oblíbené, kvíz i zachování 306 starších karet. Kontrola podkladů pro Android ověřila 316 karet a 316 obrázků.
 
 ## Kontroly zdrojů 1010017
 
