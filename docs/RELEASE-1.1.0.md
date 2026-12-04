@@ -1,6 +1,6 @@
 # Dino Atlas 1.1.0 — souhrn novinek
 
-**29. 11. 2026.** Pracovní větev `feature/paleozoic-1.0.0` obsahuje **306 zvířat a 306 ilustrací** pro verzi 1.1.0 (1010017). Deset dalších skupin má ve svém období dvě karty.
+**4. 12. 2026.** Pracovní větev `feature/paleozoic-1.0.0` obsahuje **316 zvířat a 316 ilustrací** pro verzi 1.1.0 (1010018). V deseti dalších kombinacích skupiny a období lze vybrat ze dvou druhů.
 
 ## Nový obsah
 
@@ -26,8 +26,11 @@
 | 15 | Micrascidites pauciradiatus | 287 |
 | 16 | Sidneyia, Sacabambaspis, Falcatus, Placerias, Leedsichthys, Baminornis, Didelphodon, Waimanu, Stupendemys | 296 |
 | 17 | Notobatrachus, Enchodus, Eldredgeops, Eryops, Hyperodapedon, Fruitafossor, Prodryas, Diplomystus, obří losos Oncorhynchus rastrosus, alka velká | 306 |
+| 18 | Metaspriggina, Ianthasaurus, Acanthodes, Gerrothorax, Tritylodon, Koolasuchus, Pakasuchus, Allaeochelys, klínatka Lindenia heeri, rohatá želva Meiolania | 316 |
 
 Ilustrace mají formát WebP a rozměry 1536 × 1024. Nové české karty mají základní údaje, poznávací znaky, šest tematických částí a zdroje. Zapojují se do stávajícího hledání, oblíbených, čtení a kvízu.
+
+Dávka 18 přidává například australského obojživelníka *Koolasuchus cleelandi*, tanzanského plaza *Pakasuchus kapilimai* a klínatku *Lindenia heeri*. Klínatku známe podle jediného předního křídla. Na její ilustraci lze ve zvětšení rozlišit šest nohou, kterými se drží stébla. [Ilustrace osmnácté dávky](fauna-batch18.json).
 
 V dávce 17 přibyl do jurských obojživelníků pulec rodu *Notobatrachus* a do křídových ryb *Enchodus petrosus*. V neogénu se vedle megalodona objeví také obří losos s postranními zuby, který pravděpodobně filtroval drobnou potravu z vody. Čtvrtohorní ptáky doplňuje alka velká. [Ilustrace sedmnácté dávky](fauna-batch17.json).
 
@@ -57,6 +60,10 @@ V dávce 9 pochází třicet obrázků z vybraných sad WebP a prvních deset z 
 - Rozpětí křídel u Argentavise a Pelagornise; rozměry konkrétních rekonstrukcí jsou označené jako odhady. Chybějící podklady se nenahrazují vymyšlenými čísly.
 
 Čtyři starší karty mají novou ilustraci. Jde o rody Baryonyx, Corythosaurus, Lambeosaurus a Euoplocephalus. U dalších šesti souhlasil vybraný soubor s dosavadní ilustrací. [Všech 23 vybraných souborů](dinosaur-batch08.json).
+
+## Kontroly zdrojů 1010018
+
+V mobilním zobrazení o šířce 393 px měla každá z deseti vybraných kombinací období a skupiny dva zástupce. Všech deset karet šlo otevřít podle vědeckého jména a ověřit pět základních údajů i načtení ilustrace 1536 × 1024. U klínatky byly samostatně zkontrolovány tři páry nohou, jejich dosednutí na stéblo a čtyři křídla. Obsahové testy pokryly vyhledávání, oblíbené, kvíz i zachování 306 starších karet. Kontrola podkladů pro Android ověřila 316 karet a 316 obrázků.
 
 ## Kontroly zdrojů 1010017
 
