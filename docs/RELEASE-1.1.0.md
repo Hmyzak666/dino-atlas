@@ -1,0 +1,129 @@
+# Dino Atlas 1.1.0 — souhrn novinek
+
+**5. 12. 2026.** Pracovní větev `feature/paleozoic-1.0.0` obsahuje **326 zvířat a 326 ilustrací** pro verzi 1.1.0 (1010019). V deseti dalších kombinacích skupiny a období lze vybrat ze dvou druhů.
+
+## Nový obsah
+
+| Dávka | Nová zvířata | Celkem v atlasu |
+|---|---|---|
+| 1 | Paraceratherium, Basilosaurus, Deinotherium, Gastornis, Hyaenodon, Megalodon, Phorusrhacos, Arsinoitherium, Rhizosmilodon, Chalicotherium | 122 |
+| 2 | Megatherium, Uintatherium, Entelodon, Gomphotherium, Argentavis, Mesohippus, Megacerops, Ambulocetus, Platybelodon, Samotherium | 132 |
+| 3 | Amphicyon, Eohippus, Dorudon, Deinogalerix, Merycoidodon, Pelagornis, Teleoceras, Synthetoceras, Daeodon, Aepycamelus | 142 |
+| 4 | Mamut srstnatý, nosorožec srstnatý, Smilodon, velejelen, Glyptodon, lev jeskynní, medvěd jeskynní, Bootherium, Diprotodon, Thylacoleo | 152 |
+| 5 | Pratur, moa, pravlk, mastodont americký, bobr obrovský, Procoptodon, Doedicurus, Toxodon, Megalania, Macrauchenia | 162 |
+| 6 | Elasmotherium, medvěd krátkočelý, Titanoboa, Hyracodon, Moeritherium, Pakicetus, Enhydriodon, Sivatherium, Homotherium, Dromornis | 172 |
+| 7 | Peltephilus, Carcharodontosaurus, Giganotosaurus, Albertosaurus, Baryonyx, Suchomimus, Amargasaurus, Shunosaurus, Euoplocephalus, Corythosaurus, Lambeosaurus | 183 |
+| 8 | Stenonychosaurus, Tenontosaurus, Scelidosaurus, Falcarius, Australovenator, Skorpiovenator, Saurolophus, Guanlong, Monolophosaurus, Marshosaurus, Borealopelta, Einiosaurus, Udanoceratops | 196 |
+| 9a | Cretapsara, Pemphix, Kalligramma, Saurichthys, Dapedium, Xiphactinus, Mastodonsaurus, Dactylioceras, Repenomamus, Confuciusornis | 206 |
+| 9b | Triamyxa, Encrinus, Atopodentatus, Juracimbrophlebia, Mesolimulus, Antrimpos, Gryphaea, Protoischnurus, Ceratomyrmex, Hesperornis | 216 |
+| 9c | Ottoia, Didymograptus, Favosites, Mucrospirifer, Archimedes, Ceratites, Clypeus, Ventriculites, Eophyllium, Paradoryphoribius | 226 |
+| 9d | Meganeuropsis, Horridonia, Deltoblastus, Eurydesma, Acanthocladia, zrnovka sprašová, Copris pristinus, větevník dlanitý, Ditrupa, Panagrolaimus | 236 |
+| 10 | Thecodontosaurus, Huayangosaurus, Sinosauropteryx, Vauxia, Constellaria, Pentamerus, Calceola, Esconites, Campanile, Clypeaster | 246 |
+| 11 | Ctenorhabdotus, Plumulites, Furcaster, Dendropupa, Waagenophyllum, Colospongia, Pygope, Nipponites, Proplebeia, mechovka hadovitá | 256 |
+| 12 | Haikouichthys, Archaeothyris, Lystrosaurus, Proganochelys, Rugosodon, Beelzebufo, Simosuchus, Knightia, Purussaurus, štika z Nogaisku | 266 |
+| 13 | Karaurus, Opisthiamimus, Kayentatherium, Fossiomanus, Thaumastosaurus, velemlok Scheuchzerův, leiopelma z Waitoma, Palaeophis, Pacifichelys, Promissum | 276 |
+| 14 | Panderodus, Palmatolepis, Lochriea, Khmeria, Toscanisoma, Didemnum cassianum, Didemnoides moreti, Cystodytes, Bonetia acuta, kožatka velká | 286 |
+| 15 | Micrascidites pauciradiatus | 287 |
+| 16 | Sidneyia, Sacabambaspis, Falcatus, Placerias, Leedsichthys, Baminornis, Didelphodon, Waimanu, Stupendemys | 296 |
+| 17 | Notobatrachus, Enchodus, Eldredgeops, Eryops, Hyperodapedon, Fruitafossor, Prodryas, Diplomystus, obří losos Oncorhynchus rastrosus, alka velká | 306 |
+| 18 | Metaspriggina, Ianthasaurus, Acanthodes, Gerrothorax, Tritylodon, Koolasuchus, Pakasuchus, Allaeochelys, klínatka Lindenia heeri, rohatá želva Meiolania | 316 |
+| 19 | Shankouclava, ostrorep Paleolimulus, Potanichthys, Sphenofontis, Montirictus, mořská želva Puppigerus, mlž Venericor, Phosphotriton, žába Latonia, škvor obrovský | 326 |
+
+Ilustrace mají formát WebP a rozměry 1536 × 1024. Nové české karty mají základní údaje, poznávací znaky, šest tematických částí a zdroje. Zapojují se do stávajícího hledání, oblíbených, čtení a kvízu.
+
+Dávka 19 přidává například rybu *Potanichthys xingyiensis* se dvěma páry ploutví uzpůsobených ke klouzání a obojživelníka *Phosphotriton sigei*, jehož fosilie obsahuje kosti spolknuté žáby. Podobu škvora obrovského lze porovnat s dochovanými muzejními exempláři. U druhu *Montirictus kuwajimaensis* jsou doložené zuby, takže rekonstrukce těla vychází z příbuzných tritylodontidů. [Ilustrace devatenácté dávky](fauna-batch19.json).
+
+Dávka 18 přidává například australského obojživelníka *Koolasuchus cleelandi*, tanzanského plaza *Pakasuchus kapilimai* a klínatku *Lindenia heeri*. Klínatku známe podle jediného předního křídla. Ilustrace zachycuje klínatku na kameni. Postoj vychází z pozorování žijící příbuzné *Lindenia tetraphylla*. [Ilustrace osmnácté dávky](fauna-batch18.json).
+
+V dávce 17 přibyl do jurských obojživelníků pulec rodu *Notobatrachus* a do křídových ryb *Enchodus petrosus*. V neogénu se vedle megalodona objeví také obří losos s postranními zuby, který pravděpodobně filtroval drobnou potravu z vody. Čtvrtohorní ptáky doplňuje alka velká. [Ilustrace sedmnácté dávky](fauna-batch17.json).
+
+V dávce 16 získali druhého zástupce členovci v kambriu, ryby v ordoviku a karbonu, synapsidi v triasu, ryby a ptáci v juře, savci v křídě, ptáci v paleogénu a skupina dalších plazů v neogénu. Baminornis doplňuje archeopteryxe ve skupině jurských ptáků. U želvy Stupendemys lze hledat i dříve užívané jméno *Stupendemys geographicus*. [Ilustrace šestnácté dávky](fauna-batch16.json).
+
+V dávce 15 přibyla sumka známá podle vápenitých jehlic typu *Micrascidites pauciradiatus* z pozdního pleistocénu Rudého moře. Jedna ilustrace ukazuje čtyři mohutné paprsky ve zvětšení. Dosavadní karta rodu Mesosaurus je nově přístupná také z filtru pro mořské plazy, protože obýval slané vnitrozemské moře. [Ilustrace patnácté dávky](fauna-batch15.json).
+
+Dávka 14 doplňuje do skupiny raných strunatců po jednom zástupci pro každé období od siluru po neogén. U koloniálních sumek karty rozlišují dochované jehlice či destičky a předpokládaný vzhled živé kolonie. Australské nálezy rodu Cystodytes jsou vedené na úrovni rodu. U permské Khmerie je vyznačené nejisté zařazení. Kožatku velkou ve čtvrtohorách dokládají pravěké nálezy z Ománu. [Ilustrace čtrnácté dávky](fauna-batch14.json).
+
+V dávce 13 mají obojživelníci nové zástupce v juře, paleogénu, neogénu i čtvrtohorách. Synapsidi přibyli v juře a křídě, další plazi v juře a mořští plazi v paleogénu a neogénu. Rané strunatce v ordoviku zastupuje konodont Promissum. [Ilustrace třinácté dávky](fauna-batch13.json).
+
+V dávce 12 přibyly ryby pro kambrium, paleogén a čtvrtohory, synapsidi pro karbon a trias, další plazi pro trias, křídu a neogén, savec pro juru a obojživelník pro křídu. U štiky z Nogaisku karta uvádí, které části vycházejí z nalezených kostí a které z žijících příbuzných. [Ilustrace dvanácté dávky](fauna-batch12.json).
+
+V dávce 11 má amonit *Nipponites mirabilis* vybranou druhou ilustraci s těsněji vinutou schránkou. U mechovky hadovité karta rozlišuje nález z pleistocénu a pozorování dnešních kolonií. [Vybrané ilustrace a jejich kontrolní součty](fauna-batch11.json).
+
+V dávce 10 je pro druh *Campanile giganteum* vybrána druhá ilustrace s upraveným rypcem a tykadly podle žijícího příbuzného. [Původ a kontrolní součty deseti ilustrací](fauna-batch10.json).
+
+V dávce 9 pochází třicet obrázků z vybraných sad WebP a prvních deset z původních PNG. [Původ a kontrolní součty předchozích čtyřiceti ilustrací](fauna-batch09.json).
+
+## Filtry a srovnání
+
+- V nabídce potravy lze vybrat filtrátory. Další způsoby výživy, například požírání bakterií nebo trusu, spadají pod „Jiná potrava“.
+- Skupiny Savci a Ptáci. Archeopteryx se zobrazuje mezi jurskými ptáky i dinosaury pod jednou kartou se společným stavem oblíbených.
+- Tradiční filtr Třetihory, členěný na paleogén a neogén.
+- Filtr Čtvrtohory s Megatheriem a dvaceti dalšími zvířaty; osm nových savců, moa a Megalania v páté dávce.
+- Informační texty nových skupin a období dostupné offline.
+- Rozpětí křídel u Argentavise a Pelagornise; rozměry konkrétních rekonstrukcí jsou označené jako odhady. Chybějící podklady se nenahrazují vymyšlenými čísly.
+
+Čtyři starší karty mají novou ilustraci. Jde o rody Baryonyx, Corythosaurus, Lambeosaurus a Euoplocephalus. U dalších šesti souhlasil vybraný soubor s dosavadní ilustrací. [Všech 23 vybraných souborů](dinosaur-batch08.json).
+
+## Kontroly zdrojů 1010019
+
+Na šířce 393 px se u všech deseti nových druhů zobrazily přesně dvě karty po výběru období a skupiny. Po výběru potravy a zadání vědeckého jména se otevřel správný detail s pěti základními údaji a ilustrací WebP 1536 × 1024. U škvora obrovského jsou na obrázku vidět tři páry nohou na hrudi, dvě tykadla a zadní kleště. Testy prošly pro vyhledávání, oblíbené a kvíz. Kontrola podkladů pro Android ověřila 326 karet a 326 ilustrací.
+
+## Kontroly zdrojů 1010018
+
+V mobilním zobrazení o šířce 393 px měla každá z deseti vybraných kombinací období a skupiny dva zástupce. Všech deset karet šlo otevřít podle vědeckého jména a ověřit pět základních údajů i načtení ilustrace 1536 × 1024. U klínatky se kontrolovalo nasazení nohou pod přední částí hrudi, kontakt chodidel s kamenem a viditelnost všech čtyř křídel v mobilním náhledu. Obsahové testy pokryly vyhledávání, oblíbené, kvíz i zachování 306 starších karet. Kontrola podkladů pro Android ověřila 316 karet a 316 obrázků.
+
+## Kontroly zdrojů 1010017
+
+V mobilním zobrazení o šířce 393 px měla každá z deseti doplněných kombinací dvě karty. U každého nového druhu se po výběru potravy a zadání vědeckého jména otevřel detail s pěti základními údaji a ilustrací WebP 1536 × 1024. Obsahové testy ověřily vyhledávání, oblíbené, kvíz a zachování všech 296 starších karet. Kontrola podkladů pro Android potvrdila 306 karet a 306 ilustrací.
+
+## Kontroly zdrojů 1010016
+
+Na mobilním zobrazení měla každá z devíti doplněných kombinací období a skupiny dvě karty. Po výběru potravy a zadání vědeckého jména se u všech devíti zvířat otevřel správný detail s ilustrací 1536 × 1024. Testy ověřily vyhledání podle dalších názvů, výběr oblíbených, účast v kvízu, všech 287 dřívějších záznamů i kontrolní součty nových obrázků. Kontrola podkladů pro Android potvrdila 296 karet a 296 ilustrací.
+
+## Kontroly zdrojů 1010015
+
+Mobilní prohlížeč otevřel Micrascidites po výběru čtvrtohor, skupiny raných strunatců, potravy a vědeckého jména. Ilustrace se načetla v rozlišení 1536 × 1024. Oba permské filtry otevřely stejnou kartu Mesosaura. Kontrola potvrdila zachování 286 starších záznamů a přítomnost všech 287 ilustrací.
+
+## Kontroly zdrojů 1010014
+
+Na mobilním zobrazení šlo v každé z deseti původně prázdných kombinací otevřít právě jednu kartu a načíst její ilustraci 1536 × 1024. Prošlo i hledání podle názvu a filtrování podle potravy. Obsahové testy ověřily všech 276 dřívějších záznamů, zdrojové odkazy v nových kartách, obrázky a volby v kvízu. Kontrola podkladů pro Android našla 286 zvířat a 286 ilustrací.
+
+## Kontroly zdrojů 1010013
+
+Mobilní prohlížeč zobrazil v každé z deseti dříve prázdných kombinací jedinou odpovídající kartu. Vyhledání vědeckého jména i otevření ilustrace 1536 × 1024 prošlo u všech deseti druhů. Testy ověřily zařazení, kvíz, směr ilustrací a zachování původních 266 záznamů. Kontrola podkladů pro Android našla 276 zvířat a 276 obrázků.
+
+## Kontroly zdrojů 1010012
+
+V mobilním Chromiu se všech deset nových karet otevřelo přes odpovídající období, skupinu, potravu a vědecké jméno. V detailu se načetly jejich ilustrace 1536 × 1024. Archeopteryx se zobrazil mezi jurskými ptáky i dinosaury a obě zobrazení sdílela označení oblíbené karty. Testy atlasu, kvízu a kontroly zdrojů pro Android prošly se všemi 266 zvířaty a obrázky.
+
+## Kontroly zdrojů 1010011
+
+Obsahové a mobilní testy prošly. U všech deseti nových druhů se v Chromiu po výběru skupiny, období, potravy a vědeckého názvu otevřela správná karta a načetl se obrázek 1536 × 1024. U druhu *Plumulites bengtsoni* zobrazuje atlas vybranou ilustraci hlavou doprava podle pravidla pro nejistou potravu. Kontrola zdrojů pro Android našla 256 karet a 256 obrázků.
+
+## Kontroly zdrojů 1010010
+
+Obsahové testy ověřily zařazení druhů, vyhledávání, kvíz a shodu všech deseti ilustrací se schváleným výběrem. V mobilním zobrazení Chromia se každá nová karta otevřela přes kombinaci filtrů a vědeckého jména. V detailu se načetl příslušný obrázek v rozlišení 1536 × 1024. Kontrola zdrojů pro Android našla všech 246 karet a obrázků.
+
+## Kontroly zdrojů 1010009
+
+Kontrola vstupů pro Android načetla 236 karet se samostatnými obrázky. Obsahové testy ověřily vyhledávání a kvíz pro všech 40 přírůstků a shodu obrázků s výběrem. V Chromiu prošly testy mobilního rozhraní včetně filtrů, navigace, čtení a zvětšení obrázku.
+
+## Kontroly sestavení 1010008
+
+Kontrola balení pro Android ověřila 196 karet a 196 obrázků. V mobilním zobrazení prohlížeče prošlo všech 23 vybraných ilustrací otevřením z galerie do detailu. Všechny se načetly v rozlišení 1536 × 1024 a aplikace zachovala jejich vybraný směr.
+
+## Kontroly předchozího sestavení 1010007
+
+Obsahové a regresní kontroly prošly včetně zachování všech předchozích záznamů, obrazů a zdrojů. Podklady pro Android sestavení prošly kontrolou pro 183 zvířat a 183 obrázků. Vizuální UI a telefonní ověření čeká; místní Chromium blokuje prostředí. Všechna domluvená zvířata jsou vložena a zdroje připravené k sestavení APK.
+
+[První dávka a návod na PC](CENOZOIC-BATCH01.md) · [Druhá dávka](CENOZOIC-BATCH02.md).
+
+[Sestavení na GitHubu z telefonu](BUILD-ON-GITHUB.md) · [Třetí dávka](CENOZOIC-BATCH03.md).
+
+[Čtvrtá dávka](CENOZOIC-BATCH04.md). Z předání je nyní vloženo všech 71 nových položek.
+
+[Pátá dávka](CENOZOIC-BATCH05.md). Celý seznam je nyní dokončený.
+
+[Šestá dávka](CENOZOIC-BATCH06.md). U Arctoda je vysvětlená proměnlivost potravy, u Titanoboy modelová nejistota velikosti a u Dromornise nejistota jídelníčku.
+
+[Posledních 11 zvířat](FINAL-BATCH07.md). Vybrané obrázky použity beze změny; deset nových dinosaurů doplňuje 61 kenozoických živočichů.
