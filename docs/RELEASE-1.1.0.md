@@ -1,6 +1,6 @@
 # Dino Atlas 1.1.0 — souhrn novinek
 
-**4. 12. 2026.** Pracovní větev `feature/paleozoic-1.0.0` obsahuje **316 zvířat a 316 ilustrací** pro verzi 1.1.0 (1010018). V deseti dalších kombinacích skupiny a období lze vybrat ze dvou druhů.
+**5. 12. 2026.** Pracovní větev `feature/paleozoic-1.0.0` obsahuje **326 zvířat a 326 ilustrací** pro verzi 1.1.0 (1010019). V deseti dalších kombinacích skupiny a období lze vybrat ze dvou druhů.
 
 ## Nový obsah
 
@@ -27,8 +27,11 @@
 | 16 | Sidneyia, Sacabambaspis, Falcatus, Placerias, Leedsichthys, Baminornis, Didelphodon, Waimanu, Stupendemys | 296 |
 | 17 | Notobatrachus, Enchodus, Eldredgeops, Eryops, Hyperodapedon, Fruitafossor, Prodryas, Diplomystus, obří losos Oncorhynchus rastrosus, alka velká | 306 |
 | 18 | Metaspriggina, Ianthasaurus, Acanthodes, Gerrothorax, Tritylodon, Koolasuchus, Pakasuchus, Allaeochelys, klínatka Lindenia heeri, rohatá želva Meiolania | 316 |
+| 19 | Shankouclava, ostrorep Paleolimulus, Potanichthys, Sphenofontis, Montirictus, mořská želva Puppigerus, mlž Venericor, Phosphotriton, žába Latonia, škvor obrovský | 326 |
 
 Ilustrace mají formát WebP a rozměry 1536 × 1024. Nové české karty mají základní údaje, poznávací znaky, šest tematických částí a zdroje. Zapojují se do stávajícího hledání, oblíbených, čtení a kvízu.
+
+Dávka 19 přidává například rybu *Potanichthys xingyiensis* se dvěma páry ploutví uzpůsobených ke klouzání a obojživelníka *Phosphotriton sigei*, jehož fosilie obsahuje kosti spolknuté žáby. Podobu škvora obrovského lze porovnat s dochovanými muzejními exempláři. U druhu *Montirictus kuwajimaensis* jsou doložené zuby, takže rekonstrukce těla vychází z příbuzných tritylodontidů. [Ilustrace devatenácté dávky](fauna-batch19.json).
 
 Dávka 18 přidává například australského obojživelníka *Koolasuchus cleelandi*, tanzanského plaza *Pakasuchus kapilimai* a klínatku *Lindenia heeri*. Klínatku známe podle jediného předního křídla. Ilustrace zachycuje klínatku na kameni. Postoj vychází z pozorování žijící příbuzné *Lindenia tetraphylla*. [Ilustrace osmnácté dávky](fauna-batch18.json).
 
@@ -60,6 +63,10 @@ V dávce 9 pochází třicet obrázků z vybraných sad WebP a prvních deset z 
 - Rozpětí křídel u Argentavise a Pelagornise; rozměry konkrétních rekonstrukcí jsou označené jako odhady. Chybějící podklady se nenahrazují vymyšlenými čísly.
 
 Čtyři starší karty mají novou ilustraci. Jde o rody Baryonyx, Corythosaurus, Lambeosaurus a Euoplocephalus. U dalších šesti souhlasil vybraný soubor s dosavadní ilustrací. [Všech 23 vybraných souborů](dinosaur-batch08.json).
+
+## Kontroly zdrojů 1010019
+
+Na šířce 393 px se u všech deseti nových druhů zobrazily přesně dvě karty po výběru období a skupiny. Po výběru potravy a zadání vědeckého jména se otevřel správný detail s pěti základními údaji a ilustrací WebP 1536 × 1024. U škvora obrovského jsou na obrázku vidět tři páry nohou na hrudi, dvě tykadla a zadní kleště. Testy prošly pro vyhledávání, oblíbené a kvíz. Kontrola podkladů pro Android ověřila 326 karet a 326 ilustrací.
 
 ## Kontroly zdrojů 1010018
 

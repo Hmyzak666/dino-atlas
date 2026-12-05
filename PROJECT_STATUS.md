@@ -1,4 +1,4 @@
-> **4. 12. 2026 · Dino Atlas 1.1.0 (1010018)** obsahuje 316 zvířat a 316 ilustrací. Druhého zástupce získali mimo jiné křídoví obojživelníci, neogenní členovci a čtvrtohorní plazi. [Přehled nových druhů](docs/RELEASE-1.1.0.md)
+> **5. 12. 2026 · Dino Atlas 1.1.0 (1010019)** obsahuje 326 zvířat a 326 ilustrací. Mezi novými druhy jsou triasová klouzavá ryba Potanichthys, eocenní obojživelník Phosphotriton a škvor obrovský ze Svaté Heleny. [Přehled nových druhů](docs/RELEASE-1.1.0.md)
 
 > **27. 11. 2026 · Dino Atlas 1.1.0 (1010010)** obsahuje 246 zvířat a 246 ilustrací. Přibyli tři dinosauři a sedm bezobratlých. [Přehled druhů](docs/RELEASE-1.1.0.md)
 
