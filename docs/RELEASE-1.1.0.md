@@ -1,6 +1,6 @@
 # Dino Atlas 1.1.0 — souhrn novinek
 
-**5. 12. 2026.** Pracovní větev `feature/paleozoic-1.0.0` obsahuje **326 zvířat a 326 ilustrací** pro verzi 1.1.0 (1010019). V deseti dalších kombinacích skupiny a období lze vybrat ze dvou druhů.
+**5. 12. 2026.** Pracovní větev `feature/paleozoic-1.0.0` obsahuje **336 zvířat a 336 ilustrací** pro verzi 1.1.0 (1010020). V deseti dalších kombinacích skupiny a období lze vybrat ze dvou druhů.
 
 ## Nový obsah
 
@@ -28,8 +28,11 @@
 | 17 | Notobatrachus, Enchodus, Eldredgeops, Eryops, Hyperodapedon, Fruitafossor, Prodryas, Diplomystus, obří losos Oncorhynchus rastrosus, alka velká | 306 |
 | 18 | Metaspriggina, Ianthasaurus, Acanthodes, Gerrothorax, Tritylodon, Koolasuchus, Pakasuchus, Allaeochelys, klínatka Lindenia heeri, rohatá želva Meiolania | 316 |
 | 19 | Shankouclava, ostrorep Paleolimulus, Potanichthys, Sphenofontis, Montirictus, mořská želva Puppigerus, mlž Venericor, Phosphotriton, žába Latonia, škvor obrovský | 326 |
+| 20 | Archeognathus, Wurmiella, Clydagnathus, Hindeodus, Paleodidemnum, Micrascidites vulgaris, kožatka Psephophorus, kareta obrovská, losos keta, vodní žába z Tegelenu | 336 |
 
 Ilustrace mají formát WebP a rozměry 1536 × 1024. Nové české karty mají základní údaje, poznávací znaky, šest tematických částí a zdroje. Zapojují se do stávajícího hledání, oblíbených, čtení a kvízu.
+
+Dvacátá dávka doplňuje do deseti skupin po druhém zástupci. U konodontů *Archeognathus primus* a *Hindeodus parvus* ilustrace ukazují odlišné tvary ústních prvků. U sumky *Micrascidites vulgaris* je zvětšená vápenitá jehlice. Dvě dosud žijící zvířata spojují s pravěkem konkrétní nálezy. Lebky karety obrovské pocházejí z neolitického Ománu a kosti lososa keta z raného holocénu na Aljašce. [Ilustrace dvacáté dávky](fauna-batch20.json).
 
 Dávka 19 přidává například rybu *Potanichthys xingyiensis* se dvěma páry ploutví uzpůsobených ke klouzání a obojživelníka *Phosphotriton sigei*, jehož fosilie obsahuje kosti spolknuté žáby. Podobu škvora obrovského lze porovnat s dochovanými muzejními exempláři. U druhu *Montirictus kuwajimaensis* jsou doložené zuby, takže rekonstrukce těla vychází z příbuzných tritylodontidů. [Ilustrace devatenácté dávky](fauna-batch19.json).
 
@@ -63,6 +66,20 @@ V dávce 9 pochází třicet obrázků z vybraných sad WebP a prvních deset z 
 - Rozpětí křídel u Argentavise a Pelagornise; rozměry konkrétních rekonstrukcí jsou označené jako odhady. Chybějící podklady se nenahrazují vymyšlenými čísly.
 
 Čtyři starší karty mají novou ilustraci. Jde o rody Baryonyx, Corythosaurus, Lambeosaurus a Euoplocephalus. U dalších šesti souhlasil vybraný soubor s dosavadní ilustrací. [Všech 23 vybraných souborů](dinosaur-batch08.json).
+
+## Ilustrace dvacáté dávky
+
+| Ordovik až křída | Paleogén až čtvrtohory |
+|---|---|
+| [![Na tmavé břidlici leží ve zvětšení jeden krátký hřebínkovitý prvek s řadou silných kuželovitých hrotů.](../images/archeognathus-primus.webp)](../images/archeognathus-primus.webp)<br>Archeognathus primus · část ústního aparátu | [![Na tmavém pozadí je silně zvětšená světlá jehlice s krátkými, na koncích otupenými kužely, které míří do všech stran.](../images/micrascidites-vulgaris.webp)](../images/micrascidites-vulgaris.webp)<br>Micrascidites vulgaris · vápenitá jehlice |
+| [![Štíhlý bezčelistní obratlovec s výrazným okem plave v zelené silurské vodě.](../images/wurmiella-excavata.webp)](../images/wurmiella-excavata.webp)<br>Wurmiella excavata · silur | [![Mořská želva se dvěma dlouhými předními ploutvemi plave nad písčitým dnem. Na klenutém hřbetě jsou patrné podélné vyvýšeniny.](../images/psephophorus-polygonus.webp)](../images/psephophorus-polygonus.webp)<br>Psephophorus polygonus · kožatka z Devínské Nové Vsi |
+| [![Štíhlý průsvitný konodont s nápadným okem, svalovými pásy na boku a ocasní ploutví proplouvá nad mělkým dnem.](../images/clydagnathus-windsorensis.webp)](../images/clydagnathus-windsorensis.webp)<br>Clydagnathus windsorensis · karbon | [![Kareta s olivově hnědým štítkovaným krunýřem a širokými předními ploutvemi se pohybuje po mokrém písku u ománského pobřeží.](../images/chelonia-mydas.webp)](../images/chelonia-mydas.webp)<br>Chelonia mydas · kareta obrovská |
+| [![Na světlém vápenci leží zvětšená rekonstrukce úzkého prvku s jedním vysokým hrotem a řadou menších výběžků.](../images/hindeodus-parvus.webp)](../images/hindeodus-parvus.webp)<br>Hindeodus parvus · část ústního aparátu | [![Samec lososa s nepravidelnými příčnými pruhy a zahnutou čelistí plave nad štěrkovým dnem aljašské řeky.](../images/oncorhynchus-keta.webp)](../images/oncorhynchus-keta.webp)<br>Oncorhynchus keta · losos keta |
+| [![Nízká přisedlá kolonie sumek s jemnými otvory na povrchu pokrývá část kamene na mořském dně.](../images/paleodidemnum-galbulus.webp)](../images/paleodidemnum-galbulus.webp)<br>Paleodidemnum galbulus · rekonstrukce kolonie | [![Širokohlavá žába s krátkými předními končetinami a mohutnou zadní nohou zakončenou plovací blánou plave nad listím na dně.](../images/palaeobatrachus-eurydices.webp)](../images/palaeobatrachus-eurydices.webp)<br>Palaeobatrachus eurydices · žába z Tegelenu |
+
+## Kontroly zdrojů 1010020
+
+Při šířce 393 px šlo všech deset nových karet otevřít přes období, skupinu, potravu a vědecké jméno. Každá z deseti skupin měla pro vybrané období dva zástupce. Všechny nové ilustrace se v detailu načetly v rozlišení 1536 × 1024. Obsahové testy ověřily vyhledávání, oblíbené, kvíz a shodu všech 326 starších karet. Kontrola podkladů pro Android našla 336 karet a 336 ilustrací.
 
 ## Kontroly zdrojů 1010019
 
