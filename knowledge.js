@@ -342,7 +342,7 @@ window.DINO_KNOWLEDGE = {
     "sections": [
       [
         "Co sem patří",
-        "Permský Mesosaurus obýval slané vnitrozemské moře. Ve skupině najdeš také druhohorní ryboještěry a plesiosaury, eocenního hada Palaeophis a mořské želvy."
+        "Permský Mesosaurus obýval slané vnitrozemské moře. Pro srovnání tu najdeš i vodního plaza Tangasaura, u kterého slanost vody neznáme. Patří sem také ryboještěři, plesiosauři, eocenní had Palaeophis a mořské želvy."
       ],
       [
         "Typické znaky",
@@ -361,7 +361,8 @@ window.DINO_KNOWLEDGE = {
       "https://www.nhm.ac.uk/discover/the-triassic-period-the-rise-of-the-dinosaurs.html",
       "https://doi.org/10.4202/app.00442.2017",
       "https://doi.org/10.3390/jmse9111188",
-      "https://doi.org/10.7717/peerj.13866"
+      "https://doi.org/10.7717/peerj.13866",
+      "https://www.collectionscanada.ca/obj/thesescanada/vol2/QMM/TC-QMM-77069.pdf#page=147"
     ]
   },
   "arthropod": {
@@ -595,7 +596,7 @@ window.DINO_KNOWLEDGE = {
 },
 "mammal": {
   "title": "Savci",
-  "range": "Mammalia",
+  "range": "Savci a jejich blízcí příbuzní",
   "sections": [
     [
       "Společné znaky",
@@ -603,11 +604,12 @@ window.DINO_KNOWLEDGE = {
     ],
     [
       "Rozmanitost",
-      "Savci žijí na souši i ve vodě. Ne každý vyhynulý savec byl dinosaurem."
+      "Savci žijí na souši i ve vodě. V atlasu tu najdeš i jejich blízké příbuzné, třeba jurské Maiopatagium, které dokázalo plachtit mezi stromy."
     ]
   ],
   "sources": [
-    "https://www.si.edu/spotlight/mammals"
+    "https://www.si.edu/spotlight/mammals",
+    "https://www.nature.com/articles/nature23476"
   ]
 },
 "bird": {

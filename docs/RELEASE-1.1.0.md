@@ -1,6 +1,6 @@
 # Dino Atlas 1.1.0 — souhrn novinek
 
-**5. 12. 2026.** Pracovní větev `feature/paleozoic-1.0.0` obsahuje **336 zvířat a 336 ilustrací** pro verzi 1.1.0 (1010020). V deseti dalších kombinacích skupiny a období lze vybrat ze dvou druhů.
+**6. 12. 2026.** Pracovní větev `feature/paleozoic-1.0.0` obsahuje **346 zvířat a 346 ilustrací** pro verzi 1.1.0 (1010021). Po výběru období a skupiny teď každá neprázdná kombinace nabízí alespoň dva živočichy. [Prohlédnout novou desítku](#galerie-21).
 
 ## Nový obsah
 
@@ -29,8 +29,13 @@
 | 18 | Metaspriggina, Ianthasaurus, Acanthodes, Gerrothorax, Tritylodon, Koolasuchus, Pakasuchus, Allaeochelys, klínatka Lindenia heeri, rohatá želva Meiolania | 316 |
 | 19 | Shankouclava, ostrorep Paleolimulus, Potanichthys, Sphenofontis, Montirictus, mořská želva Puppigerus, mlž Venericor, Phosphotriton, žába Latonia, škvor obrovský | 326 |
 | 20 | Archeognathus, Wurmiella, Clydagnathus, Hindeodus, Paleodidemnum, Micrascidites vulgaris, kožatka Psephophorus, kareta obrovská, losos keta, vodní žába z Tegelenu | 336 |
+| 21 | Caudicriodus, Clarkina, Tangasaurus, Diplinthos, Bonetia brevis, Rigaudia, Bandringa, Maiopatagium, Ichthyornis, dronte mauricijský | 346 |
 
 Ilustrace mají formát WebP a rozměry 1536 × 1024. Nové české karty mají základní údaje, poznávací znaky, šest tematických částí a zdroje. Zapojují se do stávajícího hledání, oblíbených, čtení a kvízu.
+
+Dávka 21 přidává druhého zástupce do šesti kombinací období a skupiny. Třetí druh získaly ryby v karbonu, savci a jejich příbuzní v juře, ptáci v křídě a ptáci ve čtvrtohorách. *Tangasaurus mennelli* je vedený jako vodní plaz ve skupině Další plazi. Pro srovnání je dostupný i ve filtru Mořští plazi. Slanost vody na nalezišti je nejistá. Plachtař *Maiopatagium furculiferum* má označení „Příbuzný savců“. [Údaje o ilustracích](fauna-batch21.json).
+
+Samostatná oprava starší karty se týká [prstů plaza Sphenofontis velserae](../images/sphenofontis-velserae.webp). [Popis kostry](https://pmc.ncbi.nlm.nih.gov/articles/PMC8101455/) dokládá pět prstů na předních i zadních nohách. Počet karet se touto výměnou nemění.
 
 Dvacátá dávka doplňuje do deseti skupin po druhém zástupci. U konodontů *Archeognathus primus* a *Hindeodus parvus* ilustrace ukazují odlišné tvary ústních prvků. U sumky *Micrascidites vulgaris* je zvětšená vápenitá jehlice. Dvě dosud žijící zvířata spojují s pravěkem konkrétní nálezy. Lebky karety obrovské pocházejí z neolitického Ománu a kosti lososa keta z raného holocénu na Aljašce. [Ilustrace dvacáté dávky](fauna-batch20.json).
 
@@ -67,6 +72,18 @@ V dávce 9 pochází třicet obrázků z vybraných sad WebP a prvních deset z 
 
 Čtyři starší karty mají novou ilustraci. Jde o rody Baryonyx, Corythosaurus, Lambeosaurus a Euoplocephalus. U dalších šesti souhlasil vybraný soubor s dosavadní ilustrací. [Všech 23 vybraných souborů](dinosaur-batch08.json).
 
+## Galerie 21
+
+| Konodonti a sumky | Plazi, paryby, příbuzní savců a ptáci |
+|---|---|
+| [![Štíhlý konodont s velkým okem a průsvitným lemem ocasu se vlní nad úlomky lilijic na mořském dně.](../images/caudicriodus-woschmidti.webp)](../images/caudicriodus-woschmidti.webp)<br>Caudicriodus woschmidti · devonský konodont | [![Hnědavý plaz s dlouhým vysokým ocasem a čtyřmi končetinami nataženými dozadu plave nad listy na dně.](../images/tangasaurus-mennelli.webp)](../images/tangasaurus-mennelli.webp)<br>Tangasaurus mennelli · vodní plaz z permu |
+| [![Na šedé hornině leží zvětšená jantarově zbarvená destička s úzkým vystouplým hřebenem.](../images/clarkina-wangi.webp)](../images/clarkina-wangi.webp)<br>Clarkina wangi · část ústního aparátu | [![Mladá paryba s mimořádně dlouhým plochým rypcem a dvěma hřbetními ploutvemi plave těsně nad dnem.](../images/bandringa-rayi.webp)](../images/bandringa-rayi.webp)<br>Bandringa rayi · mládě žraloka |
+| [![Na spodní straně kamene v prosluněné mořské mělčině roste světlá kolonie s drobnými póry a několika většími otvory.](../images/diplinthos-qatifensis.webp)](../images/diplinthos-qatifensis.webp)<br>Diplinthos qatifensis · jurská kolonie sumek | [![Pohled shora na drobného hnědého plachtaře. Na obou stranách těla má roztažené osrstěné blány a mezi zadníma nohama dlouhý štíhlý ocas.](../images/maiopatagium-furculiferum.webp)](../images/maiopatagium-furculiferum.webp)<br>Maiopatagium furculiferum · plachtící příbuzný savců |
+| [![Nízká oranžová kolonie sumek pokrývá tmavý kámen. Mezi drobnými hvězdicovitými otvory vynikají dvě větší ústí.](../images/bonetia-brevis.webp)](../images/bonetia-brevis.webp)<br>Bonetia brevis · kolonie sumek z miocénu | [![Štíhlý šedobílý pták letí s roztaženými křídly nad vlnami. Za hladkou špičkou pootevřeného zobáku jsou drobné zuby.](../images/ichthyornis-dispar.webp)](../images/ichthyornis-dispar.webp)<br>Ichthyornis dispar · ozubený pták z křídy |
+| [![Ze středu světlé kulovité jehlice vybíhají do všech stran tenké válcovité paprsky s plochými konci.](../images/rigaudia-multiradiata.webp)](../images/rigaudia-multiradiata.webp)<br>Rigaudia multiradiata · vápenitá jehlice sumky | [![Robustní nelétavý pták s velkým zahnutým zobákem, malými křídly a světlou chocholkou na konci těla kráčí lesem u vody.](../images/raphus-cucullatus.webp)](../images/raphus-cucullatus.webp)<br>Raphus cucullatus · dronte mauricijský |
+
+Na nové ilustraci plachtaře *Maiopatagium* je při pohledu shora vidět, jak mezi zadníma nohama vybíhá ocas. Na každé tlapce je pět prstů. [Studie popisující stavbu končetin a blan](https://www.nature.com/articles/nature23476).
+
 ## Ilustrace dvacáté dávky
 
 | Ordovik až křída | Paleogén až čtvrtohory |
@@ -76,6 +93,10 @@ V dávce 9 pochází třicet obrázků z vybraných sad WebP a prvních deset z 
 | [![Štíhlý průsvitný konodont s nápadným okem, svalovými pásy na boku a ocasní ploutví proplouvá nad mělkým dnem.](../images/clydagnathus-windsorensis.webp)](../images/clydagnathus-windsorensis.webp)<br>Clydagnathus windsorensis · karbon | [![Kareta s olivově hnědým štítkovaným krunýřem a širokými předními ploutvemi se pohybuje po mokrém písku u ománského pobřeží.](../images/chelonia-mydas.webp)](../images/chelonia-mydas.webp)<br>Chelonia mydas · kareta obrovská |
 | [![Na světlém vápenci leží zvětšená rekonstrukce úzkého prvku s jedním vysokým hrotem a řadou menších výběžků.](../images/hindeodus-parvus.webp)](../images/hindeodus-parvus.webp)<br>Hindeodus parvus · část ústního aparátu | [![Samec lososa s nepravidelnými příčnými pruhy a zahnutou čelistí plave nad štěrkovým dnem aljašské řeky.](../images/oncorhynchus-keta.webp)](../images/oncorhynchus-keta.webp)<br>Oncorhynchus keta · losos keta |
 | [![Nízká přisedlá kolonie sumek s jemnými otvory na povrchu pokrývá část kamene na mořském dně.](../images/paleodidemnum-galbulus.webp)](../images/paleodidemnum-galbulus.webp)<br>Paleodidemnum galbulus · rekonstrukce kolonie | [![Širokohlavá žába s krátkými předními končetinami a mohutnou zadní nohou zakončenou plovací blánou plave nad listím na dně.](../images/palaeobatrachus-eurydices.webp)](../images/palaeobatrachus-eurydices.webp)<br>Palaeobatrachus eurydices · žába z Tegelenu |
+
+## Kontroly zdrojů 1010021
+
+Na šířce 393 px prošlo všech deset nových karet a opravený Sphenofontis kontrolou filtrů, hledání, pěti základních údajů a načtení obrázku v detailu. U všech jedenácti ilustrací se otevřel prohlížeč a fungovalo přiblížení na 150 %. Na zvětšených výřezech obou opravených zvířat se kontrolovalo napojení nohou a počet prstů. Kontrola dat ověřila všech 336 původních záznamů, nové otázky v kvízu i oblíbené. Kontrola podkladů pro Android potvrdila 346 karet a 346 obrázků.
 
 ## Kontroly zdrojů 1010020
 

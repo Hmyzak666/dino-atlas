@@ -1,4 +1,4 @@
-> **5. 12. 2026 · Dino Atlas 1.1.0 (1010020)** obsahuje 336 zvířat a 336 ilustrací. Přibyla například miocenní kožatka z dnešní Bratislavy, vodní žába z Tegelenu a losos keta z pravěké Aljašky. [Přehled nových druhů](docs/RELEASE-1.1.0.md)
+> **6. 12. 2026 · Dino Atlas 1.1.0 (1010021)** obsahuje 346 zvířat a 346 ilustrací. Přibyli například plachtař Maiopatagium, žralok Bandringa a dronte mauricijský. Opravené jsou také prsty plaza Sphenofontis. [Galerie nové desítky](docs/RELEASE-1.1.0.md#galerie-21)
 
 > **27. 11. 2026 · Dino Atlas 1.1.0 (1010010)** obsahuje 246 zvířat a 246 ilustrací. Přibyli tři dinosauři a sedm bezobratlých. [Přehled druhů](docs/RELEASE-1.1.0.md)
 

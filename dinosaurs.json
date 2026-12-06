@@ -4423,6 +4423,126 @@
       "title": "Doklad živočišné kořisti u příbuzné žáby rodu Palaeobatrachus",
       "shortTitle": "Doklad živočišné kořisti u příbuzné žáby rodu Palaeobatrachus",
       "url": "https://doi.org/10.1007/s12549-009-0019-z"
+    },
+    "fauna21-caud": {
+      "title": "Ústní aparát druhu Caudicriodus woschmidti",
+      "shortTitle": "Ústní aparát druhu Caudicriodus woschmidti",
+      "url": "https://www.tandfonline.com/doi/full/10.1080/14772019.2017.1354090"
+    },
+    "fauna21-clark": {
+      "title": "Mezinárodní stratigrafická komise – začátek posledního stupně permu",
+      "shortTitle": "Mezinárodní stratigrafická komise – začátek posledního stupně permu",
+      "url": "https://permian.stratigraphy.org/gssps/changhsingian-stage"
+    },
+    "fauna21-clarkp": {
+      "title": "Popis konodonta Clarkina wangi a profilu v Mej-šanu",
+      "shortTitle": "Popis konodonta Clarkina wangi a profilu v Mej-šanu",
+      "url": "https://permian.stratigraphy.org/files/permophiles/20121027152642493.pdf#page=18"
+    },
+    "fauna21-tanga": {
+      "title": "P. J. Currie – kostry a stavba těla plaza Tangasaurus",
+      "shortTitle": "P. J. Currie – kostry a stavba těla plaza Tangasaurus",
+      "url": "https://www.collectionscanada.ca/obj/thesescanada/vol2/QMM/TC-QMM-77069.pdf#page=147"
+    },
+    "fauna21-trock": {
+      "title": "Geologický přehled Tanzanie – fosilie ze souvrství u Tangy",
+      "shortTitle": "Geologický přehled Tanzanie – fosilie ze souvrství u Tangy",
+      "url": "https://sadc-gla.org/sadcreports/TAN03Tanzania.pdf#page=8"
+    },
+    "fauna21-pbdb": {
+      "title": "Paleobiology Database – naleziště plazů u Tangy",
+      "shortTitle": "Paleobiology Database – naleziště plazů u Tangy",
+      "url": "https://www.mindat.org/paleo_loc.php?id=51865"
+    },
+    "fauna21-did": {
+      "title": "Kanadský ústav pro rybolov a oceány – kolonie sumek rodu Didemnum",
+      "shortTitle": "Kanadský ústav pro rybolov a oceány – kolonie sumek rodu Didemnum",
+      "url": "https://publications.gc.ca/collections/collection_2007/dfo-mpo/Fs97-4-2788E.pdf#page=10"
+    },
+    "fauna21-band": {
+      "title": "Sallanová a Coates – růst a putování žraloka Bandringa",
+      "shortTitle": "Sallanová a Coates – růst a putování žraloka Bandringa",
+      "url": "https://www.tandfonline.com/doi/full/10.1080/02724634.2013.782875"
+    },
+    "fauna21-bsize": {
+      "title": "Michiganská univerzita – žraločí mláďata z pravěké delty",
+      "shortTitle": "Michiganská univerzita – žraločí mláďata z pravěké delty",
+      "url": "https://prod.lsa.umich.edu/eeb/news-events/all-news/archived-news/2014/04/ancient-sharks-reared-young-in-prehistoric-river-delta-nursery.html"
+    },
+    "fauna21-bfin": {
+      "title": "Bandringa – rekonstrukce kostry a ploutví",
+      "shortTitle": "Bandringa – rekonstrukce kostry a ploutví",
+      "url": "https://www.researchgate.net/figure/Reconstructions-of-Bandringa-Skeleton-based-on-juvenile-material-and-scaled-to-adult_fig4_262729036"
+    },
+    "fauna21-mai": {
+      "title": "Plachtící příbuzní savců z jurské Číny",
+      "shortTitle": "Plachtící příbuzní savců z jurské Číny",
+      "url": "https://www.nature.com/articles/nature23476"
+    },
+    "fauna21-mchi": {
+      "title": "Chicagská univerzita – plachtění mezi stromy v juře",
+      "shortTitle": "Chicagská univerzita – plachtění mezi stromy v juře",
+      "url": "https://news.uchicago.edu/story/first-winged-mammals-jurassic-period-discovered"
+    },
+    "fauna21-maifull": {
+      "title": "Maiopatagium – podrobný popis kostry a létacích blan",
+      "shortTitle": "Maiopatagium – podrobný popis kostry a létacích blan",
+      "url": "https://www.researchgate.net/publication/319018353_New_gliding_mammaliaforms_from_the_Jurassic"
+    },
+    "fauna21-mweight": {
+      "title": "Odhad hmotnosti čínských plachtících savců a jejich příbuzných",
+      "shortTitle": "Odhad hmotnosti čínských plachtících savců a jejich příbuzných",
+      "url": "https://www.cernet.edu.cn/rd/kexuetansuo/zui_xin_dong_tai/ji_yin_yan_jiu/201708/t20170811_1546945.shtml"
+    },
+    "fauna21-ich": {
+      "title": "Stavba lebky a původ ptačího zobáku u druhu Ichthyornis dispar",
+      "shortTitle": "Stavba lebky a původ ptačího zobáku u druhu Ichthyornis dispar",
+      "url": "https://www.nature.com/articles/s41586-018-0053-y"
+    },
+    "fauna21-yale": {
+      "title": "Yaleova univerzita – bezzubá špička zobáku a ozubené čelisti",
+      "shortTitle": "Yaleova univerzita – bezzubá špička zobáku a ozubené čelisti",
+      "url": "https://news.yale.edu/2018/05/02/scientists-find-first-bird-beak-right-under-their-noses"
+    },
+    "fauna21-iske": {
+      "title": "Ichthyornis – nové kostry, rozměry a odhady hmotnosti",
+      "shortTitle": "Ichthyornis – nové kostry, rozměry a odhady hmotnosti",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9762251/"
+    },
+    "fauna21-ifood": {
+      "title": "Stavba zubů křídových vodních ptáků a jejich potrava",
+      "shortTitle": "Stavba zubů křídových vodních ptáků a jejich potrava",
+      "url": "https://doi.org/10.1186/s12862-016-0753-6"
+    },
+    "fauna21-dlook": {
+      "title": "Příbuznost, vzhled a pojmenování dronta a samotářů",
+      "shortTitle": "Příbuznost, vzhled a pojmenování dronta a samotářů",
+      "url": "https://doi.org/10.1093/zoolinnean/zlae086"
+    },
+    "fauna21-dplace": {
+      "title": "Mauricius – fosilie z mokřadu Mare aux Songes",
+      "shortTitle": "Mauricius – fosilie z mokřadu Mare aux Songes",
+      "url": "https://repository.si.edu/bitstream/handle/10088/18486/vz_meijer_naturwissenschaften_2012.pdf#page=1"
+    },
+    "fauna21-dmass": {
+      "title": "Odhad hmotnosti dronta ze stehenních kostí",
+      "shortTitle": "Odhad hmotnosti dronta ze stehenních kostí",
+      "url": "https://peerj.com/articles/4110/"
+    },
+    "fauna21-dsize": {
+      "title": "Zoo Chleby – dronte mauricijský",
+      "shortTitle": "Zoo Chleby – dronte mauricijský",
+      "url": "https://www.zoochleby.cz/zvirata/dronte-maricijsky-286"
+    },
+    "fauna21-dfruit": {
+      "title": "Plodožraví živočichové a šíření semen na Mauriciu",
+      "shortTitle": "Plodožraví živočichové a šíření semen na Mauriciu",
+      "url": "https://www.nature.com/articles/s41467-023-36669-9"
+    },
+    "fauna21-dbone": {
+      "title": "Růst a přepeřování dronta podle stavby kostí",
+      "shortTitle": "Růst a přepeřování dronta podle stavby kostí",
+      "url": "https://www.nature.com/articles/s41598-017-08536-3"
     }
   },
   "dinosaurs": [
@@ -91924,6 +92044,2467 @@
                   "sourceIds": [
                     "fauna20-tegel",
                     "fauna20-tegelmore"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "caudicriodus-woschmidti",
+      "scientificName": "Caudicriodus woschmidti",
+      "taxonRank": "species",
+      "category": "early-chordate",
+      "period": "devonian",
+      "diet": "unknown",
+      "group": "Caudicriodus",
+      "taxonomy": [
+        "Chordata",
+        "Vertebrata",
+        "Conodonta",
+        "Icriodontidae"
+      ],
+      "aliases": [
+        "Icriodus woschmidti",
+        "konodont z lomu Kottwitz"
+      ],
+      "reviewedAt": "2026-12-06",
+      "quizEnabled": true,
+      "image": {
+        "src": "images/caudicriodus-woschmidti.webp",
+        "alt": {
+          "cs": "Štíhlý konodont s velkým okem a průsvitným lemem ocasu se vlní nad úlomky lilijic na mořském dně."
+        },
+        "status": "working-reconstruction",
+        "facing": "right",
+        "note": {
+          "cs": "Z rakouského naleziště známe ústní aparát. Podlouhlé tělo, oči a ocasní ploutev vycházejí ze vzácných otisků jiných konodontů. Zbarvení je domyšlené."
+        },
+        "sourceIds": [
+          "fauna21-caud",
+          "fauna20-granton"
+        ]
+      },
+      "facts": [
+        {
+          "label": {
+            "cs": "Období a stáří"
+          },
+          "value": {
+            "cs": "Raný devon, stupeň lochkov"
+          },
+          "confidence": "evidence",
+          "sourceIds": [
+            "fauna21-caud"
+          ]
+        },
+        {
+          "label": {
+            "cs": "Oblast nálezů"
+          },
+          "value": {
+            "cs": "Lom Kottwitz u obce Kirchfidisch na jihu rakouského Burgenlandu."
+          },
+          "confidence": "evidence",
+          "sourceIds": [
+            "fauna21-caud"
+          ]
+        },
+        {
+          "label": {
+            "cs": "Délka nebo rozměry"
+          },
+          "value": {
+            "cs": "Našel se soubor drobných tvrdých částí z úst. Celkovou délku tohoto jedince neznáme."
+          },
+          "confidence": "unknown",
+          "sourceIds": [
+            "fauna21-caud"
+          ]
+        },
+        {
+          "label": {
+            "cs": "Hmotnost"
+          },
+          "value": {
+            "cs": "Z ústního aparátu nedokážeme spolehlivě určit hmotnost zvířete."
+          },
+          "confidence": "unknown",
+          "sourceIds": [
+            "fauna21-caud"
+          ]
+        },
+        {
+          "label": {
+            "cs": "Potrava"
+          },
+          "value": {
+            "cs": "Na hrotech jsou stopy opotřebení při zpracování potravy. Co přesně konodont jedl, nevíme."
+          },
+          "confidence": "unknown",
+          "sourceIds": [
+            "fauna21-caud"
+          ]
+        }
+      ],
+      "translations": {
+        "cs": {
+          "displayName": "Caudicriodus",
+          "ageLabel": "Raný devon, stupeň lochkov",
+          "location": "Lom Kottwitz u obce Kirchfidisch na jihu rakouského Burgenlandu.",
+          "groupLabel": "Konodonti",
+          "cardSummary": "V rakouském vápenci se zachovalo pohromadě dvaadvacet drobných částí z úst jediného konodonta. Vědci je dokázali prozkoumat i zevnitř, aniž by je od sebe oddělili.",
+          "summary": "V rakouském vápenci se zachovalo pohromadě dvaadvacet drobných částí z úst jediného konodonta. Vědci je dokázali prozkoumat i zevnitř, aniž by je od sebe oddělili. Dva širší prvky s řadami hrbolků doplňovalo dvacet štíhlých kuželů.",
+          "quizHint": "Mezi dvaadvaceti částmi ústního aparátu vyniká pár širších destiček se třemi řadami hrbolků.",
+          "recognition": [
+            {
+              "text": {
+                "cs": "Mezi dvaadvaceti částmi ústního aparátu vyniká pár širších destiček se třemi řadami hrbolků."
+              },
+              "confidence": "evidence",
+              "sourceIds": [
+                "fauna21-caud"
+              ]
+            },
+            {
+              "text": {
+                "cs": "Zbývajících dvacet kuželovitých prvků tvoří deset párů."
+              },
+              "confidence": "evidence",
+              "sourceIds": [
+                "fauna21-caud"
+              ]
+            },
+            {
+              "text": {
+                "cs": "Na pravé destičce se dochovaly obroušené špičky dvou hrbolků ve vnitřní řadě."
+              },
+              "confidence": "evidence",
+              "sourceIds": [
+                "fauna21-caud"
+              ]
+            }
+          ],
+          "quizExplanation": {
+            "text": {
+              "cs": "Mezi dvaadvaceti částmi ústního aparátu vyniká pár širších destiček se třemi řadami hrbolků. Zbývajících dvacet kuželovitých prvků tvoří deset párů."
+            },
+            "confidence": "evidence",
+            "sourceIds": [
+              "fauna21-caud"
+            ]
+          },
+          "sections": [
+            {
+              "id": "celek",
+              "title": "Co zůstalo pohromadě",
+              "claims": [
+                {
+                  "text": {
+                    "cs": "Tvrdé části ústního aparátu k sobě po smrti zvířete přilnuly. Jejich vzájemná poloha prozradila, které kužely tvořily levý a pravý protějšek."
+                  },
+                  "confidence": "evidence",
+                  "sourceIds": [
+                    "fauna21-caud"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "snimky",
+              "title": "Pohled dovnitř fosilie",
+              "claims": [
+                {
+                  "text": {
+                    "cs": "Pomocí rentgenové mikrotomografie vědci získali řadu tenkých řezů. Na počítači tak mohli sledovat i části kuželů ukryté uvnitř shluku."
+                  },
+                  "confidence": "evidence",
+                  "sourceIds": [
+                    "fauna21-caud"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "otery",
+              "title": "Kterým směrem se hroty pohybovaly",
+              "claims": [
+                {
+                  "text": {
+                    "cs": "Směr obroušení hrotů pomohl vědcům navrhnout, jak se proti sobě destičky při krmení pohybovaly. Porovnali přitom několik druhů konodontů."
+                  },
+                  "confidence": "estimate",
+                  "sourceIds": [
+                    "fauna21-caud"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "dno",
+              "title": "Sousedé na mořském dně",
+              "claims": [
+                {
+                  "text": {
+                    "cs": "Ve stejných vrstvách vápence se našly schránky ramenonožců, drobní korýši zvaní lasturnatky a články koster lilijic."
+                  },
+                  "confidence": "evidence",
+                  "sourceIds": [
+                    "fauna21-caud"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "obrys",
+              "title": "Odkud známe tvar těla",
+              "claims": [
+                {
+                  "text": {
+                    "cs": "U některých skotských konodontů se zachovaly i obrysy svalů a ocasní ploutve. Podle těchto příbuzných si můžeme představit, jak mohl plavat také Caudicriodus."
+                  },
+                  "confidence": "estimate",
+                  "sourceIds": [
+                    "fauna20-granton",
+                    "fauna21-caud"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "sbirka",
+              "title": "Kde je uložený originál",
+              "claims": [
+                {
+                  "text": {
+                    "cs": "Rakouská fosilie je součástí mikropaleontologické sbírky Přírodovědného muzea ve Vídni. Nese číslo NHMW 2011/0374/0001."
+                  },
+                  "confidence": "evidence",
+                  "sourceIds": [
+                    "fauna21-caud"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "clarkina-wangi",
+      "scientificName": "Clarkina wangi",
+      "taxonRank": "species",
+      "category": "early-chordate",
+      "period": "permian",
+      "diet": "unknown",
+      "group": "Clarkina",
+      "taxonomy": [
+        "Chordata",
+        "Vertebrata",
+        "Conodonta",
+        "Gondolellidae"
+      ],
+      "aliases": [
+        "konodont z Mej-šanu",
+        "Clarkina z Číny"
+      ],
+      "reviewedAt": "2026-12-06",
+      "quizEnabled": true,
+      "image": {
+        "src": "images/clarkina-wangi.webp",
+        "alt": {
+          "cs": "Na šedé hornině leží zvětšená jantarově zbarvená destička s úzkým vystouplým hřebenem."
+        },
+        "status": "working-reconstruction",
+        "facing": "none",
+        "note": {
+          "cs": "Ilustrace ukazuje zvětšený prvek ústního aparátu označovaný jako P1. Tvar destičky a hřebene vychází z fosilií. Barva i podklad jsou ilustrační."
+        },
+        "sourceIds": [
+          "fauna21-clarkp"
+        ]
+      },
+      "facts": [
+        {
+          "label": {
+            "cs": "Období a stáří"
+          },
+          "value": {
+            "cs": "Pozdní perm, začátek posledního stupně permu"
+          },
+          "confidence": "evidence",
+          "sourceIds": [
+            "fauna21-clark"
+          ]
+        },
+        {
+          "label": {
+            "cs": "Oblast nálezů"
+          },
+          "value": {
+            "cs": "Profil Mej-šan D v čínské provincii Če-ťiang."
+          },
+          "confidence": "evidence",
+          "sourceIds": [
+            "fauna21-clark"
+          ]
+        },
+        {
+          "label": {
+            "cs": "Délka nebo rozměry"
+          },
+          "value": {
+            "cs": "Zvětšený obrázek zachycuje jedinou část ústního aparátu. Délka zvířete z čínského nálezu není známá."
+          },
+          "confidence": "unknown",
+          "sourceIds": [
+            "fauna21-clarkp"
+          ]
+        },
+        {
+          "label": {
+            "cs": "Hmotnost"
+          },
+          "value": {
+            "cs": "Hmotnost celého konodonta nelze spolehlivě odvodit z jednotlivých destiček."
+          },
+          "confidence": "unknown",
+          "sourceIds": [
+            "fauna21-clarkp"
+          ]
+        },
+        {
+          "label": {
+            "cs": "Potrava"
+          },
+          "value": {
+            "cs": "Drobné výstupky na destičce pomáhaly zpracovávat potravu. Přesný jídelníček tohoto druhu neznáme."
+          },
+          "confidence": "unknown",
+          "sourceIds": [
+            "fauna21-clarkp"
+          ]
+        }
+      ],
+      "translations": {
+        "cs": {
+          "displayName": "Clarkina",
+          "ageLabel": "Pozdní perm, začátek posledního stupně permu",
+          "location": "Profil Mej-šan D v čínské provincii Če-ťiang.",
+          "groupLabel": "Konodonti",
+          "cardSummary": "Podle prvního výskytu tohoto konodonta v čínském vápenci geologové určili, kde začíná poslední úsek permu. Při určování druhu jim pomáhá řada drobných hrbolků.",
+          "summary": "Podle prvního výskytu tohoto konodonta v čínském vápenci geologové určili, kde začíná poslední úsek permu. Při určování druhu jim pomáhá řada drobných hrbolků. U dospělých jedinců bývají vzadu téměř stejně vysoké.",
+          "quizHint": "Na zadní části ústní destičky dospělého konodonta je řada skoro stejně vysokých hrbolků.",
+          "recognition": [
+            {
+              "text": {
+                "cs": "Na zadní části ústní destičky dospělého konodonta je řada skoro stejně vysokých hrbolků."
+              },
+              "confidence": "evidence",
+              "sourceIds": [
+                "fauna21-clarkp"
+              ]
+            },
+            {
+              "text": {
+                "cs": "Hrbolky z velké části srůstají v hřeben, z něhož hlavní hrot sotva vystupuje."
+              },
+              "confidence": "evidence",
+              "sourceIds": [
+                "fauna21-clarkp"
+              ]
+            },
+            {
+              "text": {
+                "cs": "U typických exemplářů se plocha po stranách hřebene zužuje k oběma koncům."
+              },
+              "confidence": "evidence",
+              "sourceIds": [
+                "fauna21-clarkp"
+              ]
+            }
+          ],
+          "quizExplanation": {
+            "text": {
+              "cs": "Na zadní části ústní destičky dospělého konodonta je řada skoro stejně vysokých hrbolků. Hrbolky z velké části srůstají v hřeben, z něhož hlavní hrot sotva vystupuje."
+            },
+            "confidence": "evidence",
+            "sourceIds": [
+              "fauna21-clarkp"
+            ]
+          },
+          "sections": [
+            {
+              "id": "meznik",
+              "title": "Kde začíná poslední část permu",
+              "claims": [
+                {
+                  "text": {
+                    "cs": "Mezinárodním referenčním bodem je spodní okraj vrstvy označené 4a-2 v profilu Mej-šan D. Právě tam se v tomto sledu hornin poprvé objevuje Clarkina wangi."
+                  },
+                  "confidence": "evidence",
+                  "sourceIds": [
+                    "fauna21-clark"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "metry",
+              "title": "Pouhých 88 centimetrů",
+              "claims": [
+                {
+                  "text": {
+                    "cs": "Geologové našli tuto hranici 88 centimetrů nad spodním okrajem místního vápencového souvrství Changxing. Vzdálenost se měří od začátku souvrství."
+                  },
+                  "confidence": "evidence",
+                  "sourceIds": [
+                    "fauna21-clark"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "predchudce",
+              "title": "Příbuzný ze starších vrstev",
+              "claims": [
+                {
+                  "text": {
+                    "cs": "V čínském profilu lze sledovat přechod od staršího druhu Clarkina longicuspidata k druhu Clarkina wangi. K rozlišení slouží i tvar zadního hrotu."
+                  },
+                  "confidence": "evidence",
+                  "sourceIds": [
+                    "fauna21-clark",
+                    "fauna21-clarkp"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "profil",
+              "title": "Proč se dívat z boku",
+              "claims": [
+                {
+                  "text": {
+                    "cs": "Při pohledu shora vynikne obrys destičky. Z boku lze mnohem lépe porovnat výšku sousedních hrbolků a poznat, nakolik jsou propojené."
+                  },
+                  "confidence": "evidence",
+                  "sourceIds": [
+                    "fauna21-clarkp"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "variace",
+              "title": "Rozdíly uvnitř druhu",
+              "claims": [
+                {
+                  "text": {
+                    "cs": "Některé destičky mají výběžky spojené méně výrazně. Při určování vědci proto porovnávají celý soubor znaků na dospělých exemplářích."
+                  },
+                  "confidence": "evidence",
+                  "sourceIds": [
+                    "fauna21-clarkp"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "cas",
+              "title": "Co geologům prozradí malá fosilie",
+              "claims": [
+                {
+                  "text": {
+                    "cs": "Výskyt stejného druhu pomáhá geologům porovnat stáří hornin na různých místech. Přesný začátek tohoto stupně přitom vymezuje jediné místo v Číně."
+                  },
+                  "confidence": "evidence",
+                  "sourceIds": [
+                    "fauna21-clark",
+                    "fauna21-clarkp"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "tangasaurus-mennelli",
+      "scientificName": "Tangasaurus mennelli",
+      "taxonRank": "species",
+      "category": "other-reptile",
+      "period": "permian",
+      "diet": "unknown",
+      "group": "Tangasaurus",
+      "taxonomy": [
+        "Chordata",
+        "Vertebrata",
+        "Sauropsida",
+        "Diapsida",
+        "Tangasauridae",
+        "Tangasaurus"
+      ],
+      "aliases": [
+        "vodní plaz z Tangy",
+        "tanzanský tangasaurid"
+      ],
+      "reviewedAt": "2026-12-06",
+      "quizEnabled": true,
+      "image": {
+        "src": "images/tangasaurus-mennelli.webp",
+        "alt": {
+          "cs": "Hnědavý plaz s dlouhým vysokým ocasem a čtyřmi končetinami nataženými dozadu plave nad listy na dně."
+        },
+        "status": "working-reconstruction",
+        "facing": "right",
+        "note": {
+          "cs": "Nápadně vysoký ocas vychází ze stavby obratlů. Tvar hlavy, zbarvení, poloha prstů i vzhled okolní vody jsou rekonstrukcí. Slanost vody u naleziště zůstává nejistá."
+        },
+        "sourceIds": [
+          "fauna21-tanga",
+          "fauna21-trock"
+        ]
+      },
+      "facts": [
+        {
+          "label": {
+            "cs": "Období a stáří"
+          },
+          "value": {
+            "cs": "Pozdní perm"
+          },
+          "confidence": "evidence",
+          "sourceIds": [
+            "fauna21-tanga",
+            "fauna21-trock"
+          ]
+        },
+        {
+          "label": {
+            "cs": "Oblast nálezů"
+          },
+          "value": {
+            "cs": "Okolí města Tanga na severovýchodě Tanzanie."
+          },
+          "confidence": "evidence",
+          "sourceIds": [
+            "fauna21-tanga",
+            "fauna21-trock"
+          ]
+        },
+        {
+          "label": {
+            "cs": "Délka nebo rozměry"
+          },
+          "value": {
+            "cs": "Z obou zkoumaných ocasů chybí konec. U jednoho se zachovalo 24 ocasních obratlů a u druhého 28. Celková délka je nejistá."
+          },
+          "confidence": "unknown",
+          "sourceIds": [
+            "fauna21-tanga"
+          ]
+        },
+        {
+          "label": {
+            "cs": "Hmotnost"
+          },
+          "value": {
+            "cs": "Částečné kostry neposkytují spolehlivý údaj o hmotnosti."
+          },
+          "confidence": "unknown",
+          "sourceIds": [
+            "fauna21-tanga"
+          ]
+        },
+        {
+          "label": {
+            "cs": "Potrava"
+          },
+          "value": {
+            "cs": "Lebka se dochovala jen málo. Přesnou skladbu potravy tohoto plaza neznáme."
+          },
+          "confidence": "unknown",
+          "sourceIds": [
+            "fauna21-tanga"
+          ]
+        }
+      ],
+      "translations": {
+        "cs": {
+          "displayName": "Tangasaurus",
+          "ageLabel": "Pozdní perm",
+          "location": "Okolí města Tanga na severovýchodě Tanzanie.",
+          "groupLabel": "Tangasauridi",
+          "cardSummary": "Tangasaurus měl v ocase vysoké kostěné výběžky, které směřovaly nahoru i dolů. Ocas tak mohl při plavání zabírat do vody širokou plochou.",
+          "summary": "Tangasaurus měl v ocase vysoké kostěné výběžky, které směřovaly nahoru i dolů. Ocas tak mohl při plavání zabírat do vody širokou plochou. Dvě částečné kostry pocházejí z okolí tanzanského města Tanga.",
+          "quizHint": "Z ocasních obratlů vybíhaly nad páteř i pod ni nápadně dlouhé kostěné výběžky.",
+          "recognition": [
+            {
+              "text": {
+                "cs": "Z ocasních obratlů vybíhaly nad páteř i pod ni nápadně dlouhé kostěné výběžky."
+              },
+              "confidence": "evidence",
+              "sourceIds": [
+                "fauna21-tanga"
+              ]
+            },
+            {
+              "text": {
+                "cs": "Uprostřed ocasu byl horní výběžek asi o třetinu vyšší, než bylo dlouhé tělo příslušného obratle."
+              },
+              "confidence": "evidence",
+              "sourceIds": [
+                "fauna21-tanga"
+              ]
+            },
+            {
+              "text": {
+                "cs": "V obou tanzanských kostrách se zachovaly dlouhé úseky ocasu, ale jeho špička chybí."
+              },
+              "confidence": "evidence",
+              "sourceIds": [
+                "fauna21-tanga"
+              ]
+            }
+          ],
+          "quizExplanation": {
+            "text": {
+              "cs": "Z ocasních obratlů vybíhaly nad páteř i pod ni nápadně dlouhé kostěné výběžky. Uprostřed ocasu byl horní výběžek asi o třetinu vyšší, než bylo dlouhé tělo příslušného obratle."
+            },
+            "confidence": "evidence",
+            "sourceIds": [
+              "fauna21-tanga"
+            ]
+          },
+          "sections": [
+            {
+              "id": "zaber",
+              "title": "Jak ocas zabíral do vody",
+              "claims": [
+                {
+                  "text": {
+                    "cs": "Protáhlé výběžky zvětšovaly výšku ocasu. Při vlnění ze strany na stranu se tak mohl plaz opřít do vody větší plochou."
+                  },
+                  "confidence": "estimate",
+                  "sourceIds": [
+                    "fauna21-tanga"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "krk",
+              "title": "Krátký krk",
+              "claims": [
+                {
+                  "text": {
+                    "cs": "Podle zachovaných částí páteře měl Tangasaurus pravděpodobně jen pět krčních obratlů. Přesný přechod mezi krkem a trupem se na kostrách určuje obtížně."
+                  },
+                  "confidence": "estimate",
+                  "sourceIds": [
+                    "fauna21-tanga"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "voda",
+              "title": "V jaké vodě plaval",
+              "claims": [
+                {
+                  "text": {
+                    "cs": "V přehledu nalezišť se místo u Tangy uvádí mezi nálezy mořských plazů. Kostra dobře dokládá přizpůsobení k plavání, ale přesnou slanost tehdejší vody neznáme."
+                  },
+                  "confidence": "unknown",
+                  "sourceIds": [
+                    "fauna21-pbdb",
+                    "fauna21-tanga",
+                    "fauna21-trock"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "kamen",
+              "title": "Co se u Tangy zachovalo",
+              "claims": [
+                {
+                  "text": {
+                    "cs": "V prostřední části zdejšího souvrství se střídají tmavé prachovce bohaté na uhlík s jemnozrnnými pískovci. Vedle plazů se tu našly i zbytky rostlin."
+                  },
+                  "confidence": "evidence",
+                  "sourceIds": [
+                    "fauna21-trock"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "otisk",
+              "title": "Jedna kostra ve dvou muzeích",
+              "claims": [
+                {
+                  "text": {
+                    "cs": "Jedna část horniny s kostrou se dostala do muzea v Bulawayu v Zimbabwe. Protější desku s odpovídajícím otiskem uchovává jihoafrické muzeum pod číslem SAM 6231."
+                  },
+                  "confidence": "evidence",
+                  "sourceIds": [
+                    "fauna21-tanga"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "srovnani",
+              "title": "Který příbuzný měl vyšší ocas",
+              "claims": [
+                {
+                  "text": {
+                    "cs": "U příbuzného rodu Hovasaurus dosahovaly horní výběžky uprostřed ocasu více než dvojnásobku délky těla obratle. U rodu Tangasaurus byl stejný poměr podstatně menší."
+                  },
+                  "confidence": "evidence",
+                  "sourceIds": [
+                    "fauna21-tanga"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "diplinthos-qatifensis",
+      "scientificName": "Diplinthos qatifensis",
+      "taxonRank": "species",
+      "category": "early-chordate",
+      "period": "jurassic",
+      "diet": "suspension-feeder",
+      "group": "Diplinthos",
+      "taxonomy": [
+        "Chordata",
+        "Tunicata",
+        "Ascidiacea",
+        "Didemnidae"
+      ],
+      "aliases": [
+        "sumka z Katífu",
+        "jurská sumka z Arábie"
+      ],
+      "reviewedAt": "2026-12-06",
+      "quizEnabled": true,
+      "image": {
+        "src": "images/diplinthos-qatifensis.webp",
+        "alt": {
+          "cs": "Na spodní straně kamene v prosluněné mořské mělčině roste světlá kolonie s drobnými póry a několika většími otvory."
+        },
+        "status": "working-reconstruction",
+        "facing": "none",
+        "note": {
+          "cs": "Druh byl popsán podle mikroskopických vápenitých jehlic. Způsob růstu a otvory na povrchu vycházejí z dnešních koloniálních sumek. Barva ani přesný tvar jurské kolonie se nedochovaly."
+        },
+        "sourceIds": [
+          "fauna20-varol",
+          "fauna20-asc",
+          "fauna21-did"
+        ]
+      },
+      "facts": [
+        {
+          "label": {
+            "cs": "Období a stáří"
+          },
+          "value": {
+            "cs": "Pozdní jura, stupeň kimmeridž"
+          },
+          "confidence": "evidence",
+          "sourceIds": [
+            "fauna20-varol"
+          ]
+        },
+        {
+          "label": {
+            "cs": "Oblast nálezů"
+          },
+          "value": {
+            "cs": "Vrt Qatif-40 na východě Saúdské Arábie, souvrství Arab D."
+          },
+          "confidence": "evidence",
+          "sourceIds": [
+            "fauna20-varol"
+          ]
+        },
+        {
+          "label": {
+            "cs": "Délka nebo rozměry"
+          },
+          "value": {
+            "cs": "Paprsky popsané jehlice měří na délku 5,5 mikrometru a na šířku 2,5 mikrometru. Rozměry celé kolonie neznáme."
+          },
+          "confidence": "evidence",
+          "sourceIds": [
+            "fauna20-varol"
+          ]
+        },
+        {
+          "label": {
+            "cs": "Hmotnost"
+          },
+          "value": {
+            "cs": "Z mikroskopické jehlice se hmotnost kolonie určit nedá."
+          },
+          "confidence": "unknown",
+          "sourceIds": [
+            "fauna20-varol"
+          ]
+        },
+        {
+          "label": {
+            "cs": "Potrava"
+          },
+          "value": {
+            "cs": "Podobně jako dnešní sumky nejspíš zachycovala drobné částice z vody na slizovém filtru v hltanu."
+          },
+          "confidence": "estimate",
+          "sourceIds": [
+            "fauna20-asc",
+            "fauna21-did"
+          ]
+        }
+      ],
+      "translations": {
+        "cs": {
+          "displayName": "Sumka Diplinthos",
+          "ageLabel": "Pozdní jura, stupeň kimmeridž",
+          "location": "Vrt Qatif-40 na východě Saúdské Arábie, souvrství Arab D.",
+          "groupLabel": "Koloniální sumky",
+          "cardSummary": "Fosilní stopou po této jurské sumce je drobná jehlice podobná dvěma cihličkám spojeným kratšími stranami. Z místa spoje vyčnívá široký výběžek.",
+          "summary": "Fosilní stopou po této jurské sumce je drobná jehlice podobná dvěma cihličkám spojeným kratšími stranami. Z místa spoje vyčnívá široký výběžek. Tak neobvyklý tvar stačil vědcům k rozlišení nového rodu.",
+          "quizHint": "Drobnou vápenitou jehlici tvoří dva téměř obdélníkové paprsky spojené kratšími stranami.",
+          "recognition": [
+            {
+              "text": {
+                "cs": "Drobnou vápenitou jehlici tvoří dva téměř obdélníkové paprsky spojené kratšími stranami."
+              },
+              "confidence": "evidence",
+              "sourceIds": [
+                "fauna20-varol"
+              ]
+            },
+            {
+              "text": {
+                "cs": "Z prohlubně v místě spoje vyrůstá jediný široký výběžek."
+              },
+              "confidence": "evidence",
+              "sourceIds": [
+                "fauna20-varol"
+              ]
+            },
+            {
+              "text": {
+                "cs": "U dobře zachovaných jehlic jsou oba paprsky stejně velké a jedna hrana je mírně zkosená."
+              },
+              "confidence": "evidence",
+              "sourceIds": [
+                "fauna20-varol"
+              ]
+            }
+          ],
+          "quizExplanation": {
+            "text": {
+              "cs": "Drobnou vápenitou jehlici tvoří dva téměř obdélníkové paprsky spojené kratšími stranami. Z prohlubně v místě spoje vyrůstá jediný široký výběžek."
+            },
+            "confidence": "evidence",
+            "sourceIds": [
+              "fauna20-varol"
+            ]
+          },
+          "sections": [
+            {
+              "id": "cihly",
+              "title": "Odkud pochází jméno",
+              "claims": [
+                {
+                  "text": {
+                    "cs": "Řecké části jména Diplinthos odkazují na dvojici cihel. Druhové jméno qatifensis připomíná oblast, odkud pochází původní nález."
+                  },
+                  "confidence": "evidence",
+                  "sourceIds": [
+                    "fauna20-varol"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "vrt",
+              "title": "Vzorek z hloubky",
+              "claims": [
+                {
+                  "text": {
+                    "cs": "Popsanou jehlici vědci získali z vrtného jádra. Válec horniny vytažený z vrtu Qatif-40 zachytil i část mořských usazenin z pozdní jury."
+                  },
+                  "confidence": "evidence",
+                  "sourceIds": [
+                    "fauna20-varol"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "vyska",
+              "title": "Výběžek menší než paprsek",
+              "claims": [
+                {
+                  "text": {
+                    "cs": "Široký výběžek měří u popsaného vzorku na výšku 3,5 mikrometru. Je tedy nižší, než je délka každého z obou hlavních paprsků."
+                  },
+                  "confidence": "evidence",
+                  "sourceIds": [
+                    "fauna20-varol"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "kolonie",
+              "title": "Kdo obýval společný plášť",
+              "claims": [
+                {
+                  "text": {
+                    "cs": "U příbuzných sumek žije mnoho malých jedinců ve společné rosolovité vrstvě. Podobně mohla vypadat i jurská kolonie na obrázku."
+                  },
+                  "confidence": "estimate",
+                  "sourceIds": [
+                    "fauna21-did",
+                    "fauna20-varol"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "otvory",
+              "title": "Kudy proudila voda",
+              "claims": [
+                {
+                  "text": {
+                    "cs": "U dnešních koloniálních sumek každý jedinec nasává vodu vlastním otvorem. Voda od několika sousedů pak může odtékat jediným větším ústím."
+                  },
+                  "confidence": "estimate",
+                  "sourceIds": [
+                    "fauna20-asc",
+                    "fauna21-did"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "stopy",
+              "title": "Co prozradí jehlice",
+              "claims": [
+                {
+                  "text": {
+                    "cs": "Podle spojení obou paprsků a polohy výběžku lze tuto fosilii odlišit od jiných jehlic. Samotná jehlice přitom nezachycuje obrys měkkého těla sumky."
+                  },
+                  "confidence": "evidence",
+                  "sourceIds": [
+                    "fauna20-varol"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "quizLookalikeGroup": "kolonialni-sumky"
+    },
+    {
+      "id": "bonetia-brevis",
+      "scientificName": "Bonetia brevis",
+      "taxonRank": "species",
+      "category": "early-chordate",
+      "period": "neogene",
+      "diet": "suspension-feeder",
+      "group": "Bonetia",
+      "taxonomy": [
+        "Chordata",
+        "Tunicata",
+        "Ascidiacea",
+        "Didemnidae"
+      ],
+      "aliases": [
+        "miocenní sumka s krátkými hroty",
+        "bonetia z jižního Turecka"
+      ],
+      "reviewedAt": "2026-12-06",
+      "quizEnabled": true,
+      "image": {
+        "src": "images/bonetia-brevis.webp",
+        "alt": {
+          "cs": "Nízká oranžová kolonie sumek pokrývá tmavý kámen. Mezi drobnými hvězdicovitými otvory vynikají dvě větší ústí."
+        },
+        "status": "working-reconstruction",
+        "facing": "none",
+        "note": {
+          "cs": "Z miocénu se zachovaly vápenité jehlice. Živá kolonie je rekonstrukcí podle dnešních sumek, včetně uspořádání otvorů. Oranžová barva je ilustrační."
+        },
+        "sourceIds": [
+          "fauna14-spic",
+          "fauna20-asc",
+          "fauna21-did"
+        ]
+      },
+      "facts": [
+        {
+          "label": {
+            "cs": "Období a stáří"
+          },
+          "value": {
+            "cs": "Neogén, střední miocén"
+          },
+          "confidence": "evidence",
+          "sourceIds": [
+            "fauna14-spic"
+          ]
+        },
+        {
+          "label": {
+            "cs": "Oblast nálezů"
+          },
+          "value": {
+            "cs": "Jižní Turecko. Mladší nálezy stejného typu jehlic známe také z Rudého moře."
+          },
+          "confidence": "evidence",
+          "sourceIds": [
+            "fauna14-spic"
+          ]
+        },
+        {
+          "label": {
+            "cs": "Délka nebo rozměry"
+          },
+          "value": {
+            "cs": "Typová jehlice z Rudého moře měří v průměru 21 mikrometrů. Volné konce jejích paprsků jsou dlouhé jen 3 mikrometry."
+          },
+          "confidence": "evidence",
+          "sourceIds": [
+            "fauna14-spic"
+          ]
+        },
+        {
+          "label": {
+            "cs": "Hmotnost"
+          },
+          "value": {
+            "cs": "Hmotnost celé kolonie podle rozptýlených jehlic neznáme."
+          },
+          "confidence": "unknown",
+          "sourceIds": [
+            "fauna14-spic"
+          ]
+        },
+        {
+          "label": {
+            "cs": "Potrava"
+          },
+          "value": {
+            "cs": "Drobnou potravu nejspíš zachycovala z mořské vody stejně jako dnešní sumky."
+          },
+          "confidence": "estimate",
+          "sourceIds": [
+            "fauna20-asc",
+            "fauna21-did"
+          ]
+        }
+      ],
+      "translations": {
+        "cs": {
+          "displayName": "Sumka Bonetia brevis",
+          "ageLabel": "Neogén, střední miocén",
+          "location": "Jižní Turecko. Mladší nálezy stejného typu jehlic známe také z Rudého moře.",
+          "groupLabel": "Koloniální sumky",
+          "cardSummary": "V měkkém plášti této sumky byly droboučké vápenité útvary. Každý měl desítky paprsků, ze kterých vyčnívaly jen krátké špičky.",
+          "summary": "V měkkém plášti této sumky byly droboučké vápenité útvary. Každý měl desítky paprsků, ze kterých vyčnívaly jen krátké špičky. Právě tyto špičky daly druhu jméno brevis, tedy krátký.",
+          "quizHint": "Jedna jehlice má čtyřicet až šedesát paprsků s krátkými kuželovitými špičkami.",
+          "recognition": [
+            {
+              "text": {
+                "cs": "Jedna jehlice má čtyřicet až šedesát paprsků s krátkými kuželovitými špičkami."
+              },
+              "confidence": "evidence",
+              "sourceIds": [
+                "fauna14-spic"
+              ]
+            },
+            {
+              "text": {
+                "cs": "Volný konec každého paprsku je kratší než část srostlá se sousedními paprsky."
+              },
+              "confidence": "evidence",
+              "sourceIds": [
+                "fauna14-spic"
+              ]
+            },
+            {
+              "text": {
+                "cs": "U typové jehlice z Rudého moře měří každá vyčnívající špička jen tři mikrometry."
+              },
+              "confidence": "evidence",
+              "sourceIds": [
+                "fauna14-spic"
+              ]
+            }
+          ],
+          "quizExplanation": {
+            "text": {
+              "cs": "Jedna jehlice má čtyřicet až šedesát paprsků s krátkými kuželovitými špičkami. Volný konec každého paprsku je kratší než část srostlá se sousedními paprsky."
+            },
+            "confidence": "evidence",
+            "sourceIds": [
+              "fauna14-spic"
+            ]
+          },
+          "sections": [
+            {
+              "id": "miocen",
+              "title": "Proč patří do miocénu",
+              "claims": [
+                {
+                  "text": {
+                    "cs": "V jižním Turecku se tento typ jehlic našel ve vrstvách ze středního miocénu. Stejně utvářené jehlice se objevují také v mnohem mladších usazeninách Rudého moře."
+                  },
+                  "confidence": "evidence",
+                  "sourceIds": [
+                    "fauna14-spic"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "srovnani",
+              "title": "Jak poznat dva druhy rodu Bonetia",
+              "claims": [
+                {
+                  "text": {
+                    "cs": "Bonetia acuta má na jedné jehlici jen dvacet až třicet paprsků. Jejich volné špičky jsou oproti srostlé části delší. U druhu Bonetia brevis je poměr obrácený."
+                  },
+                  "confidence": "evidence",
+                  "sourceIds": [
+                    "fauna14-spic"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "vzor",
+              "title": "Která jehlice nese jméno",
+              "claims": [
+                {
+                  "text": {
+                    "cs": "Vzorek vybraný jako základ popisu druhu pochází z pozdního pleistocénu. Vědci ho vyzvedli z mořských usazenin při vrtání na lokalitě 229A v Rudém moři."
+                  },
+                  "confidence": "evidence",
+                  "sourceIds": [
+                    "fauna14-spic"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "meritko",
+              "title": "Kolik jehlic by se vešlo do milimetru",
+              "claims": [
+                {
+                  "text": {
+                    "cs": "Jeden milimetr má tisíc mikrometrů. Kdybychom vedle sebe položili jehlice stejně velké jako popsaný vzorek, vešlo by se jich do milimetru asi osmačtyřicet."
+                  },
+                  "confidence": "estimate",
+                  "sourceIds": [
+                    "fauna14-spic"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "povrch",
+              "title": "Život na povrchu kamene",
+              "claims": [
+                {
+                  "text": {
+                    "cs": "U příbuzných sumek se mnoho jedinců dělí o společný plášť. Celá kolonie může obrůstat nerovný kámen a kopírovat jeho povrch."
+                  },
+                  "confidence": "estimate",
+                  "sourceIds": [
+                    "fauna21-did",
+                    "fauna20-asc"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "drobnosti",
+              "title": "Proč jsou na obrázku různě velké otvory",
+              "claims": [
+                {
+                  "text": {
+                    "cs": "Menšími otvory by jednotlivé sumky nasávaly vodu s potravou. Větší ústí by odváděla přefiltrovanou vodu od několika jedinců společně."
+                  },
+                  "confidence": "estimate",
+                  "sourceIds": [
+                    "fauna20-asc",
+                    "fauna21-did"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "quizLookalikeGroup": "kolonialni-sumky"
+    },
+    {
+      "id": "rigaudia-multiradiata",
+      "scientificName": "Rigaudia multiradiata",
+      "taxonRank": "species",
+      "category": "early-chordate",
+      "period": "quaternary",
+      "diet": "suspension-feeder",
+      "group": "Rigaudia",
+      "taxonomy": [
+        "Chordata",
+        "Tunicata",
+        "Ascidiacea",
+        "Didemnidae"
+      ],
+      "aliases": [
+        "mnohopaprsčitá jehlice sumky",
+        "sumka Rigaudia multiradiata"
+      ],
+      "reviewedAt": "2026-12-06",
+      "quizEnabled": true,
+      "image": {
+        "src": "images/rigaudia-multiradiata.webp",
+        "alt": {
+          "cs": "Ze středu světlé kulovité jehlice vybíhají do všech stran tenké válcovité paprsky s plochými konci."
+        },
+        "status": "working-reconstruction",
+        "facing": "none",
+        "note": {
+          "cs": "Zvětšená ilustrace zachycuje jedinou vápenitou jehlici z pláště sumky. Tvar a zakončení paprsků vycházejí z mikroskopických pozorování. Barva a okolní usazenina jsou ilustrační."
+        },
+        "sourceIds": [
+          "fauna14-spic"
+        ]
+      },
+      "facts": [
+        {
+          "label": {
+            "cs": "Období a stáří"
+          },
+          "value": {
+            "cs": "Čtvrtohory, pozdní pleistocén"
+          },
+          "confidence": "evidence",
+          "sourceIds": [
+            "fauna14-spic"
+          ]
+        },
+        {
+          "label": {
+            "cs": "Oblast nálezů"
+          },
+          "value": {
+            "cs": "Rudé moře. Pleistocenní jehlice téhož typu se našly také v Adenském zálivu a v jihozápadní části Tichého oceánu."
+          },
+          "confidence": "evidence",
+          "sourceIds": [
+            "fauna14-spic"
+          ]
+        },
+        {
+          "label": {
+            "cs": "Délka nebo rozměry"
+          },
+          "value": {
+            "cs": "Typová jehlice má průměr 19,5 mikrometru. Tloušťka jednoho paprsku dosahuje nejvýše 1,7 mikrometru."
+          },
+          "confidence": "evidence",
+          "sourceIds": [
+            "fauna14-spic"
+          ]
+        },
+        {
+          "label": {
+            "cs": "Hmotnost"
+          },
+          "value": {
+            "cs": "Z velikosti jehlice nedokážeme určit hmotnost celé kolonie."
+          },
+          "confidence": "unknown",
+          "sourceIds": [
+            "fauna14-spic"
+          ]
+        },
+        {
+          "label": {
+            "cs": "Potrava"
+          },
+          "value": {
+            "cs": "Živá sumka pravděpodobně filtrovala drobné částice z vody proudící hltanem."
+          },
+          "confidence": "estimate",
+          "sourceIds": [
+            "fauna20-asc",
+            "fauna14-spic"
+          ]
+        }
+      ],
+      "translations": {
+        "cs": {
+          "displayName": "Sumka Rigaudia",
+          "ageLabel": "Čtvrtohory, pozdní pleistocén",
+          "location": "Rudé moře. Pleistocenní jehlice téhož typu se našly také v Adenském zálivu a v jihozápadní části Tichého oceánu.",
+          "groupLabel": "Koloniální sumky",
+          "cardSummary": "Na pohled připomíná ježka, ale je to sotva dvě setiny milimetru velká součást pláště sumky. Do všech stran z ní trčí tenké tyčinky.",
+          "summary": "Na pohled připomíná ježka, ale je to sotva dvě setiny milimetru velká součást pláště sumky. Do všech stran z ní trčí tenké tyčinky. Při pohledu zblízka je vidět, že na koncích nemají ostré špičky.",
+          "quizHint": "Kulovitou jehlici tvoří sedmdesát až devadesát tenkých paprsků.",
+          "recognition": [
+            {
+              "text": {
+                "cs": "Kulovitou jehlici tvoří sedmdesát až devadesát tenkých paprsků."
+              },
+              "confidence": "evidence",
+              "sourceIds": [
+                "fauna14-spic"
+              ]
+            },
+            {
+              "text": {
+                "cs": "Volné části paprsků mají tvar válečků s rovně ukončenými konci."
+              },
+              "confidence": "evidence",
+              "sourceIds": [
+                "fauna14-spic"
+              ]
+            },
+            {
+              "text": {
+                "cs": "Paprsky vyrůstají ze společného středu a zůstávají mezi nimi jen úzké mezery."
+              },
+              "confidence": "evidence",
+              "sourceIds": [
+                "fauna14-spic"
+              ]
+            }
+          ],
+          "quizExplanation": {
+            "text": {
+              "cs": "Kulovitou jehlici tvoří sedmdesát až devadesát tenkých paprsků. Volné části paprsků mají tvar válečků s rovně ukončenými konci."
+            },
+            "confidence": "evidence",
+            "sourceIds": [
+              "fauna14-spic"
+            ]
+          },
+          "sections": [
+            {
+              "id": "lupa",
+              "title": "Co by bylo vidět pod mikroskopem",
+              "claims": [
+                {
+                  "text": {
+                    "cs": "Při pohledu na okraj jehlice jsou paprsky vidět z boku jako dlouhé tyčinky. Uprostřed obrazu naopak hledíme na kruhové plošky jejich konců."
+                  },
+                  "confidence": "evidence",
+                  "sourceIds": [
+                    "fauna14-spic"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "jmeno",
+              "title": "Proč tolik paprsků",
+              "claims": [
+                {
+                  "text": {
+                    "cs": "Jméno multiradiata spojuje latinská slova pro velké množství a paprsek. Rodové jméno Rigaudia připomíná badatelku M. Deflandre-Rigaudovou."
+                  },
+                  "confidence": "evidence",
+                  "sourceIds": [
+                    "fauna14-spic"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "pribuzna",
+              "title": "Podobná jehlice s menším počtem paprsků",
+              "claims": [
+                {
+                  "text": {
+                    "cs": "Příbuzná Rigaudia praecisa má třicet až pětačtyřicet paprsků. Jsou kratší a silnější, takže obě fosilie lze rozlišit i podle proporcí."
+                  },
+                  "confidence": "evidence",
+                  "sourceIds": [
+                    "fauna14-spic"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "jadro",
+              "title": "Kde ležel původní vzorek",
+              "claims": [
+                {
+                  "text": {
+                    "cs": "Popsaná jehlice pochází z druhého vrtného jádra z lokality 229A v Rudém moři. Vědci ji našli mezi čtyřicátým a pětačtyřicátým centimetrem pátého úseku jádra."
+                  },
+                  "confidence": "evidence",
+                  "sourceIds": [
+                    "fauna14-spic"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "spolecne",
+              "title": "Dvě sumky v témže vzorku",
+              "claims": [
+                {
+                  "text": {
+                    "cs": "Ze stejného úseku vrtného jádra pocházejí i jehlice druhu Bonetia brevis. K jejich rozlišení stačí porovnat krátké kužely s dlouhými válečky."
+                  },
+                  "confidence": "evidence",
+                  "sourceIds": [
+                    "fauna14-spic"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "zive",
+              "title": "Jak vypadala celá sumka",
+              "claims": [
+                {
+                  "text": {
+                    "cs": "U žijících koloniálních sumek mohou být ve společném plášti rozptýlené tisíce jehlic. Samostatný nález však neprozradí, jak velkou plochu živá kolonie pokrývala ani jakou měla barvu."
+                  },
+                  "confidence": "unknown",
+                  "sourceIds": [
+                    "fauna14-spic",
+                    "fauna21-did"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "bandringa-rayi",
+      "scientificName": "Bandringa rayi",
+      "taxonRank": "species",
+      "category": "fish",
+      "period": "carboniferous",
+      "diet": "carnivore",
+      "group": "Bandringa",
+      "taxonomy": [
+        "Chordata",
+        "Vertebrata",
+        "Chondrichthyes",
+        "Elasmobranchii"
+      ],
+      "aliases": [
+        "žralok z Mazon Creek",
+        "žralok se lžícovitým rypcem"
+      ],
+      "reviewedAt": "2026-12-06",
+      "quizEnabled": true,
+      "image": {
+        "src": "images/bandringa-rayi.webp",
+        "alt": {
+          "cs": "Mladá paryba s mimořádně dlouhým plochým rypcem a dvěma hřbetními ploutvemi plave těsně nad dnem."
+        },
+        "status": "working-reconstruction",
+        "facing": "left",
+        "note": {
+          "cs": "Tvar rypce a poloha ploutví vycházejí z nálezů mladých jedinců. Zbarvení a osvětlení vody v říční deltě jsou rekonstrukcí."
+        },
+        "sourceIds": [
+          "fauna21-band",
+          "fauna21-bsize",
+          "fauna21-bfin"
+        ]
+      },
+      "facts": [
+        {
+          "label": {
+            "cs": "Období a stáří"
+          },
+          "value": {
+            "cs": "Pozdní karbon, asi před 310 miliony let"
+          },
+          "confidence": "evidence",
+          "sourceIds": [
+            "fauna21-band",
+            "fauna21-bsize"
+          ]
+        },
+        {
+          "label": {
+            "cs": "Oblast nálezů"
+          },
+          "value": {
+            "cs": "Mazon Creek v Illinois a naleziště v Ohiu a Pensylvánii v USA."
+          },
+          "confidence": "evidence",
+          "sourceIds": [
+            "fauna21-band",
+            "fauna21-bsize"
+          ]
+        },
+        {
+          "label": {
+            "cs": "Délka nebo rozměry"
+          },
+          "value": {
+            "cs": "Mláďata měřila přibližně 10 až 15 cm. Největší dospělci mohli dorůstat délky kolem 3 m."
+          },
+          "confidence": "estimate",
+          "sourceIds": [
+            "fauna21-bsize"
+          ]
+        },
+        {
+          "label": {
+            "cs": "Hmotnost"
+          },
+          "value": {
+            "cs": "Spolehlivý odhad hmotnosti popsaných mláďat ani dospělců nemáme."
+          },
+          "confidence": "unknown",
+          "sourceIds": [
+            "fauna21-band"
+          ]
+        },
+        {
+          "label": {
+            "cs": "Potrava"
+          },
+          "value": {
+            "cs": "Malými ústy na spodní straně hlavy zřejmě nasávala drobné živočichy u dna."
+          },
+          "confidence": "estimate",
+          "sourceIds": [
+            "fauna21-band"
+          ]
+        }
+      ],
+      "translations": {
+        "cs": {
+          "displayName": "Bandringa",
+          "ageLabel": "Pozdní karbon, asi před 310 miliony let",
+          "location": "Mazon Creek v Illinois a naleziště v Ohiu a Pensylvánii v USA.",
+          "groupLabel": "Žraloci a jejich příbuzní",
+          "cardSummary": "Bandringa měla rypec protažený jako násadu lžíce a na konci rozšířený. U některých jedinců zabíral skoro polovinu celkové délky.",
+          "summary": "Bandringa měla rypec protažený jako násadu lžíce a na konci rozšířený. U některých jedinců zabíral skoro polovinu celkové délky. Mláďata žila v okolí říčního ústí, zatímco fosilie dospělců se nacházejí dál proti proudu.",
+          "quizHint": "Dlouhý zploštělý rypec se na špičce rozšiřoval jako lžíce.",
+          "recognition": [
+            {
+              "text": {
+                "cs": "Dlouhý zploštělý rypec se na špičce rozšiřoval jako lžíce."
+              },
+              "confidence": "evidence",
+              "sourceIds": [
+                "fauna21-band",
+                "fauna21-bsize"
+              ]
+            },
+            {
+              "text": {
+                "cs": "Malá ústa ležela na spodní straně hlavy daleko za špičkou rypce."
+              },
+              "confidence": "evidence",
+              "sourceIds": [
+                "fauna21-band"
+              ]
+            },
+            {
+              "text": {
+                "cs": "Na hřbetě byly dvě navzájem oddělené ploutve. První ležela blíže středu těla, druhá před ocasem."
+              },
+              "confidence": "evidence",
+              "sourceIds": [
+                "fauna21-bfin",
+                "fauna21-band"
+              ]
+            }
+          ],
+          "quizExplanation": {
+            "text": {
+              "cs": "Dlouhý zploštělý rypec se na špičce rozšiřoval jako lžíce. Malá ústa ležela na spodní straně hlavy daleko za špičkou rypce."
+            },
+            "confidence": "evidence",
+            "sourceIds": [
+              "fauna21-band",
+              "fauna21-bsize"
+            ]
+          },
+          "sections": [
+            {
+              "id": "lov",
+              "title": "Jak se dostala k potravě",
+              "claims": [
+                {
+                  "text": {
+                    "cs": "Podle stavby čelistí mohla Bandringa pootevřít malá ústa a nasát sousto spolu s vodou. Takto mohla sbírat bezobratlé přímo u dna."
+                  },
+                  "confidence": "estimate",
+                  "sourceIds": [
+                    "fauna21-band"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "mladata",
+              "title": "Žraločí školka v deltě",
+              "claims": [
+                {
+                  "text": {
+                    "cs": "V usazeninách z okolí Mazon Creek se vedle malých jedinců dochovaly také obaly vajec paryb. Společný výskyt těchto nálezů patří k nejstarším dokladům žraločích školek."
+                  },
+                  "confidence": "evidence",
+                  "sourceIds": [
+                    "fauna21-band",
+                    "fauna21-bsize"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "cesta",
+              "title": "Putování po řece",
+              "claims": [
+                {
+                  "text": {
+                    "cs": "Rozložení nálezů naznačuje, že dospělci žili ve sladké vodě a kvůli rozmnožování se vydávali po proudu směrem k moři. Mláďata by cestovala opačně."
+                  },
+                  "confidence": "estimate",
+                  "sourceIds": [
+                    "fauna21-band",
+                    "fauna21-bsize"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "velikost",
+              "title": "Kolikrát vyrostla",
+              "claims": [
+                {
+                  "text": {
+                    "cs": "Pokud mládě dlouhé patnáct centimetrů dorostlo až do tří metrů, jeho délka se zvětšila dvacetkrát. Rozdíl mezi nejmenšími a největšími nálezy je proto nápadný."
+                  },
+                  "confidence": "estimate",
+                  "sourceIds": [
+                    "fauna21-bsize"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "zachovani",
+              "title": "Každé naleziště ukáže něco jiného",
+              "claims": [
+                {
+                  "text": {
+                    "cs": "V různých typech usazenin se zachovaly odlišné části těla. Na některých fosiliích lépe vynikají měkké tkáně, na jiných podrobnosti kostry."
+                  },
+                  "confidence": "evidence",
+                  "sourceIds": [
+                    "fauna21-band"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "druhy",
+              "title": "Proč zůstalo jedno jméno",
+              "claims": [
+                {
+                  "text": {
+                    "cs": "Nálezy ze sladké a slané vody vědci původně rozdělili do dvou druhů. Po novém srovnání je vyložili jako různě staré jedince jednoho druhu."
+                  },
+                  "confidence": "evidence",
+                  "sourceIds": [
+                    "fauna21-band",
+                    "fauna21-bsize"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "comparison": {
+        "kind": "length",
+        "valueM": 3.0,
+        "confidence": "estimate",
+        "sourceIds": [
+          "fauna21-bsize"
+        ],
+        "note": {
+          "cs": "Srovnání ukazuje horní odhad délky dospělého zvířete včetně dlouhého rypce. Na ilustraci je mládě."
+        }
+      }
+    },
+    {
+      "id": "maiopatagium-furculiferum",
+      "scientificName": "Maiopatagium furculiferum",
+      "taxonRank": "species",
+      "category": "mammal",
+      "period": "jurassic",
+      "diet": "herbivore",
+      "group": "Maiopatagium",
+      "taxonomy": [
+        "Chordata",
+        "Vertebrata",
+        "Synapsida",
+        "Mammaliaformes",
+        "Haramiyida",
+        "Eleutherodontidae"
+      ],
+      "aliases": [
+        "jurský plachtař",
+        "plachtící příbuzný savců"
+      ],
+      "reviewedAt": "2026-12-06",
+      "quizEnabled": true,
+      "image": {
+        "src": "images/maiopatagium-furculiferum.webp",
+        "alt": {
+          "cs": "Pohled shora na drobného hnědého plachtaře. Na obou stranách těla má roztažené osrstěné blány a mezi zadníma nohama dlouhý štíhlý ocas."
+        },
+        "status": "working-reconstruction",
+        "facing": "right",
+        "note": {
+          "cs": "Zachovaly se části blan, srst a téměř celá kostra. Proporce prstů vycházejí ze stavby kostí. Jejich poloha za letu, úplný obrys zadní blány a barva srsti jsou odhady."
+        },
+        "sourceIds": [
+          "fauna21-mai",
+          "fauna21-maifull",
+          "fauna21-mchi"
+        ]
+      },
+      "facts": [
+        {
+          "label": {
+            "cs": "Období a stáří"
+          },
+          "value": {
+            "cs": "Jura, asi před 160 miliony let"
+          },
+          "confidence": "evidence",
+          "sourceIds": [
+            "fauna21-mai",
+            "fauna21-mchi"
+          ]
+        },
+        {
+          "label": {
+            "cs": "Oblast nálezů"
+          },
+          "value": {
+            "cs": "Naleziště Daxishan u Linglongty v čínské provincii Liao-ning, souvrství Tiaojishan."
+          },
+          "confidence": "evidence",
+          "sourceIds": [
+            "fauna21-maifull",
+            "fauna21-mai"
+          ]
+        },
+        {
+          "label": {
+            "cs": "Délka nebo rozměry"
+          },
+          "value": {
+            "cs": "Při roztažených končetinách měřila vzdálenost od páteře k vnějšímu okraji boční blány přibližně 6 cm."
+          },
+          "confidence": "evidence",
+          "sourceIds": [
+            "fauna21-maifull"
+          ]
+        },
+        {
+          "label": {
+            "cs": "Hmotnost"
+          },
+          "value": {
+            "cs": "Odhadovaná hmotnost se pohybuje mezi 120 a 170 g."
+          },
+          "confidence": "estimate",
+          "sourceIds": [
+            "fauna21-mweight"
+          ]
+        },
+        {
+          "label": {
+            "cs": "Potrava"
+          },
+          "value": {
+            "cs": "Podle zubů se živilo převážně rostlinami. Mohlo pojídat například semena tehdejších nahosemenných rostlin."
+          },
+          "confidence": "estimate",
+          "sourceIds": [
+            "fauna21-mai",
+            "fauna21-mchi"
+          ]
+        }
+      ],
+      "translations": {
+        "cs": {
+          "displayName": "Maiopatagium",
+          "ageLabel": "Jura, asi před 160 miliony let",
+          "location": "Naleziště Daxishan u Linglongty v čínské provincii Liao-ning, souvrství Tiaojishan.",
+          "groupLabel": "Eleuterodontidi",
+          "cardSummary": "Když Maiopatagium roztáhlo končetiny, napnulo mezi nimi dvě široké osrstěné blány. Z koruny stromu tak mohlo doplachtit na sousední větev.",
+          "summary": "Když Maiopatagium roztáhlo končetiny, napnulo mezi nimi dvě široké osrstěné blány. Z koruny stromu tak mohlo doplachtit na sousední větev. Na čínské fosilii jsou kromě kostí patrné i zbytky srsti a kůže.",
+          "quizHint": "Po obou stranách těla se od zápěstí až ke kotníku táhla široká kožní blána.",
+          "recognition": [
+            {
+              "text": {
+                "cs": "Po obou stranách těla se od zápěstí až ke kotníku táhla široká kožní blána."
+              },
+              "confidence": "evidence",
+              "sourceIds": [
+                "fauna21-mai",
+                "fauna21-maifull"
+              ]
+            },
+            {
+              "text": {
+                "cs": "Kosti prvního prstu na zadní noze byly kratší než u zbývajících čtyř prstů."
+              },
+              "confidence": "evidence",
+              "sourceIds": [
+                "fauna21-maifull"
+              ]
+            },
+            {
+              "text": {
+                "cs": "V oblasti ramen se klíční kosti spojovaly s další kostí v útvar připomínající vidlici."
+              },
+              "confidence": "evidence",
+              "sourceIds": [
+                "fauna21-mai",
+                "fauna21-maifull"
+              ]
+            }
+          ],
+          "quizExplanation": {
+            "text": {
+              "cs": "Po obou stranách těla se od zápěstí až ke kotníku táhla široká kožní blána. Kosti prvního prstu na zadní noze byly kratší než u zbývajících čtyř prstů."
+            },
+            "confidence": "evidence",
+            "sourceIds": [
+              "fauna21-mai",
+              "fauna21-maifull"
+            ]
+          },
+          "sections": [
+            {
+              "id": "blany",
+              "title": "Kde končila klouzavá plocha",
+              "claims": [
+                {
+                  "text": {
+                    "cs": "Kromě velkých bočních blan se dochovala i přední část blány od tváře k zápěstí. Z další blány za zadními končetinami známe jen část."
+                  },
+                  "confidence": "evidence",
+                  "sourceIds": [
+                    "fauna21-maifull"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "prsty",
+              "title": "Úchop zadní nohou",
+              "claims": [
+                {
+                  "text": {
+                    "cs": "Na spodní straně prvních článků prstů se táhly hluboké rýhy. Vedly jimi šlachy svalů, které prsty ohýbaly. Články prstů byly v poměru k nártu dlouhé."
+                  },
+                  "confidence": "evidence",
+                  "sourceIds": [
+                    "fauna21-maifull"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "vetev",
+              "title": "Mohlo odpočívat hlavou dolů",
+              "claims": [
+                {
+                  "text": {
+                    "cs": "Dlouhé prsty se silnými ohýbači mohly dobře sevřít větev. Vědci proto uvažují, že se zvíře mohlo při odpočinku zavěšovat podobně jako dnešní netopýři."
+                  },
+                  "confidence": "estimate",
+                  "sourceIds": [
+                    "fauna21-maifull"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "let",
+              "title": "Jak přeletět mezeru mezi stromy",
+              "claims": [
+                {
+                  "text": {
+                    "cs": "Při skoku z vysoko položené větve mohlo roztažením končetin zvětšit plochu těla. Při klouzání vzduchem by postupně ztrácelo výšku a dosáhlo na nižší větev jiného stromu."
+                  },
+                  "confidence": "estimate",
+                  "sourceIds": [
+                    "fauna21-mchi",
+                    "fauna21-mai"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "les",
+              "title": "Jídelníček jurského lesa",
+              "claims": [
+                {
+                  "text": {
+                    "cs": "V krajině rostly jehličnany, cykasy, jinany a kapradiny. Podle stavby stoliček hledalo Maiopatagium rostlinnou potravu už dávno před rozšířením dnešních ovocných stromů."
+                  },
+                  "confidence": "estimate",
+                  "sourceIds": [
+                    "fauna21-mchi",
+                    "fauna21-mai"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "nalezy",
+              "title": "Čím se liší od létající veverky",
+              "claims": [
+                {
+                  "text": {
+                    "cs": "Maiopatagium patřilo do vymřelé skupiny blízké savcům. Podobná plachta se u dnešních veverek vyvinula mnohem později a nezávisle na těchto jurských zvířatech."
+                  },
+                  "confidence": "evidence",
+                  "sourceIds": [
+                    "fauna21-mai",
+                    "fauna21-mchi"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ichthyornis-dispar",
+      "scientificName": "Ichthyornis dispar",
+      "taxonRank": "species",
+      "category": "bird",
+      "period": "cretaceous",
+      "diet": "carnivore",
+      "group": "Ichthyornis",
+      "taxonomy": [
+        "Chordata",
+        "Vertebrata",
+        "Avialae",
+        "Ichthyornithes"
+      ],
+      "aliases": [
+        "křídový pták se zuby",
+        "ozubený pták z Kansasu"
+      ],
+      "reviewedAt": "2026-12-06",
+      "quizEnabled": true,
+      "image": {
+        "src": "images/ichthyornis-dispar.webp",
+        "alt": {
+          "cs": "Štíhlý šedobílý pták letí s roztaženými křídly nad vlnami. Za hladkou špičkou pootevřeného zobáku jsou drobné zuby."
+        },
+        "status": "working-reconstruction",
+        "facing": "left",
+        "note": {
+          "cs": "Lebka dokládá krátkou bezzubou špičku a zuby dál v čelistech. Tvar křídel při letu a šedobílé zbarvení peří jsou rekonstrukcí."
+        },
+        "sourceIds": [
+          "fauna21-ich",
+          "fauna21-yale",
+          "fauna21-ifood"
+        ]
+      },
+      "facts": [
+        {
+          "label": {
+            "cs": "Období a stáří"
+          },
+          "value": {
+            "cs": "Pozdní křída"
+          },
+          "confidence": "evidence",
+          "sourceIds": [
+            "fauna21-iske",
+            "fauna21-ich"
+          ]
+        },
+        {
+          "label": {
+            "cs": "Oblast nálezů"
+          },
+          "value": {
+            "cs": "Zejména usazeniny někdejšího vnitrozemského moře v Severní Americe, například souvrství Niobrara v Kansasu v USA."
+          },
+          "confidence": "evidence",
+          "sourceIds": [
+            "fauna21-iske"
+          ]
+        },
+        {
+          "label": {
+            "cs": "Délka nebo rozměry"
+          },
+          "value": {
+            "cs": "U dvou exemplářů z Kansasu měří pažní kost 55 a 65,23 mm. Tyto hodnoty udávají délku jedné kosti v křídle."
+          },
+          "confidence": "evidence",
+          "sourceIds": [
+            "fauna21-iske"
+          ]
+        },
+        {
+          "label": {
+            "cs": "Hmotnost"
+          },
+          "value": {
+            "cs": "U většího jedince označeného KUVP 2281 vychází podle zvolené metody přibližně 403 až 459 g."
+          },
+          "confidence": "estimate",
+          "sourceIds": [
+            "fauna21-iske"
+          ]
+        },
+        {
+          "label": {
+            "cs": "Potrava"
+          },
+          "value": {
+            "cs": "Pravděpodobně lovil především menší ryby. Jak přesně se jich zmocňoval, nevíme."
+          },
+          "confidence": "estimate",
+          "sourceIds": [
+            "fauna21-ifood",
+            "fauna21-iske"
+          ]
+        }
+      ],
+      "translations": {
+        "cs": {
+          "displayName": "Ichthyornis",
+          "ageLabel": "Pozdní křída",
+          "location": "Zejména usazeniny někdejšího vnitrozemského moře v Severní Americe, například souvrství Niobrara v Kansasu v USA.",
+          "groupLabel": "Ozubení ptáci",
+          "cardSummary": "Ichthyornis měl na konci čelistí krátký bezzubý zobák. O kousek dál vzadu mu však rostly řady drobných zubů.",
+          "summary": "Ichthyornis měl na konci čelistí krátký bezzubý zobák. O kousek dál vzadu mu však rostly řady drobných zubů. Na jediném ptákovi tak můžeme vidět, jak vedle sebe fungovaly dva odlišné způsoby uchopení potravy.",
+          "quizHint": "Rohovitý zobák pokrýval jen přední konec čelistí.",
+          "recognition": [
+            {
+              "text": {
+                "cs": "Rohovitý zobák pokrýval jen přední konec čelistí."
+              },
+              "confidence": "evidence",
+              "sourceIds": [
+                "fauna21-ich",
+                "fauna21-yale"
+              ]
+            },
+            {
+              "text": {
+                "cs": "Za bezzubou špičkou se v horní i dolní čelisti nacházely zuby."
+              },
+              "confidence": "evidence",
+              "sourceIds": [
+                "fauna21-ich",
+                "fauna21-ifood"
+              ]
+            },
+            {
+              "text": {
+                "cs": "Na lebce byly vedle velké mozkovny zachované i rozsáhlé plochy pro úpon čelistních svalů."
+              },
+              "confidence": "evidence",
+              "sourceIds": [
+                "fauna21-ich",
+                "fauna21-yale"
+              ]
+            }
+          ],
+          "quizExplanation": {
+            "text": {
+              "cs": "Rohovitý zobák pokrýval jen přední konec čelistí. Za bezzubou špičkou se v horní i dolní čelisti nacházely zuby."
+            },
+            "confidence": "evidence",
+            "sourceIds": [
+              "fauna21-ich",
+              "fauna21-yale",
+              "fauna21-ifood"
+            ]
+          },
+          "sections": [
+            {
+              "id": "kleste",
+              "title": "Jak fungovala špička zobáku",
+              "claims": [
+                {
+                  "text": {
+                    "cs": "Přední část čelistí mohla pracovat jako jemná pinzeta. Pták jí mohl přesně uchopit předmět, zatímco přední končetiny sloužily jako křídla."
+                  },
+                  "confidence": "estimate",
+                  "sourceIds": [
+                    "fauna21-ich",
+                    "fauna21-yale"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "zuby",
+              "title": "Co drželo zuby na místě",
+              "claims": [
+                {
+                  "text": {
+                    "cs": "Zuby měly kořeny uložené v jednotlivých kostěných jamkách. Vědci dokázali pomocí podrobných snímků prozkoumat i tkáně, které je v čelisti upevňovaly."
+                  },
+                  "confidence": "evidence",
+                  "sourceIds": [
+                    "fauna21-ifood"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "lebka",
+              "title": "Jak sestavit lebku po částech",
+              "claims": [
+                {
+                  "text": {
+                    "cs": "Výzkumníci spojili prostorové snímky několika různě zachovaných lebek. Chybějící část jednoho nálezu tak doplnili podle jiného exempláře."
+                  },
+                  "confidence": "evidence",
+                  "sourceIds": [
+                    "fauna21-ich",
+                    "fauna21-yale"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "let",
+              "title": "Křídla nad otevřeným mořem",
+              "claims": [
+                {
+                  "text": {
+                    "cs": "Podle proporcí kostí křídel a ramenního pletence byl Ichthyornis zdatný letec. Vzduchem se mohl pohybovat podobně jako někteří dnešní mořští ptáci."
+                  },
+                  "confidence": "estimate",
+                  "sourceIds": [
+                    "fauna21-iske"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "maly",
+              "title": "Proč se odhady hmotnosti liší",
+              "claims": [
+                {
+                  "text": {
+                    "cs": "U malého jedince KUVP 2284 vyšly odhady mezi 182 a 251 gramy. Některé znaky na kostech naznačují, že tento pták ještě nemusel být dospělý."
+                  },
+                  "confidence": "estimate",
+                  "sourceIds": [
+                    "fauna21-iske"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "pribuzni",
+              "title": "Dva ozubení ptáci, dva způsoby pohybu",
+              "claims": [
+                {
+                  "text": {
+                    "cs": "Ve stejném severoamerickém moři žil také Hesperornis. I ten měl zuby, ale jeho zakrnělá křídla k letu nestačila. Pod vodou zabíral mohutnýma nohama."
+                  },
+                  "confidence": "evidence",
+                  "sourceIds": [
+                    "fauna21-iske",
+                    "fauna21-ifood"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "raphus-cucullatus",
+      "scientificName": "Raphus cucullatus",
+      "taxonRank": "species",
+      "category": "bird",
+      "period": "quaternary",
+      "diet": "herbivore",
+      "group": "Raphus",
+      "taxonomy": [
+        "Chordata",
+        "Vertebrata",
+        "Aves",
+        "Columbiformes",
+        "Columbidae"
+      ],
+      "aliases": [
+        "dodo",
+        "blboun nejapný",
+        "mauricijský dodo"
+      ],
+      "reviewedAt": "2026-12-06",
+      "quizEnabled": true,
+      "image": {
+        "src": "images/raphus-cucullatus.webp",
+        "alt": {
+          "cs": "Robustní nelétavý pták s velkým zahnutým zobákem, malými křídly a světlou chocholkou na konci těla kráčí lesem u vody."
+        },
+        "status": "working-reconstruction",
+        "facing": "right",
+        "note": {
+          "cs": "Tvar lebky, zobáku a nohou vychází z dochovaných pozůstatků. Odstíny peří, přesná velikost ocasní chocholky i postoj jsou rekonstrukcí podle kostí a dobových vyobrazení."
+        },
+        "sourceIds": [
+          "fauna21-dlook",
+          "fauna21-dsize"
+        ]
+      },
+      "facts": [
+        {
+          "label": {
+            "cs": "Období a stáří"
+          },
+          "value": {
+            "cs": "Čtvrtohory, holocén. Vyhynul v 17. století."
+          },
+          "confidence": "evidence",
+          "sourceIds": [
+            "fauna21-dlook",
+            "fauna21-dplace"
+          ]
+        },
+        {
+          "label": {
+            "cs": "Oblast nálezů"
+          },
+          "value": {
+            "cs": "Ostrov Mauricius v Indickém oceánu, mimo jiné mokřad Mare aux Songes na jihovýchodě ostrova."
+          },
+          "confidence": "evidence",
+          "sourceIds": [
+            "fauna21-dplace",
+            "fauna21-dlook"
+          ]
+        },
+        {
+          "label": {
+            "cs": "Délka nebo rozměry"
+          },
+          "value": {
+            "cs": "Dronte byl vysoký přibližně jeden metr. Dlouhý zobák měl na konci nápadný hák."
+          },
+          "confidence": "estimate",
+          "sourceIds": [
+            "fauna21-dsize",
+            "fauna21-dlook"
+          ]
+        },
+        {
+          "label": {
+            "cs": "Hmotnost"
+          },
+          "value": {
+            "cs": "Podle měření stehenních kostí vychází průměrná hmotnost dospělého ptáka kolem 12 kg. Jednotliví ptáci se velikostí lišili."
+          },
+          "confidence": "estimate",
+          "sourceIds": [
+            "fauna21-dmass"
+          ]
+        },
+        {
+          "label": {
+            "cs": "Potrava"
+          },
+          "value": {
+            "cs": "Velkou část jídelníčku nejspíš tvořily plody místních rostlin. Úplný seznam potravy neznáme."
+          },
+          "confidence": "estimate",
+          "sourceIds": [
+            "fauna21-dfruit",
+            "fauna21-dlook"
+          ]
+        }
+      ],
+      "translations": {
+        "cs": {
+          "displayName": "Dronte mauricijský",
+          "ageLabel": "Čtvrtohory, holocén. Vyhynul v 17. století.",
+          "location": "Ostrov Mauricius v Indickém oceánu, mimo jiné mokřad Mare aux Songes na jihovýchodě ostrova.",
+          "groupLabel": "Holubovití",
+          "cardSummary": "Dronte mauricijský, známý také jako dodo, byl nelétavý příbuzný holubů. Chodil po silných nohách a na konci mohutného zobáku měl zahnutý hák.",
+          "summary": "Dronte mauricijský, známý také jako dodo, byl nelétavý příbuzný holubů. Chodil po silných nohách a na konci mohutného zobáku měl zahnutý hák. V jednom mokřadu na Mauriciu ležely jeho kosti už tisíce let před příchodem evropských mořeplavců.",
+          "quizHint": "Mohutný zobák se na konci stáčel dolů do výrazného háku.",
+          "recognition": [
+            {
+              "text": {
+                "cs": "Mohutný zobák se na konci stáčel dolů do výrazného háku."
+              },
+              "confidence": "evidence",
+              "sourceIds": [
+                "fauna21-dlook",
+                "fauna21-dsize"
+              ]
+            },
+            {
+              "text": {
+                "cs": "Na zavalitém těle měl dronte drobná křídla, která ho nedokázala zvednout do vzduchu."
+              },
+              "confidence": "evidence",
+              "sourceIds": [
+                "fauna21-dlook",
+                "fauna21-dsize"
+              ]
+            },
+            {
+              "text": {
+                "cs": "Tíhu těla nesly robustní nohy. Na konci těla je na dobových vyobrazeních patrný nápadný chomáč peří."
+              },
+              "confidence": "evidence",
+              "sourceIds": [
+                "fauna21-dlook"
+              ]
+            }
+          ],
+          "quizExplanation": {
+            "text": {
+              "cs": "Mohutný zobák se na konci stáčel dolů do výrazného háku. Na zavalitém těle měl dronte drobná křídla, která ho nedokázala zvednout do vzduchu."
+            },
+            "confidence": "evidence",
+            "sourceIds": [
+              "fauna21-dlook",
+              "fauna21-dsize"
+            ]
+          },
+          "sections": [
+            {
+              "id": "ostrov",
+              "title": "Kde žil jediný druh dronta",
+              "claims": [
+                {
+                  "text": {
+                    "cs": "Dronte pocházel výhradně z Mauricia. Na jiném ostrově v Indickém oceánu, Rodriguesu, žil jeho blízký nelétavý příbuzný samotář rodrižský."
+                  },
+                  "confidence": "evidence",
+                  "sourceIds": [
+                    "fauna21-dlook"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "mokrad",
+              "title": "Co ukrýval mokřad",
+              "claims": [
+                {
+                  "text": {
+                    "cs": "Vrstva kostí v Mare aux Songes je stará asi 4 200 let. Vedle pozůstatků drontů se tam nahromadily i kosti dalších zvířat, která na ostrově žila před příchodem lidí."
+                  },
+                  "confidence": "evidence",
+                  "sourceIds": [
+                    "fauna21-dplace"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "vaha",
+              "title": "Jak zvážit dávno vyhynulého ptáka",
+              "claims": [
+                {
+                  "text": {
+                    "cs": "Vědci měřili obvody stehenních kostí drontů a porovnali je s kostmi ptáků o známé hmotnosti. Do výsledku se promítá i to, které dnešní ptáky ke srovnání vyberou."
+                  },
+                  "confidence": "estimate",
+                  "sourceIds": [
+                    "fauna21-dmass"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "mlade",
+              "title": "Co prozrazuje kost mláděte",
+              "claims": [
+                {
+                  "text": {
+                    "cs": "Mikroskopická stavba kostí ukazuje, že mladí drontové zprvu rostli velmi rychle. Podle autorů studie jim to mohlo pomoci dosáhnout velké části dospělé velikosti před obdobím cyklonů."
+                  },
+                  "confidence": "estimate",
+                  "sourceIds": [
+                    "fauna21-dbone"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "peri",
+              "title": "Proč mohl vypadat pokaždé trochu jinak",
+              "claims": [
+                {
+                  "text": {
+                    "cs": "Stopy přestavby uvnitř kostí mohou souviset s pravidelnou výměnou peří. Podle badatelů tak mohli námořníci pozorovat dronty v různých fázích přepeřování."
+                  },
+                  "confidence": "estimate",
+                  "sourceIds": [
+                    "fauna21-dbone"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "rostliny",
+              "title": "Kdo roznášel semena",
+              "claims": [
+                {
+                  "text": {
+                    "cs": "Při pojídání plodů mohl dronte přenášet semena na další místa. Zánik velkých plodožravých zvířat na Mauriciu změnil možnosti šíření rostlin s velkými plody."
+                  },
+                  "confidence": "estimate",
+                  "sourceIds": [
+                    "fauna21-dfruit"
                   ]
                 }
               ]

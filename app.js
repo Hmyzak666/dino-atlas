@@ -31,15 +31,18 @@
   const escapeHtml = value => String(value ?? '').replace(/[&<>"']/g, character => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[character]);
   const compactName = value => normalize(value).replace(/ /g, '');
   const categoryOf = animal => animal.category || 'dinosaur';
+  const isEarlyAquaticReptile = animal => categoryOf(animal) === 'other-reptile'
+    && (animal.taxonomy?.includes('Mesosauridae') || animal.taxonomy?.includes('Tangasaurus'));
   function matchesCategory(animal, category) {
     return !category || category === 'all' || categoryOf(animal) === category
       || (category === 'bird' && animal.taxonomy?.includes('Avialae'))
-      || (category === 'marine-reptile' && animal.taxonomy?.includes('Mesosauridae'));
+      || (category === 'marine-reptile' && isEarlyAquaticReptile(animal));
   }
   function categoryLabel(animal) {
     if (categoryOf(animal) === 'dinosaur' && matchesCategory(animal, 'bird')) return 'Dinosaurus · raný pták';
     if (categoryOf(animal) === 'early-tetrapod' && animal.taxonomy?.includes('Amphibia')) return 'Obojživelník';
-    if (categoryOf(animal) === 'other-reptile' && animal.taxonomy?.includes('Mesosauridae')) return 'Vodní plaz';
+    if (isEarlyAquaticReptile(animal)) return 'Vodní plaz';
+    if (categoryOf(animal) === 'mammal' && animal.taxonomy?.includes('Mammaliaformes') && !animal.taxonomy.includes('Mammalia')) return 'Příbuzný savců';
     return CATEGORY_LABELS[categoryOf(animal)];
   }
   function atlasImageClass(animal) {
@@ -120,7 +123,7 @@
       if (categoryOf(dino) === 'dinosaur' && (!dino.taxonomy.includes('Dinosauria') || dino.taxonomy.includes('Pterosauria'))) throw new Error('Dinosaurus má nesprávné zařazení.');
       if (categoryOf(dino) === 'marine-reptile' && (dino.taxonomy.some(group => ['Dinosauria', 'Pterosauria'].includes(group)) || !dino.taxonomy.some(group => ['Mosasauridae', 'Plesiosauria', 'Ichthyosauria', 'Nothosauria', 'Atopodentatidae', 'Palaeophiidae', 'Pan-Chelonioidea'].includes(group)))) throw new Error('Mořský plaz má nesprávné zařazení.');
       if (categoryOf(dino) === 'arthropod' && (!dino.taxonomy.includes('Arthropoda') || dino.taxonomy.some(group => ['Dinosauria', 'Pterosauria', 'Chordata'].includes(group)))) throw new Error('Členovec má nesprávné zařazení.');
-      if (categoryOf(dino) === 'mammal' && !dino.taxonomy.includes('Mammalia')) throw new Error('Savec má nesprávné zařazení.');
+      if (categoryOf(dino) === 'mammal' && !dino.taxonomy.some(group => ['Mammalia', 'Mammaliaformes'].includes(group))) throw new Error('Savec má nesprávné zařazení.');
       if (categoryOf(dino) === 'bird' && !dino.taxonomy.some(group => ['Avialae', 'Aves'].includes(group))) throw new Error('Pták má nesprávné zařazení.');
       if (dino.speechName) speechNames.set(copy(dino).displayName, dino.speechName);
       const text = copy(dino);

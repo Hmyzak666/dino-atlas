@@ -82,9 +82,10 @@ async function openAnimal(page,id) {
         const fauna18 = require('../docs/fauna-batch18.json');
         const fauna19 = require('../docs/fauna-batch19.json');
         const fauna20 = require('../docs/fauna-batch20.json');
+        const fauna21 = require('../docs/fauna-batch21.json');
         // Compare the reviewed source orientations with the gallery and detail view.
         const flippedImages = new Set(['plumulites-bengtsoni', 'gerrothorax-pulcherrimus', 'koolasuchus-cleelandi', 'pakasuchus-kapilimai', 'sphenofontis-velserae']);
-        for (const {id} of [...batch.added, ...batch.replacements, ...batch.retained, ...previousFauna.images, ...invertebrates.images, ...fauna13.images, ...fauna14.images, ...fauna15.images, ...fauna16.images, ...fauna17.images, ...fauna18.images, ...fauna19.images, ...fauna20.images]) {
+        for (const {id} of [...batch.added, ...batch.replacements, ...batch.retained, ...previousFauna.images, ...invertebrates.images, ...fauna13.images, ...fauna14.images, ...fauna15.images, ...fauna16.images, ...fauna17.images, ...fauna18.images, ...fauna19.images, ...fauna20.images, ...fauna21.images]) {
           const transform = flippedImages.has(id) ? 'matrix(-1, 0, 0, 1, 0, 0)' : 'none';
           const card = page.locator('#card-' + id);
           const thumbnail = page.locator('#gallery img[src="images/' + id + '.webp"]');
@@ -286,8 +287,8 @@ async function openAnimal(page,id) {
       await page.waitForFunction(y=>Math.abs(scrollY-y)<5,galleryY);
       assert.equal(await page.locator('#favorites-count').textContent(),'2');
       await page.locator('[data-category="marine-reptile"]').click();
-      assert.equal(await page.locator('#gallery .dino-card').count(),16);
-      assert.deepEqual(await page.locator('.card-title-row h3').allTextContents(),['Atopodentatus','Ichthyosaurus','Kareta obrovská','Kožatka velká','Kožatka z Devínské Nové Vsi','Liopleurodon','Mesosaurus','Mořská želva Puppigerus','Mosasaurus','Nothosaurus','Ophthalmosaurus','Pacifichelys','Palaeophis','Plesiosaurus','Shonisaurus','Tylosaurus']);
+      assert.equal(await page.locator('#gallery .dino-card').count(),17);
+      assert.deepEqual(await page.locator('.card-title-row h3').allTextContents(),['Atopodentatus','Ichthyosaurus','Kareta obrovská','Kožatka velká','Kožatka z Devínské Nové Vsi','Liopleurodon','Mesosaurus','Mořská želva Puppigerus','Mosasaurus','Nothosaurus','Ophthalmosaurus','Pacifichelys','Palaeophis','Plesiosaurus','Shonisaurus','Tangasaurus','Tylosaurus']);
       await noOverflow(page);
 
       if(width===412) {
