@@ -1,6 +1,6 @@
 # Dino Atlas 1.1.0 — souhrn novinek
 
-**12. 12. 2026.** Verze 1.1.0 (1010023) má 366 zvířat a ilustrací. [Nová desítka](#galerie-23).
+**12. 12. 2026.** Verze 1.1.0 (1010024) má 376 zvířat a ilustrací. [Nová desítka](#galerie-24).
 
 ## Nový obsah
 
@@ -32,6 +32,7 @@
 | 21 | Caudicriodus, Clarkina, Tangasaurus, Diplinthos, Bonetia brevis, Rigaudia, Bandringa, Maiopatagium, Ichthyornis, dronte mauricijský | 346 |
 | 22 | Isoxys, Halysites, Branchiosaurus remesi, Thrinaxodon, Thrissops, Elasmosaurus, Spinolestes, Inkayacu, Mourasuchus, Wonambi | 356 |
 | 23 | Cryptolithus, Ventastega, Gephyrostegus, Xenacanthus, Euparkeria, Oligokyphus, Deinosuchus, Mene rhombea, Ecphora, Saranče ze Skalistých hor | 366 |
+| 24 | Megasiphon, Astraspis, Aulacopleura, Paleothyris, Metoposaurus, Eileanchelys, Ptychodus, Titanomyrma, Scelianoma, Ropucha zlatá | 376 |
 
 Ilustrace mají formát WebP a rozměry 1536 × 1024. Nové české karty mají základní údaje, poznávací znaky, šest tematických částí a zdroje. Zapojují se do stávajícího hledání, oblíbených, čtení a kvízu.
 
@@ -73,6 +74,18 @@ V dávce 9 pochází třicet obrázků z vybraných sad WebP a prvních deset z 
 - Rozpětí křídel u Argentavise a Pelagornise; rozměry konkrétních rekonstrukcí jsou označené jako odhady. Chybějící podklady se nenahrazují vymyšlenými čísly.
 
 Čtyři starší karty mají novou ilustraci. Jde o rody Baryonyx, Corythosaurus, Lambeosaurus a Euoplocephalus. U dalších šesti souhlasil vybraný soubor s dosavadní ilustrací. [Všech 23 vybraných souborů](dinosaur-batch08.json).
+
+## Galerie 24
+
+[Podklady k ilustracím](fauna-batch24.json) · [České karty se zdroji](../dinosaurs.json)
+
+| Kambrium až trias | Jura až čtvrtohory |
+|---|---|
+| [![Z průsvitného těla na mořském dně vystupují dvě dlouhé trubice se samostatnými otvory.](../images/megasiphon-thylakos.webp)](../images/megasiphon-thylakos.webp)<br>*Megasiphon thylakos* · kambrium | [![Želva s vyklenutým hnědým krunýřem plave u hladiny mělké laguny. Nad vodu zvedá špičku čenichu.](../images/eileanchelys-waldmani.webp)](../images/eileanchelys-waldmani.webp)<br>*Eileanchelys waldmani* · jura |
+| [![Bezčelistnatec s širokým pancířem, řadou otvorů za okem a šupinatým ocasem plave těsně nad písčitým dnem.](../images/astraspis-desiderata.webp)](../images/astraspis-desiderata.webp)<br>*Astraspis desiderata* · ordovik | [![Šedomodrý žralok se širokou hlavou, zaobleným čenichem a srpovitou ocasní ploutví proplouvá pod hladinou.](../images/ptychodus-decurrens.webp)](../images/ptychodus-decurrens.webp)<br>*Ptychodus decurrens* · křída |
+| [![Rezavě hnědý trilobit s dlouhou článkovanou hrudí, malým ocasním štítem a dvěma trny za hlavou na bahnitém mořském dně.](../images/aulacopleura-koninckii.webp)](../images/aulacopleura-koninckii.webp)<br>*Aulacopleura koninckii* · silur | [![Tmavá mravenčí královna s velkými průsvitnými křídly stojí na kmeni u lesního jezera.](../images/titanomyrma-gigantea.webp)](../images/titanomyrma-gigantea.webp)<br>*Titanomyrma gigantea* · paleogén |
+| [![Štíhlý hnědý plaz se světlým pruhem po boku překračuje spadané listy kapradin u dutého kmene.](../images/paleothyris-acadiana.webp)](../images/paleothyris-acadiana.webp)<br>*Paleothyris acadiana* · karbon | [![Tmavý nosatec s jamkovanými krovkami a lomenými tykadly kráčí po zeleném listu. Za ním visí kapka pryskyřice.](../images/scelianoma-compacta.webp)](../images/scelianoma-compacta.webp)<br>*Scelianoma compacta* · neogén |
+| [![Širokohlavý obojživelník odpočívá na červenohnědém dně jezera mezi potopenými větvemi.](../images/metoposaurus-krasiejowensis.webp)](../images/metoposaurus-krasiejowensis.webp)<br>*Metoposaurus krasiejowensis* · trias | [![Sytě oranžový samec ropuchy zlaté se předníma nohama opírá o mokrý mech u malé lesní tůně.](../images/incilius-periglenes.webp)](../images/incilius-periglenes.webp)<br>*Incilius periglenes* · čtvrtohory |
 
 ## Galerie 23
 

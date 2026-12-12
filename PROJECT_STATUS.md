@@ -1,3 +1,5 @@
+> **12. 12. 2026 · Dino Atlas 1.1.0 (1010024)** má 376 zvířat a 376 ilustrací. Deset dalších kombinací období a skupiny má po třech druzích do kvízu. Z Čech přibyl silurský trilobit Aulacopleura z Loděnice u Berouna. [Galerie 24](docs/RELEASE-1.1.0.md#galerie-24)
+
 > **12. 12. 2026 · Dino Atlas 1.1.0 (1010023)** má 366 zvířat a 366 ilustrací. Deset dalších kombinací období a skupiny nabízí tři možnosti do kvízu. Z českých nalezišť přibyli Gephyrostegus a Xenacanthus. [Galerie 23](docs/RELEASE-1.1.0.md#galerie-23)
 
 > **12. 12. 2026 · Dino Atlas 1.1.0 (1010022)** obsahuje 356 zvířat a 356 ilustrací. Třetí druh získalo deset kombinací období a skupiny, včetně permských čtvernožců s rodem Branchiosaurus z jižní Moravy. [Galerie nové desítky](docs/RELEASE-1.1.0.md#galerie-22) · [Sphenofontis](images/sphenofontis-velserae.webp)
