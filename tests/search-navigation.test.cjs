@@ -63,8 +63,11 @@ async function back(page) {
     await page.locator('#search').fill('brachiosaurus');
     assert.equal(await page.locator('#gallery .dino-card').count(), 1);
     await openResult(page, 'brachiosaurus-altithorax');
-    assert.equal(await page.locator('.detail-position').textContent(), `${app.sortAnimals(db.dinosaurs).findIndex(a=>a.id==='brachiosaurus-altithorax')+1} / ${db.dinosaurs.length}`);
-    await step(page, 1, 'brontosaurus-excelsus');
+    const sorted = app.sortAnimals(db.dinosaurs);
+    const index = sorted.findIndex(animal => animal.id === 'brachiosaurus-altithorax');
+    const nextId = sorted[index + 1].id;
+    assert.equal(await page.locator('.detail-position').textContent(), `${index + 1} / ${sorted.length}`);
+    await step(page, 1, nextId);
     await step(page, -1, 'brachiosaurus-altithorax');
 
     // Use a real touch gesture as well as the buttons.
@@ -75,7 +78,7 @@ async function back(page) {
     await touch.send('Input.dispatchTouchEvent', {type:'touchMove',touchPoints:[{x:240,y:y+1}]});
     await touch.send('Input.dispatchTouchEvent', {type:'touchMove',touchPoints:[{x:60,y:y+2}]});
     await touch.send('Input.dispatchTouchEvent', {type:'touchEnd',touchPoints:[]});
-    await page.waitForURL('**/#dinosaurus/brontosaurus-excelsus');
+    await page.waitForURL('**/#dinosaurus/' + nextId);
     await page.waitForTimeout(450); // Existing protection against a post-swipe ghost click.
     await back(page);
     assert.equal(await page.locator('#search').inputValue(), 'brachiosaurus');

@@ -1,6 +1,6 @@
 # Dino Atlas 1.1.0 — souhrn novinek
 
-**6. 12. 2026.** Pracovní větev `feature/paleozoic-1.0.0` obsahuje **346 zvířat a 346 ilustrací** pro verzi 1.1.0 (1010021). Po výběru období a skupiny teď každá neprázdná kombinace nabízí alespoň dva živočichy. [Prohlédnout novou desítku](#galerie-21).
+**12. 12. 2026.** Verze 1.1.0 (1010023) má 366 zvířat a ilustrací. [Nová desítka](#galerie-23).
 
 ## Nový obsah
 
@@ -30,6 +30,8 @@
 | 19 | Shankouclava, ostrorep Paleolimulus, Potanichthys, Sphenofontis, Montirictus, mořská želva Puppigerus, mlž Venericor, Phosphotriton, žába Latonia, škvor obrovský | 326 |
 | 20 | Archeognathus, Wurmiella, Clydagnathus, Hindeodus, Paleodidemnum, Micrascidites vulgaris, kožatka Psephophorus, kareta obrovská, losos keta, vodní žába z Tegelenu | 336 |
 | 21 | Caudicriodus, Clarkina, Tangasaurus, Diplinthos, Bonetia brevis, Rigaudia, Bandringa, Maiopatagium, Ichthyornis, dronte mauricijský | 346 |
+| 22 | Isoxys, Halysites, Branchiosaurus remesi, Thrinaxodon, Thrissops, Elasmosaurus, Spinolestes, Inkayacu, Mourasuchus, Wonambi | 356 |
+| 23 | Cryptolithus, Ventastega, Gephyrostegus, Xenacanthus, Euparkeria, Oligokyphus, Deinosuchus, Mene rhombea, Ecphora, Saranče ze Skalistých hor | 366 |
 
 Ilustrace mají formát WebP a rozměry 1536 × 1024. Nové české karty mají základní údaje, poznávací znaky, šest tematických částí a zdroje. Zapojují se do stávajícího hledání, oblíbených, čtení a kvízu.
 
@@ -71,6 +73,32 @@ V dávce 9 pochází třicet obrázků z vybraných sad WebP a prvních deset z 
 - Rozpětí křídel u Argentavise a Pelagornise; rozměry konkrétních rekonstrukcí jsou označené jako odhady. Chybějící podklady se nenahrazují vymyšlenými čísly.
 
 Čtyři starší karty mají novou ilustraci. Jde o rody Baryonyx, Corythosaurus, Lambeosaurus a Euoplocephalus. U dalších šesti souhlasil vybraný soubor s dosavadní ilustrací. [Všech 23 vybraných souborů](dinosaur-batch08.json).
+
+## Galerie 23
+
+[Podklady k ilustracím](fauna-batch23.json) · [České karty se zdroji](../dinosaurs.json)
+
+| Ordovik až trias | Jura až čtvrtohory |
+|---|---|
+| [![Rezavě hnědý trilobit s nápadně širokým děrovaným lemem hlavy se pohybuje po dně mezi drobnými schránkami.](../images/cryptolithus-tesselatus.webp)](../images/cryptolithus-tesselatus.webp)<br>*Cryptolithus tesselatus* · ordovik | [![Hnědě osrstěný cynodont sklání čenich k semenu na zemi u vápencové skály. Mezi pysky jsou vidět zvětšené řezáky.](../images/oligokyphus-major.webp)](../images/oligokyphus-major.webp)<br>*Oligokyphus major* · jura |
+| [![Z hnědavé mělčiny vystupuje široká hlava s očima vysoko na lebce. Obrysy těla se ztrácejí pod vodou.](../images/ventastega-curonica.webp)](../images/ventastega-curonica.webp)<br>*Ventastega curonica* · devon | [![Zlatavá říční hladina obklopuje mohutnou hlavu se zesíleným koncem čenichu. Z vody vystupují řady hřbetních štítků.](../images/deinosuchus-riograndensis.webp)](../images/deinosuchus-riograndensis.webp)<br>*Deinosuchus riograndensis* · křída |
+| [![Hnědě skvrnitý čtyřnožec na vlhké kůře pod kapradinou. Prsty se opírají o nerovný povrch a za tělem se táhne dlouhý ocas.](../images/gephyrostegus-bohemicus.webp)](../images/gephyrostegus-bohemicus.webp)<br>*Gephyrostegus bohemicus* · karbon | [![V modré vodě plave stříbřitá ryba s vysokým tělem, vidlicovitým ocasem a tmavými pruhy podél hřbetu.](../images/mene-rhombea.webp)](../images/mene-rhombea.webp)<br>*Mene rhombea* · paleogén |
+| [![Štíhlý žralok s jediným dozadu skloněným trnem za hlavou plave nad potopenými větvemi. Hřbet lemuje dlouhá nízká ploutev.](../images/xenacanthus-decheni.webp)](../images/xenacanthus-decheni.webp)<br>*Xenacanthus decheni* · perm | [![Mořský plž s rezavou spirální ulitou a vystupujícími žebry se pohybuje po písčitém dně přes světlou lasturu.](../images/ecphora-gardnerae.webp)](../images/ecphora-gardnerae.webp)<br>*Ecphora gardnerae* · neogén |
+| [![Štíhlý skvrnitý plaz s dlouhým ocasem se na všech čtyřech opírá o pískovec nad údolím řeky.](../images/euparkeria-capensis.webp)](../images/euparkeria-capensis.webp)<br>*Euparkeria capensis* · trias | [![Na suchém stéble sedí hnědožluté saranče s dlouhými skvrnitými křídly a červenou holení zadní nohy. Za loukou vystupují hory.](../images/melanoplus-spretus.webp)](../images/melanoplus-spretus.webp)<br>*Melanoplus spretus* · čtvrtohory |
+
+## Galerie 22
+
+Každá karta má vlastní český text, zdroje a ilustraci. U druhu *Branchiosaurus remesi* vychází vzhled hlavy a krátkých žaber z moravských nálezů. [Původní popis materiálu ze Zbýšova a Moravského Krumlova](https://fi.nm.cz/wp-content/uploads/2026/10/07_0276_Werneburg_et_al..pdf) · [Údaje o ilustracích](fauna-batch22.json).
+
+| Kambrium až jura | Křída až čtvrtohory |
+|---|---|
+| [![Kambrický členovec s párem vypouklých očí a dvěma dlouhými hroty na krunýři plave nad mořským dnem.](../images/isoxys-acutangulus.webp)](../images/isoxys-acutangulus.webp)<br>*Isoxys acutangulus* · kambrický členovec | [![Dlouhokrký mořský plaz proplouvá osvětlenou vodou, s drobnou hlavou daleko před trupem a se čtyřmi ploutvemi.](../images/elasmosaurus-platyurus.webp)](../images/elasmosaurus-platyurus.webp)<br>*Elasmosaurus platyurus* · křídový mořský plaz |
+| [![Pohled shora na nízkou podmořskou kolonii korálu, v níž jediné řádky oválných trubiček ohraničují velká nepravidelná oka.](../images/halysites-catenularius.webp)](../images/halysites-catenularius.webp)<br>*Halysites catenularius* · silurský řetízkový korál | [![Drobný hnědý savec s kulatým boltcem a políčkem krátkých bodlin nad zadníma nohama hledá potravu ve vlhkém podrostu.](../images/spinolestes-xenarthrosus.webp)](../images/spinolestes-xenarthrosus.webp)<br>*Spinolestes xenarthrosus* · křídový hmyzožravec |
+| [![Drobný čtvernožec s širokou hlavou a krátkými vnějšími žábrami za očima odpočívá pod vodou na dně jezera.](../images/branchiosaurus-remesi.webp)](../images/branchiosaurus-remesi.webp)<br>*Branchiosaurus remesi* · permský čtvernožec ze Zbýšova | [![Obří tučňák s dlouhým úzkým zobákem, šedohnědým peřím a plochými křídly plave podél skalnatého pobřeží Peru.](../images/inkayacu-paracasensis.webp)](../images/inkayacu-paracasensis.webp)<br>*Inkayacu paracasensis* · paleogenní tučňák |
+| [![Nízký cynodont se širokou hlavou stojí na hnědé naplavenině před ústím nory.](../images/thrinaxodon-liorhinus.webp)](../images/thrinaxodon-liorhinus.webp)<br>*Thrinaxodon liorhinus* · triasový cynodont | [![Kajman s širokým plochým čenichem a drobnými zuby plave těsně pod hladinou zarostlé miocenní řeky.](../images/mourasuchus-atopus.webp)](../images/mourasuchus-atopus.webp)<br>*Mourasuchus atopus* · miocenní kajman |
+| [![Štíhlá skvrnitá ryba s vidličnatým ocasem a jedinou hřbetní ploutví vzadu plave v jurské laguně.](../images/thrissops-formosus.webp)](../images/thrissops-formosus.webp)<br>*Thrissops formosus* · jurská paprskoploutvá ryba | [![Mohutný hnědě skvrnitý had s poměrně malou hlavou se vine mezi listím a vápencovými skalami v jižní Austrálii.](../images/wonambi-naracoortensis.webp)](../images/wonambi-naracoortensis.webp)<br>*Wonambi naracoortensis* · pleistocenní had |
+
+U plaza [Sphenofontis velserae](../images/sphenofontis-velserae.webp) jsme upravili velikost zadního chodidla. U [Thrinaxodona](../images/thrinaxodon-liorhinus.webp) směřují přední tlapky dopředu ve směru kroku a některé prsty se při pohledu z boku překrývají. U savce [Spinolestes](../images/spinolestes-xenarthrosus.webp) jsou upravené drobné prsty a drápky.
 
 ## Galerie 21
 

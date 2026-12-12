@@ -83,9 +83,11 @@ async function openAnimal(page,id) {
         const fauna19 = require('../docs/fauna-batch19.json');
         const fauna20 = require('../docs/fauna-batch20.json');
         const fauna21 = require('../docs/fauna-batch21.json');
+        const fauna22 = require('../docs/fauna-batch22.json');
+        const fauna23 = require('../docs/fauna-batch23.json');
         // Compare the reviewed source orientations with the gallery and detail view.
-        const flippedImages = new Set(['plumulites-bengtsoni', 'gerrothorax-pulcherrimus', 'koolasuchus-cleelandi', 'pakasuchus-kapilimai', 'sphenofontis-velserae']);
-        for (const {id} of [...batch.added, ...batch.replacements, ...batch.retained, ...previousFauna.images, ...invertebrates.images, ...fauna13.images, ...fauna14.images, ...fauna15.images, ...fauna16.images, ...fauna17.images, ...fauna18.images, ...fauna19.images, ...fauna20.images, ...fauna21.images]) {
+        const flippedImages = new Set(['plumulites-bengtsoni', 'gerrothorax-pulcherrimus', 'koolasuchus-cleelandi', 'pakasuchus-kapilimai', 'sphenofontis-velserae', 'cryptolithus-tesselatus', 'ventastega-curonica', 'xenacanthus-decheni', 'euparkeria-capensis']);
+        for (const {id} of [...batch.added, ...batch.replacements, ...batch.retained, ...previousFauna.images, ...invertebrates.images, ...fauna13.images, ...fauna14.images, ...fauna15.images, ...fauna16.images, ...fauna17.images, ...fauna18.images, ...fauna19.images, ...fauna20.images, ...fauna21.images, ...fauna22.images, ...fauna23.images]) {
           const transform = flippedImages.has(id) ? 'matrix(-1, 0, 0, 1, 0, 0)' : 'none';
           const card = page.locator('#card-' + id);
           const thumbnail = page.locator('#gallery img[src="images/' + id + '.webp"]');
@@ -123,6 +125,8 @@ async function openAnimal(page,id) {
       if(width===412)await page.screenshot({path:path.join(artifacts,'atlas-412.png')});
 
       const link=page.locator('#card-brachiosaurus-altithorax');
+      const nextTitle = names[names.indexOf('Brachiosaurus') + 1];
+      const nextCard = db.dinosaurs.find(animal => animal.translations.cs.displayName === nextTitle);
       await link.scrollIntoViewIfNeeded();
       const galleryY=await page.evaluate(()=>scrollY);
       await link.click();
@@ -214,7 +218,7 @@ async function openAnimal(page,id) {
 
 
       await page.locator('[data-detail-step="1"]').click();
-      await page.waitForURL('**/#dinosaurus/brontosaurus-excelsus');
+      await page.waitForURL('**/#dinosaurus/' + nextCard.id);
       await page.locator('[data-detail-step="-1"]').click();
       await page.waitForURL('**/#dinosaurus/brachiosaurus-altithorax');
 
@@ -267,8 +271,8 @@ async function openAnimal(page,id) {
         await session.send('Input.dispatchTouchEvent',{type:'touchMove',touchPoints:[{x:240,y:y+1}]});
         await session.send('Input.dispatchTouchEvent',{type:'touchMove',touchPoints:[{x:60,y:y+2}]});
         await session.send('Input.dispatchTouchEvent',{type:'touchEnd',touchPoints:[]});
-        await page.waitForURL('**/#dinosaurus/brontosaurus-excelsus');
-        await page.waitForFunction(()=>document.querySelector('#detail-title')?.textContent==='Brontosaurus');
+        await page.waitForURL('**/#dinosaurus/' + nextCard.id);
+        await page.waitForFunction(title => document.querySelector('#detail-title')?.textContent === title, nextTitle);
         const beforeY=await page.evaluate(()=>scrollY);
         const img2=await page.locator('.detail-image').boundingBox();
         const y2=Math.min(650,img2.y+img2.height*0.5);
@@ -277,7 +281,7 @@ async function openAnimal(page,id) {
         await session.send('Input.dispatchTouchEvent',{type:'touchMove',touchPoints:[{x:172,y:y2-180}]});
         await session.send('Input.dispatchTouchEvent',{type:'touchEnd',touchPoints:[]});
         await page.waitForFunction(y=>scrollY>y,beforeY);
-        assert.ok(page.url().endsWith('/#dinosaurus/brontosaurus-excelsus'));
+        assert.ok(page.url().endsWith('/#dinosaurus/' + nextCard.id));
         // Let the existing 400 ms post-swipe ghost-click guard finish.
         await page.waitForTimeout(450);
       }
@@ -287,8 +291,8 @@ async function openAnimal(page,id) {
       await page.waitForFunction(y=>Math.abs(scrollY-y)<5,galleryY);
       assert.equal(await page.locator('#favorites-count').textContent(),'2');
       await page.locator('[data-category="marine-reptile"]').click();
-      assert.equal(await page.locator('#gallery .dino-card').count(),17);
-      assert.deepEqual(await page.locator('.card-title-row h3').allTextContents(),['Atopodentatus','Ichthyosaurus','Kareta obrovská','Kožatka velká','Kožatka z Devínské Nové Vsi','Liopleurodon','Mesosaurus','Mořská želva Puppigerus','Mosasaurus','Nothosaurus','Ophthalmosaurus','Pacifichelys','Palaeophis','Plesiosaurus','Shonisaurus','Tangasaurus','Tylosaurus']);
+      assert.equal(await page.locator('#gallery .dino-card').count(),18);
+      assert.deepEqual(await page.locator('.card-title-row h3').allTextContents(),['Atopodentatus','Elasmosaurus','Ichthyosaurus','Kareta obrovská','Kožatka velká','Kožatka z Devínské Nové Vsi','Liopleurodon','Mesosaurus','Mořská želva Puppigerus','Mosasaurus','Nothosaurus','Ophthalmosaurus','Pacifichelys','Palaeophis','Plesiosaurus','Shonisaurus','Tangasaurus','Tylosaurus']);
       await noOverflow(page);
 
       if(width===412) {

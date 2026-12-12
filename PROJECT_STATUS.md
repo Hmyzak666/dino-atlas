@@ -1,4 +1,6 @@
-> **6. 12. 2026 · Dino Atlas 1.1.0 (1010021)** obsahuje 346 zvířat a 346 ilustrací. Přibyli například plachtař Maiopatagium, žralok Bandringa a dronte mauricijský. Opravené jsou také prsty plaza Sphenofontis. [Galerie nové desítky](docs/RELEASE-1.1.0.md#galerie-21)
+> **12. 12. 2026 · Dino Atlas 1.1.0 (1010023)** má 366 zvířat a 366 ilustrací. Deset dalších kombinací období a skupiny nabízí tři možnosti do kvízu. Z českých nalezišť přibyli Gephyrostegus a Xenacanthus. [Galerie 23](docs/RELEASE-1.1.0.md#galerie-23)
+
+> **12. 12. 2026 · Dino Atlas 1.1.0 (1010022)** obsahuje 356 zvířat a 356 ilustrací. Třetí druh získalo deset kombinací období a skupiny, včetně permských čtvernožců s rodem Branchiosaurus z jižní Moravy. [Galerie nové desítky](docs/RELEASE-1.1.0.md#galerie-22) · [Sphenofontis](images/sphenofontis-velserae.webp)
 
 > **27. 11. 2026 · Dino Atlas 1.1.0 (1010010)** obsahuje 246 zvířat a 246 ilustrací. Přibyli tři dinosauři a sedm bezobratlých. [Přehled druhů](docs/RELEASE-1.1.0.md)
 
