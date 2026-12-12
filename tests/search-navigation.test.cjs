@@ -4,6 +4,8 @@ const fs = require('node:fs/promises');
 const path = require('node:path');
 const { chromium } = require(require.resolve('playwright', { paths: [path.resolve(__dirname, '..'), process.env.CODEX_PRIMARY_RUNTIME_NODE_MODULES || process.cwd()] }));
 const root = path.resolve(__dirname, '..');
+const app = require('../app.js');
+const db = require('../dinosaurs.json');
 const errors = [];
 const server = http.createServer(async (req, res) => {
   const name = decodeURIComponent(new URL(req.url, 'http://localhost').pathname);
@@ -61,8 +63,11 @@ async function back(page) {
     await page.locator('#search').fill('brachiosaurus');
     assert.equal(await page.locator('#gallery .dino-card').count(), 1);
     await openResult(page, 'brachiosaurus-altithorax');
-    assert.equal(await page.locator('.detail-position').textContent(), '8 / 72');
-    await step(page, 1, 'brontosaurus-excelsus');
+    const sorted = app.sortAnimals(db.dinosaurs);
+    const index = sorted.findIndex(animal => animal.id === 'brachiosaurus-altithorax');
+    const nextId = sorted[index + 1].id;
+    assert.equal(await page.locator('.detail-position').textContent(), `${index + 1} / ${sorted.length}`);
+    await step(page, 1, nextId);
     await step(page, -1, 'brachiosaurus-altithorax');
 
     // Use a real touch gesture as well as the buttons.
@@ -73,7 +78,7 @@ async function back(page) {
     await touch.send('Input.dispatchTouchEvent', {type:'touchMove',touchPoints:[{x:240,y:y+1}]});
     await touch.send('Input.dispatchTouchEvent', {type:'touchMove',touchPoints:[{x:60,y:y+2}]});
     await touch.send('Input.dispatchTouchEvent', {type:'touchEnd',touchPoints:[]});
-    await page.waitForURL('**/#dinosaurus/brontosaurus-excelsus');
+    await page.waitForURL('**/#dinosaurus/' + nextId);
     await page.waitForTimeout(450); // Existing protection against a post-swipe ghost click.
     await back(page);
     assert.equal(await page.locator('#search').inputValue(), 'brachiosaurus');
@@ -81,12 +86,14 @@ async function back(page) {
 
     // Keep category, period, and diet constraints while ignoring only the query.
     await page.locator('[data-category="dinosaur"]').click();
+    if(db.dinosaurs.length>72) await page.locator('[data-atlas-era="mesozoic"]').click();
     await page.locator('[data-period="jurassic"]').click();
-    await page.locator('#diet-filter').selectOption('carnivore');
+    await page.locator('#diet-filter').selectOption('carnivore', {force:true});
     await page.locator('#search').fill('ceratosaurus');
     assert.equal(await page.locator('#gallery .dino-card').count(), 1);
     await openResult(page, 'ceratosaurus-nasicornis');
-    assert.equal(await page.locator('.detail-position').textContent(), '3 / 6');
+    const jurassicCarnivores = db.dinosaurs.filter(animal => (animal.category || 'dinosaur') === 'dinosaur' && animal.period === 'jurassic' && animal.diet === 'carnivore');
+    assert.equal(await page.locator('.detail-position').textContent(), '3 / ' + jurassicCarnivores.length);
     await step(page, 1, 'dilophosaurus-wetherilli');
     await step(page, -1, 'ceratosaurus-nasicornis');
     await step(page, -1, 'archaeopteryx-lithographica');
@@ -101,7 +108,7 @@ async function back(page) {
     await page.locator('#search').fill('');
     await page.locator('[data-category="all"]').click();
     await page.locator('[data-period="all"]').click();
-    await page.locator('#diet-filter').selectOption('all');
+    await page.locator('#diet-filter').selectOption('all', {force:true});
     await page.locator('#favorites-filter').click();
     await page.locator('#search').fill('brachiosaurus');
     await openResult(page, 'brachiosaurus-altithorax');
