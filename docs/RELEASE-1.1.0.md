@@ -1,6 +1,6 @@
 # Dino Atlas 1.1.0 — souhrn novinek
 
-**12. 12. 2026.** Verze 1.1.0 (1010025) má 386 zvířat a ilustrací. [Nová desítka](#galerie-25).
+**13. 12. 2026.** Verze 1.1.0 (1010026) má 396 zvířat a ilustrací. [Nová desítka](#galerie-26).
 
 ## Nový obsah
 
@@ -34,6 +34,7 @@
 | 23 | Cryptolithus, Ventastega, Gephyrostegus, Xenacanthus, Euparkeria, Oligokyphus, Deinosuchus, Mene rhombea, Ecphora, Saranče ze Skalistých hor | 366 |
 | 24 | Megasiphon, Astraspis, Aulacopleura, Paleothyris, Metoposaurus, Eileanchelys, Ptychodus, Titanomyrma, Scelianoma, Ropucha zlatá | 376 |
 | 25 | Nuucichthys, Walliserops, Haptodus, Dunbaria, Ticinolepis, Chunerpeton, Parapuzosia, Boverisuchus, Hippocampus sarmaticus, Veslonos čínský | 386 |
+| 26 | Hovasaurus, Yuezhuornis, Yaksha, Xenocretosuchus, Periarchus, Pterosphenus, Eopelobates, Chelotriton, Trachyaspis, Leguán mořský | 396 |
 
 Ilustrace mají formát WebP a rozměry 1536 × 1024. Nové české karty mají základní údaje, poznávací znaky, šest tematických částí a zdroje. Zapojují se do stávajícího hledání, oblíbených, čtení a kvízu.
 
@@ -75,6 +76,18 @@ V dávce 9 pochází třicet obrázků z vybraných sad WebP a prvních deset z 
 - Rozpětí křídel u Argentavise a Pelagornise; rozměry konkrétních rekonstrukcí jsou označené jako odhady. Chybějící podklady se nenahrazují vymyšlenými čísly.
 
 Čtyři starší karty mají novou ilustraci. Jde o rody Baryonyx, Corythosaurus, Lambeosaurus a Euoplocephalus. U dalších šesti souhlasil vybraný soubor s dosavadní ilustrací. [Všech 23 vybraných souborů](dinosaur-batch08.json).
+
+## Galerie 26
+
+[Podklady k ilustracím](fauna-batch26.json) · [České karty se zdroji](../dinosaurs.json)
+
+| Perm až paleogén | Paleogén až čtvrtohory |
+|---|---|
+| [![Štíhlý plaz s dlouhým pruhovaným ocasem plave doleva nad dnem pokrytým oblázky.](../images/hovasaurus-boulei.webp)](../images/hovasaurus-boulei.webp)<br>*Hovasaurus boulei* · perm | [![Dlouhý mořský had s nepravidelnými tmavými pruhy plave nad písčitým dnem s lasturami.](../images/pterosphenus-schucherti.webp)](../images/pterosphenus-schucherti.webp)<br>*Pterosphenus schucherti* · paleogén |
+| [![Opeřený jurský pták stojí u vody. Má dlouhé nohy, krátká křídla a nad zemí drží na každé noze jeden zahnutý dráp.](../images/yuezhuornis-yangyuanensis.webp)](../images/yuezhuornis-yangyuanensis.webp)<br>*Yuezhuornis yangyuanensis* · jura | [![Pulec se zlatavými skvrnkami a průsvitným lemem ocasu plave nad spadaným listím v jezeře.](../images/eopelobates-bayeri.webp)](../images/eopelobates-bayeri.webp)<br>*Eopelobates bayeri* · paleogén |
+| [![Drobné rezavohnědé zvíře s velkýma očima se přidržuje vlhké větve. Nad ním visí kapka pryskyřice.](../images/yaksha-perettii.webp)](../images/yaksha-perettii.webp)<br>*Yaksha perettii* · křída | [![Robustní hnědý čolek se širokou hlavou a řadami hrbolků na hřbetě leze po kamenech v mělčině.](../images/chelotriton-paradoxus.webp)](../images/chelotriton-paradoxus.webp)<br>*Chelotriton paradoxus* · neogén |
+| [![Hnědě osrstěný čtyřnožec s protáhlým čenichem stojí na mechem porostlém kmeni u vody.](../images/xenocretosuchus-sibiricus.webp)](../images/xenocretosuchus-sibiricus.webp)<br>*Xenocretosuchus sibiricus* · křída | [![Mořská želva se třemi podélnými hřebeny na krunýři roztahuje přední ploutve těsně pod hladinou.](../images/trachyaspis-lardyi.webp)](../images/trachyaspis-lardyi.webp)<br>*Trachyaspis lardyi* · neogén |
+| [![Na písčitém dně leží rezavě hnědá plochá ježovka. Pět dvojic světlých obloučků na hřbetě připomíná květ.](../images/periarchus-lyelli.webp)](../images/periarchus-lyelli.webp)<br>*Periarchus lyelli* · paleogén | [![Tmavý leguán se drží drápy na černé lávové skále a ukusuje zelené řasy. Za ním se láme vlna.](../images/amblyrhynchus-cristatus.webp)](../images/amblyrhynchus-cristatus.webp)<br>*Amblyrhynchus cristatus* · čtvrtohory |
 
 ## Galerie 25
 

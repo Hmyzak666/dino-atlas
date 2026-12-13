@@ -1,3 +1,5 @@
+> **13. 12. 2026 · Dino Atlas 1.1.0 (1010026)** má 396 zvířat a 396 ilustrací. Kvíz je dostupný v deseti dalších kombinacích období a skupiny, včetně jurských ptáků. Nové karty představují i pulce z Bechlejovic a žijícího leguána mořského. [Galerie 26](docs/RELEASE-1.1.0.md#galerie-26)
+
 > **12. 12. 2026 · Dino Atlas 1.1.0 (1010025)** má 386 zvířat a 386 ilustrací. Deset dalších kombinací období a skupiny má po třech druzích do kvízu. Mezi nová zvířata patří trilobit Walliserops, amonit Parapuzosia a veslonos čínský. [Galerie 25](docs/RELEASE-1.1.0.md#galerie-25)
 
 > **12. 12. 2026 · Dino Atlas 1.1.0 (1010024)** má 376 zvířat a 376 ilustrací. Deset dalších kombinací období a skupiny má po třech druzích do kvízu. Z Čech přibyl silurský trilobit Aulacopleura z Loděnice u Berouna. [Galerie 24](docs/RELEASE-1.1.0.md#galerie-24)

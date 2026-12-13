@@ -32,7 +32,7 @@
   const compactName = value => normalize(value).replace(/ /g, '');
   const categoryOf = animal => animal.category || 'dinosaur';
   const isEarlyAquaticReptile = animal => categoryOf(animal) === 'other-reptile'
-    && (animal.taxonomy?.includes('Mesosauridae') || animal.taxonomy?.includes('Tangasaurus'));
+    && (animal.taxonomy?.includes('Mesosauridae') || animal.taxonomy?.includes('Tangasaurus') || animal.taxonomy?.includes('Hovasaurus'));
   function matchesCategory(animal, category) {
     return !category || category === 'all' || categoryOf(animal) === category
       || (category === 'bird' && animal.taxonomy?.includes('Avialae'))
@@ -121,7 +121,7 @@
       if (!Array.isArray(dino.taxonomy) || !dino.taxonomy.length) throw new Error('Chybí příbuzenské zařazení.');
       if (categoryOf(dino) === 'pterosaur' && (!dino.taxonomy.includes('Pterosauria') || dino.taxonomy.includes('Dinosauria'))) throw new Error('Ptakoještěr má nesprávné zařazení.');
       if (categoryOf(dino) === 'dinosaur' && (!dino.taxonomy.includes('Dinosauria') || dino.taxonomy.includes('Pterosauria'))) throw new Error('Dinosaurus má nesprávné zařazení.');
-      if (categoryOf(dino) === 'marine-reptile' && (dino.taxonomy.some(group => ['Dinosauria', 'Pterosauria'].includes(group)) || !dino.taxonomy.some(group => ['Mosasauridae', 'Plesiosauria', 'Ichthyosauria', 'Nothosauria', 'Atopodentatidae', 'Palaeophiidae', 'Pan-Chelonioidea'].includes(group)))) throw new Error('Mořský plaz má nesprávné zařazení.');
+      if (categoryOf(dino) === 'marine-reptile' && (dino.taxonomy.some(group => ['Dinosauria', 'Pterosauria'].includes(group)) || !dino.taxonomy.some(group => ['Mosasauridae', 'Plesiosauria', 'Ichthyosauria', 'Nothosauria', 'Atopodentatidae', 'Palaeophiidae', 'Pan-Chelonioidea', 'Amblyrhynchus'].includes(group)))) throw new Error('Mořský plaz má nesprávné zařazení.');
       if (categoryOf(dino) === 'arthropod' && (!dino.taxonomy.includes('Arthropoda') || dino.taxonomy.some(group => ['Dinosauria', 'Pterosauria', 'Chordata'].includes(group)))) throw new Error('Členovec má nesprávné zařazení.');
       if (categoryOf(dino) === 'mammal' && !dino.taxonomy.some(group => ['Mammalia', 'Mammaliaformes'].includes(group))) throw new Error('Savec má nesprávné zařazení.');
       if (categoryOf(dino) === 'bird' && !dino.taxonomy.some(group => ['Avialae', 'Aves'].includes(group))) throw new Error('Pták má nesprávné zařazení.');
@@ -201,7 +201,9 @@
       const period = dino.facts.find(fact => /období/i.test(localized(fact.label)));
       const location = dino.facts.find(fact => /oblast|původ|naleziště|výskyt|rozšíření/i.test(localized(fact.label)));
       const others = dino.facts.filter(fact => !/období|stáří|oblast|původ|naleziště|výskyt|rozšíření|význam|výslovnost/i.test(localized(fact.label)));
-      const parts = [text.displayName, 'Základní údaje', `Období: ${period ? localized(period.value) : PERIODS[dino.period]}`, text.ageLabel,
+      const periodName = period ? localized(period.value) : PERIODS[dino.period];
+      const parts = [text.displayName, 'Základní údaje', `Období: ${periodName}`,
+        ...(text.ageLabel === periodName ? [] : [text.ageLabel]),
         `Oblast nálezů: ${location ? localized(location.value) : text.location}`,
         ...others.map(fact => `${localized(fact.label)}: ${localized(fact.value)}${fact.note ? '. ' + localized(fact.note) : ''}`)];
       if (period?.note) parts.push(localized(period.note));
