@@ -86,9 +86,10 @@ async function openAnimal(page,id) {
         const fauna22 = require('../docs/fauna-batch22.json');
         const fauna23 = require('../docs/fauna-batch23.json');
         const fauna24 = require('../docs/fauna-batch24.json');
+        const fauna25 = require('../docs/fauna-batch25.json');
         // Compare the reviewed source orientations with the gallery and detail view.
         const flippedImages = new Set(['plumulites-bengtsoni', 'gerrothorax-pulcherrimus', 'koolasuchus-cleelandi', 'pakasuchus-kapilimai', 'sphenofontis-velserae', 'cryptolithus-tesselatus', 'ventastega-curonica', 'xenacanthus-decheni', 'euparkeria-capensis']);
-        for (const {id} of [...batch.added, ...batch.replacements, ...batch.retained, ...previousFauna.images, ...invertebrates.images, ...fauna13.images, ...fauna14.images, ...fauna15.images, ...fauna16.images, ...fauna17.images, ...fauna18.images, ...fauna19.images, ...fauna20.images, ...fauna21.images, ...fauna22.images, ...fauna23.images, ...fauna24.images]) {
+        for (const {id} of [...batch.added, ...batch.replacements, ...batch.retained, ...previousFauna.images, ...invertebrates.images, ...fauna13.images, ...fauna14.images, ...fauna15.images, ...fauna16.images, ...fauna17.images, ...fauna18.images, ...fauna19.images, ...fauna20.images, ...fauna21.images, ...fauna22.images, ...fauna23.images, ...fauna24.images, ...fauna25.images]) {
           const transform = flippedImages.has(id) ? 'matrix(-1, 0, 0, 1, 0, 0)' : 'none';
           const card = page.locator('#card-' + id);
           const thumbnail = page.locator('#gallery img[src="images/' + id + '.webp"]');

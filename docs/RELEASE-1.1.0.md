@@ -1,6 +1,6 @@
 # Dino Atlas 1.1.0 — souhrn novinek
 
-**12. 12. 2026.** Verze 1.1.0 (1010024) má 376 zvířat a ilustrací. [Nová desítka](#galerie-24).
+**12. 12. 2026.** Verze 1.1.0 (1010025) má 386 zvířat a ilustrací. [Nová desítka](#galerie-25).
 
 ## Nový obsah
 
@@ -33,6 +33,7 @@
 | 22 | Isoxys, Halysites, Branchiosaurus remesi, Thrinaxodon, Thrissops, Elasmosaurus, Spinolestes, Inkayacu, Mourasuchus, Wonambi | 356 |
 | 23 | Cryptolithus, Ventastega, Gephyrostegus, Xenacanthus, Euparkeria, Oligokyphus, Deinosuchus, Mene rhombea, Ecphora, Saranče ze Skalistých hor | 366 |
 | 24 | Megasiphon, Astraspis, Aulacopleura, Paleothyris, Metoposaurus, Eileanchelys, Ptychodus, Titanomyrma, Scelianoma, Ropucha zlatá | 376 |
+| 25 | Nuucichthys, Walliserops, Haptodus, Dunbaria, Ticinolepis, Chunerpeton, Parapuzosia, Boverisuchus, Hippocampus sarmaticus, Veslonos čínský | 386 |
 
 Ilustrace mají formát WebP a rozměry 1536 × 1024. Nové české karty mají základní údaje, poznávací znaky, šest tematických částí a zdroje. Zapojují se do stávajícího hledání, oblíbených, čtení a kvízu.
 
@@ -74,6 +75,18 @@ V dávce 9 pochází třicet obrázků z vybraných sad WebP a prvních deset z 
 - Rozpětí křídel u Argentavise a Pelagornise; rozměry konkrétních rekonstrukcí jsou označené jako odhady. Chybějící podklady se nenahrazují vymyšlenými čísly.
 
 Čtyři starší karty mají novou ilustraci. Jde o rody Baryonyx, Corythosaurus, Lambeosaurus a Euoplocephalus. U dalších šesti souhlasil vybraný soubor s dosavadní ilustrací. [Všech 23 vybraných souborů](dinosaur-batch08.json).
+
+## Galerie 25
+
+[Podklady k ilustracím](fauna-batch25.json) · [České karty se zdroji](../dinosaurs.json)
+
+| Kambrium až trias | Jura až čtvrtohory |
+|---|---|
+| [![Drobný průsvitný obratlovec bez ploutví se vznáší nad dnem s mořskými houbami. Na boku má řadu úzkých proužků.](../images/nuucichthys-rhynchocephalus.webp)](../images/nuucichthys-rhynchocephalus.webp)<br>*Nuucichthys rhynchocephalus* · kambrium | [![Skvrnitý vodní obojživelník s větvenými červenými žábrami za hlavou se opírá o světlé jezerní dno.](../images/chunerpeton-tianyiense.webp)](../images/chunerpeton-tianyiense.webp)<br>*Chunerpeton tianyiense* · jura |
+| [![Hnědý trilobit kráčí po světlém mořském dně. Před hlavou nese dlouhý výběžek se třemi hroty.](../images/walliserops-trifurcatus.webp)](../images/walliserops-trifurcatus.webp)<br>*Walliserops trifurcatus* · devon | [![Z otvoru obrovské stočené schránky vyčnívá oko a svazek krátkých ramen. V modré vodě za amonitem plují malé ryby.](../images/parapuzosia-seppenradensis.webp)](../images/parapuzosia-seppenradensis.webp)<br>*Parapuzosia seppenradensis* · křída |
+| [![Hnědě skvrnitý synapsid s dlouhým ocasem a rozkročenýma nohama kráčí po vlhkém břehu mezi přesličkami.](../images/haptodus-garnettensis.webp)](../images/haptodus-garnettensis.webp)<br>*Haptodus garnettensis* · karbon | [![Dlouhonohý krokodýl kráčí lesem vysoko nad zemí. Nad tlamou má vysoký čenich a po hřbetě mu běží řady kostěných štítků.](../images/boverisuchus-vorax.webp)](../images/boverisuchus-vorax.webp)<br>*Boverisuchus vorax* · paleogén |
+| [![Drobný hmyz sedí na kůře s roztaženými skvrnitými křídly. Z hlavy mu vybíhají dvě tykadla a na konci zadečku má dva dlouhé štěty.](../images/dunbaria-fasciipennis.webp)](../images/dunbaria-fasciipennis.webp)<br>*Dunbaria fasciipennis* · perm | [![Zlatohnědý mořský koník obtáčí konec dlouhého ocasu kolem stébla mořské trávy.](../images/hippocampus-sarmaticus.webp)](../images/hippocampus-sarmaticus.webp)<br>*Hippocampus sarmaticus* · neogén |
+| [![Stříbřitá ryba s lesklými kosočtverečnými šupinami a vykrojenou ocasní ploutví proplouvá nad vápencovou mělčinou.](../images/ticinolepis-longaeva.webp)](../images/ticinolepis-longaeva.webp)<br>*Ticinolepis longaeva* · trias | [![Velká stříbřitá ryba s dlouhým úzkým rypcem a nesouměrnou ocasní ploutví proplouvá nazelenalou vodou mezi skalami.](../images/psephurus-gladius.webp)](../images/psephurus-gladius.webp)<br>*Psephurus gladius* · čtvrtohory |
 
 ## Galerie 24
 

@@ -1,4 +1,4 @@
-> Aktuální pracovní verze **1.1.0 (1010024)** obsahuje 376 zvířat a 376 ilustrací. [Sestavení z telefonu na GitHubu](docs/BUILD-ON-GITHUB.md).
+> Aktuální pracovní verze **1.1.0 (1010025)** obsahuje 386 zvířat a 386 ilustrací. [Sestavení z telefonu na GitHubu](docs/BUILD-ON-GITHUB.md).
 
 > Aktuální zdroje: **1.1.0, build 1010002, 132 zvířat**. [Stav a návod](docs/CENOZOIC-BATCH02.md). APK se připraví až po dokončení všech zvířat.
 
