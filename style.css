@@ -228,6 +228,9 @@ figcaption { font-size: .76rem; color: var(--muted); margin-top: 9px; }
 .answer-name { min-width: 0; overflow-wrap: anywhere; }
 .hint-button { margin: 0 0 14px; font-size: .85rem; }
 .hint-text { padding: 13px 15px; background: var(--soft); border-radius: 12px; color: var(--heading); font-size: .9rem; }
+.quiz-evidence { margin: 0 0 12px; padding: 12px 15px; background: var(--soft); color: var(--heading); border-radius: 12px; font-size: .92rem; line-height: 1.45; }
+.quiz-evidence strong, .quiz-evidence span { display: block; }
+.quiz-evidence span { margin-top: 5px; font-size: .88rem; }
 .quiz-detail-link { display: inline-flex; align-items: center; min-height: 44px; font-size: .9rem; }
 .answer-letter { display: inline-grid; place-items: center; width: 28px; height: 28px; border-radius: 50%; background: var(--soft); font-size: .8rem; font-weight: 700; flex-shrink: 0; }
 .quiz-answer.is-correct { background: var(--success-bg); color: var(--success); border-color: var(--success); opacity: 1; }

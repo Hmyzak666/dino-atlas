@@ -1,3 +1,5 @@
+> **14. 12. 2026 · Dino Atlas 1.1.0 (1010027)** má 406 zvířat a 406 ilustrací. V deseti dalších obdobích si můžeš zahrát kvíz o raných strunatcích. U šesti trojic pomůže místo nálezu a popis poznávacího znaku. [Galerie 27](docs/RELEASE-1.1.0.md#galerie-27)
+
 > **13. 12. 2026 · Dino Atlas 1.1.0 (1010026)** má 396 zvířat a 396 ilustrací. Kvíz je dostupný v deseti dalších kombinacích období a skupiny, včetně jurských ptáků. Nové karty představují i pulce z Bechlejovic a žijícího leguána mořského. [Galerie 26](docs/RELEASE-1.1.0.md#galerie-26)
 
 > **12. 12. 2026 · Dino Atlas 1.1.0 (1010025)** má 386 zvířat a 386 ilustrací. Deset dalších kombinací období a skupiny má po třech druzích do kvízu. Mezi nová zvířata patří trilobit Walliserops, amonit Parapuzosia a veslonos čínský. [Galerie 25](docs/RELEASE-1.1.0.md#galerie-25)

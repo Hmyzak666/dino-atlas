@@ -1,6 +1,6 @@
 # Dino Atlas 1.1.0 — souhrn novinek
 
-**13. 12. 2026.** Verze 1.1.0 (1010026) má 396 zvířat a ilustrací. [Nová desítka](#galerie-26).
+**14. 12. 2026.** Verze 1.1.0 (1010027) má 406 zvířat a ilustrací. [Nová desítka](#galerie-27).
 
 ## Nový obsah
 
@@ -35,6 +35,7 @@
 | 24 | Megasiphon, Astraspis, Aulacopleura, Paleothyris, Metoposaurus, Eileanchelys, Ptychodus, Titanomyrma, Scelianoma, Ropucha zlatá | 376 |
 | 25 | Nuucichthys, Walliserops, Haptodus, Dunbaria, Ticinolepis, Chunerpeton, Parapuzosia, Boverisuchus, Hippocampus sarmaticus, Veslonos čínský | 386 |
 | 26 | Hovasaurus, Yuezhuornis, Yaksha, Xenocretosuchus, Periarchus, Pterosphenus, Eopelobates, Chelotriton, Trachyaspis, Leguán mořský | 396 |
+| 27 | Eriptychius, Jamoytius, Priscomyzon, Myxinikela, Zardinisoma, Khmeria minima, Yanliaomyzon, Tethymyxine, Cystodytes z Bretaně, Ohnivka | 406 |
 
 Ilustrace mají formát WebP a rozměry 1536 × 1024. Nové české karty mají základní údaje, poznávací znaky, šest tematických částí a zdroje. Zapojují se do stávajícího hledání, oblíbených, čtení a kvízu.
 
@@ -76,6 +77,20 @@ V dávce 9 pochází třicet obrázků z vybraných sad WebP a prvních deset z 
 - Rozpětí křídel u Argentavise a Pelagornise; rozměry konkrétních rekonstrukcí jsou označené jako odhady. Chybějící podklady se nenahrazují vymyšlenými čísly.
 
 Čtyři starší karty mají novou ilustraci. Jde o rody Baryonyx, Corythosaurus, Lambeosaurus a Euoplocephalus. U dalších šesti souhlasil vybraný soubor s dosavadní ilustrací. [Všech 23 vybraných souborů](dinosaur-batch08.json).
+
+## Galerie 27
+
+[Podklady k ilustracím](fauna-batch27.json) · [České karty se zdroji](../dinosaurs.json)
+
+Do skupiny raných strunatců přibývá šest bezčelistnatců a čtyři zástupci řazení k pláštěncům. U rodů Zardinisoma a Khmeria je toto zařazení nejisté. V ordoviku, siluru, devonu, karbonu, juře a neogénu kvíz pro trojici podobně vypadajících zvířat vždy doplní obrázek o znak a lokalitu nálezu.
+
+| Ordovik až perm | Trias až čtvrtohory |
+|---|---|
+| [![Bezčelistnatec s širokou hlavou pokrytou drobnými destičkami plave doprava těsně nad červenohnědým mořským dnem.](../images/eriptychius-americanus.webp)](../images/eriptychius-americanus.webp)<br>*Eriptychius americanus* · ordovik | [![Oranžová kuželovitá schránka s jemně zvlněným víčkem je špičkou přichycená k úlomku větší lastury.](../images/khmeria-minima.webp)](../images/khmeria-minima.webp)<br>*Khmeria minima* · trias |
+| [![Štíhlý bezčelistnatec s řadou žaberních otvorů a lesklým klikatým vzorem na bocích plave nad tmavým dnem.](../images/jamoytius-kerwoodi.webp)](../images/jamoytius-kerwoodi.webp)<br>*Jamoytius kerwoodi* · silur | [![Velká skvrnitá mihule stáčí tělo do písmene S nad kameny a v popředí ukazuje ozubenou ústní přísavku.](../images/yanliaomyzon-occisor.webp)](../images/yanliaomyzon-occisor.webp)<br>*Yanliaomyzon occisor* · jura |
+| [![Drobná hnědavá mihule s okrouhlou ústní přísavkou proplouvá mezi ponořenými stonky.](../images/priscomyzon-riniensis.webp)](../images/priscomyzon-riniensis.webp)<br>*Priscomyzon riniensis* · devon | [![Fialovohnědá sliznatka plave nízko nad světlými kameny. Dlouhý zúžený čenich míří doprava.](../images/tethymyxine-tapirostrum.webp)](../images/tethymyxine-tapirostrum.webp)<br>*Tethymyxine tapirostrum* · křída |
+| [![Malá nahnědlá příbuzná sliznatek plave doprava nad dnem s napadanými listy.](../images/myxinikela-siroka.webp)](../images/myxinikela-siroka.webp)<br>*Myxinikela siroka* · karbon | [![Na kameni mezi řasami roste fialová kolonie sumek s kroužky malých otvorů. Pod povrchem prosvítají světlé terčíky.](../images/cystodytes-incrassatus.webp)](../images/cystodytes-incrassatus.webp)<br>*Cystodytes incrassatus* · neogén |
+| [![Drobná světlá kulovitá schránka ze vzájemně propojených destiček leží mezi úlomky na mořském dně.](../images/zardinisoma-japonicum.webp)](../images/zardinisoma-japonicum.webp)<br>*Zardinisoma japonicum* · perm | [![Průsvitná růžová kolonie ve tvaru dutého válce v temné vodě modrozeleně světélkuje. Vpravo dole je vidět otevřený konec.](../images/pyrosoma-atlanticum.webp)](../images/pyrosoma-atlanticum.webp)<br>*Pyrosoma atlanticum* · čtvrtohory |
 
 ## Galerie 26
 

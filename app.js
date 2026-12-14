@@ -103,6 +103,35 @@
     }));
   }
 
+  // In a small pool with lookalikes, identify a fossil from a documented
+  // feature plus its locality. Leave the picture-only rules in makeQuiz intact.
+  function makeAtlasQuiz(dinosaurs, count = 5, random = Math.random) {
+    const pictures = makeQuiz(dinosaurs, count, random);
+    if (pictures.length >= Math.min(3, count)) return pictures;
+    const pool = dinosaurs.filter(a => a.quizEnabled !== false && a.image?.src);
+    if (pool.length !== 3 || new Set(pool.map(a => a.id)).size !== 3 ||
+        !pool.every(a => categoryOf(a) === 'early-chordate' && a.period === pool[0].period)) return pictures;
+
+    // Choose the third sign when the second needs context or is less diagnostic.
+    const useThird = ['caudicriodus-woschmidti', 'diplinthos-qatifensis', 'panderodus-unicostatus', 'bonetia-acuta'];
+    const questions = [];
+    for (const animal of pool) {
+      const text = copy(animal);
+      const sign = text.recognition?.[useThird.includes(animal.id) ? 2 : 1];
+      const site = text.location;
+      const locality = animal.facts.find(fact => localized(fact.value) === site);
+      const trait = localized(sign?.text);
+      if (!trait || !site || trait === text.quizHint ||
+          ![sign, locality].every(claim => claim?.confidence === 'evidence' && claim.sourceIds?.length) ||
+          normalize(trait + ' ' + site).includes(normalize(text.displayName))) return pictures;
+      questions.push({ answerId: animal.id, trait, site });
+    }
+    if (new Set(questions.map(q => normalize(q.trait))).size !== 3) return pictures;
+    return shuffle(questions, random).slice(0, count).map(q => ({
+      ...q, optionIds: shuffle(pool, random).map(a => a.id)
+    }));
+  }
+
   function validateDatabase(db) {
     if (!db || db.schemaVersion !== 1 || !db.sources || !Array.isArray(db.dinosaurs) || !db.dinosaurs.length) throw new Error('Neplatná struktura databáze.');
     const ids = new Set();
@@ -228,7 +257,7 @@
   }
 
   // Stejné čisté funkce používá web i kontrola v Node; v prohlížeči se nic neexportuje.
-  if (typeof module !== 'undefined' && module.exports) module.exports = { normalize, sortAnimals, filteredDinosaurs, shuffle, makeQuiz, validateDatabase, escapeHtml, narrationText, pronunciationText, speechMeasurements, categoryOf, categoryAnimals, comparisonData, periodInEra, ERA_PERIODS };
+  if (typeof module !== 'undefined' && module.exports) module.exports = { normalize, sortAnimals, filteredDinosaurs, shuffle, makeQuiz, makeAtlasQuiz, validateDatabase, escapeHtml, narrationText, pronunciationText, speechMeasurements, categoryOf, categoryAnimals, comparisonData, periodInEra, ERA_PERIODS };
   if (typeof document === 'undefined') return;
 
   const $ = id => document.getElementById(id);
@@ -748,7 +777,7 @@
     $('quiz-category').textContent = `Kvíz · ${CATEGORIES[quizFilters.category]} · ${PERIODS[quizFilters.period] || ERAS[quizFilters.era] || 'Všechna období'}`;
   }
   function beginQuiz() {
-    const questions = makeQuiz(dinosaurs.filter(animal => matchesCategory(animal, quizFilters.category) && periodInEra(animal.period, quizFilters.era) && (quizFilters.period === 'all' || animal.period === quizFilters.period)));
+    const questions = makeAtlasQuiz(dinosaurs.filter(animal => matchesCategory(animal, quizFilters.category) && periodInEra(animal.period, quizFilters.era) && (quizFilters.period === 'all' || animal.period === quizFilters.period)));
     syncQuizFilters();
     quiz = { questions, index: 0, firstTry: 0, answered: false, attempts: 0, hintRevealed: false, tried: new Set() };
     renderQuiz();
@@ -777,6 +806,7 @@
     const dino = byId.get(question.answerId);
     $('quiz-content').innerHTML = `<p class="quiz-progress-label">Otázka ${quiz.index + 1} z ${quiz.questions.length} · Bez časového limitu</p><progress class="quiz-progress" max="${quiz.questions.length}" value="${quiz.index}" aria-label="Dokončené otázky"></progress>
       <div class="quiz-picture"><img data-image-viewer src="${escapeHtml(dino.image.src)}" width="1536" height="1024" alt="Pracovní rekonstrukce pravěkého zvířete. Vyber jeho jméno z možností pod obrázkem.">${imageZoomButton()}</div>
+      ${question.trait ? `<div class="quiz-evidence"><strong>Stopa z nálezu</strong> ${escapeHtml(question.trait)}<span>${escapeHtml(question.site)}</span></div>` : ''}
       <button id="quiz-hint" type="button" class="button button-quiet hint-button" aria-expanded="${quiz.hintRevealed}" aria-controls="quiz-hint-text">${quiz.hintRevealed ? 'Skrýt nápovědu' : 'Potřebuji nápovědu'}</button><p id="quiz-hint-text" class="hint-text" ${quiz.hintRevealed ? '' : 'hidden'}>${escapeHtml(copy(dino).quizHint)}</p>
       <div class="quiz-answers" role="group" aria-label="Vyber jméno zvířete">${question.optionIds.map((id, index) => `<button type="button" class="quiz-answer" data-answer="${id}"><span class="answer-letter" aria-hidden="true">${String.fromCharCode(65 + index)}</span><span class="answer-name">${escapeHtml(copy(byId.get(id)).displayName)}</span></button>`).join('')}</div>
       <div class="quiz-feedback" id="quiz-feedback" role="status" aria-live="polite" aria-atomic="true"></div>
