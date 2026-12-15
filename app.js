@@ -110,17 +110,30 @@
     if (pictures.length >= Math.min(3, count)) return pictures;
     const pool = dinosaurs.filter(a => a.quizEnabled !== false && a.image?.src);
     if (pool.length !== 3 || new Set(pool.map(a => a.id)).size !== 3 ||
-        !pool.every(a => categoryOf(a) === 'early-chordate' && a.period === pool[0].period)) return pictures;
+        !pool.every(a => categoryOf(a) === categoryOf(pool[0]) && a.period === pool[0].period)) return pictures;
+    const pterosaurs = categoryOf(pool[0]) === 'pterosaur' && pool[0].period === 'triassic';
+    if (!pterosaurs && categoryOf(pool[0]) !== 'early-chordate') return pictures;
+
+    // The small Triassic pterosaurs share a silhouette. Identify the actual fossil
+    // using the first sentence of its documented find, without changing its card.
+    const findSections = {
+      'eudimorphodon-ranzii': 'potrava',
+      'peteinosaurus-zambellii': 'kostra',
+      'preondactylus-buffarinii': 'tema-4'
+    };
 
     // Choose the third sign when the second needs context or is less diagnostic.
     const useThird = ['caudicriodus-woschmidti', 'diplinthos-qatifensis', 'panderodus-unicostatus', 'bonetia-acuta'];
     const questions = [];
     for (const animal of pool) {
       const text = copy(animal);
-      const sign = text.recognition?.[useThird.includes(animal.id) ? 2 : 1];
+      const sign = pterosaurs
+        ? text.sections?.find(section => section.id === findSections[animal.id])?.claims?.[0]
+        : text.recognition?.[useThird.includes(animal.id) ? 2 : 1];
       const site = text.location;
       const locality = animal.facts.find(fact => localized(fact.value) === site);
-      const trait = localized(sign?.text);
+      const clue = localized(sign?.text);
+      const trait = pterosaurs ? clue?.match(/^[^.]+\./)?.[0] : clue;
       if (!trait || !site || trait === text.quizHint ||
           ![sign, locality].every(claim => claim?.confidence === 'evidence' && claim.sourceIds?.length) ||
           normalize(trait + ' ' + site).includes(normalize(text.displayName))) return pictures;
@@ -150,7 +163,7 @@
       if (!Array.isArray(dino.taxonomy) || !dino.taxonomy.length) throw new Error('Chybí příbuzenské zařazení.');
       if (categoryOf(dino) === 'pterosaur' && (!dino.taxonomy.includes('Pterosauria') || dino.taxonomy.includes('Dinosauria'))) throw new Error('Ptakoještěr má nesprávné zařazení.');
       if (categoryOf(dino) === 'dinosaur' && (!dino.taxonomy.includes('Dinosauria') || dino.taxonomy.includes('Pterosauria'))) throw new Error('Dinosaurus má nesprávné zařazení.');
-      if (categoryOf(dino) === 'marine-reptile' && (dino.taxonomy.some(group => ['Dinosauria', 'Pterosauria'].includes(group)) || !dino.taxonomy.some(group => ['Mosasauridae', 'Plesiosauria', 'Ichthyosauria', 'Nothosauria', 'Atopodentatidae', 'Palaeophiidae', 'Pan-Chelonioidea', 'Amblyrhynchus'].includes(group)))) throw new Error('Mořský plaz má nesprávné zařazení.');
+      if (categoryOf(dino) === 'marine-reptile' && (dino.taxonomy.some(group => ['Dinosauria', 'Pterosauria'].includes(group)) || !dino.taxonomy.some(group => ['Mosasauridae', 'Plesiosauria', 'Ichthyosauria', 'Nothosauria', 'Atopodentatidae', 'Palaeophiidae', 'Pan-Chelonioidea', 'Amblyrhynchus', 'Tanystropheidae'].includes(group)))) throw new Error('Mořský plaz má nesprávné zařazení.');
       if (categoryOf(dino) === 'arthropod' && (!dino.taxonomy.includes('Arthropoda') || dino.taxonomy.some(group => ['Dinosauria', 'Pterosauria', 'Chordata'].includes(group)))) throw new Error('Členovec má nesprávné zařazení.');
       if (categoryOf(dino) === 'mammal' && !dino.taxonomy.some(group => ['Mammalia', 'Mammaliaformes'].includes(group))) throw new Error('Savec má nesprávné zařazení.');
       if (categoryOf(dino) === 'bird' && !dino.taxonomy.some(group => ['Avialae', 'Aves'].includes(group))) throw new Error('Pták má nesprávné zařazení.');

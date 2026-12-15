@@ -1,6 +1,6 @@
 # Dino Atlas 1.1.0 — souhrn novinek
 
-**14. 12. 2026.** Verze 1.1.0 (1010027) má 406 zvířat a ilustrací. [Nová desítka](#galerie-27).
+**14. 12. 2026.** Verze 1.1.0 (1010028) má 416 zvířat a ilustrací. [Nová desítka](#galerie-28).
 
 ## Nový obsah
 
@@ -36,6 +36,7 @@
 | 25 | Nuucichthys, Walliserops, Haptodus, Dunbaria, Ticinolepis, Chunerpeton, Parapuzosia, Boverisuchus, Hippocampus sarmaticus, Veslonos čínský | 386 |
 | 26 | Hovasaurus, Yuezhuornis, Yaksha, Xenocretosuchus, Periarchus, Pterosphenus, Eopelobates, Chelotriton, Trachyaspis, Leguán mořský | 396 |
 | 27 | Eriptychius, Jamoytius, Priscomyzon, Myxinikela, Zardinisoma, Khmeria minima, Yanliaomyzon, Tethymyxine, Cystodytes z Bretaně, Ohnivka | 406 |
+| 28 | Cambroraster, Bohemolichas, Guiyu, Akmonistion, Tanystropheus, Castorocauda, Tupandactylus, Sumka podobná rodu Lissoclinum, Megapiranha, Orel Haastův | 416 |
 
 Ilustrace mají formát WebP a rozměry 1536 × 1024. Nové české karty mají základní údaje, poznávací znaky, šest tematických částí a zdroje. Zapojují se do stávajícího hledání, oblíbených, čtení a kvízu.
 
@@ -77,6 +78,20 @@ V dávce 9 pochází třicet obrázků z vybraných sad WebP a prvních deset z 
 - Rozpětí křídel u Argentavise a Pelagornise; rozměry konkrétních rekonstrukcí jsou označené jako odhady. Chybějící podklady se nenahrazují vymyšlenými čísly.
 
 Čtyři starší karty mají novou ilustraci. Jde o rody Baryonyx, Corythosaurus, Lambeosaurus a Euoplocephalus. U dalších šesti souhlasil vybraný soubor s dosavadní ilustrací. [Všech 23 vybraných souborů](dinosaur-batch08.json).
+
+## Galerie 28
+
+[Podklady k ilustracím](fauna-batch28.json) · [České karty se zdroji](../dinosaurs.json)
+
+Mezi deseti přírůstky jsou trilobit z Rokycanska s doloženým obsahem střeva, vodní plaz Tanystropheus a orel Haastův. U australské sumky z eocénu jsou známé spikuly podobné těm u rodu Lissoclinum. Rodové určení i vzhled kolonie proto uvádíme s výhradou. Kvíz u tří raných strunatců z paleogénu přidává k obrázku také naleziště a poznávací znak. Trojici triasových ptakoještěrů pomáhá rozlišit údaj o konkrétním nálezu. Ve všech 93 obsazených kombinacích období a skupiny jsou nyní k dispozici alespoň tři otázky.
+
+| Kambrium až trias | Jura až čtvrtohory |
+|---|---|
+| [![Cambroraster s širokým hlavovým štítem víří u dna jemné bahno.](../images/cambroraster-falcatus.webp)](../images/cambroraster-falcatus.webp)<br>*Cambroraster falcatus* · Kambrium | [![Castorocauda plave po hladině jezírka a za mokrou srstí je vidět široký zploštělý ocas.](../images/castorocauda-lutrasimilis.webp)](../images/castorocauda-lutrasimilis.webp)<br>*Castorocauda lutrasimilis* · Jura |
+| [![Drobný trilobit Bohemolichas s hrbolatým krunýřem a párem tykadel na mořském dně.](../images/bohemolichas-incola.webp)](../images/bohemolichas-incola.webp)<br>*Bohemolichas incola* · Ordovik | [![Tupandactylus s vysokým červenohnědým hřebenem a krátkým zobákem plachtí nad jezerem.](../images/tupandactylus-navigans.webp)](../images/tupandactylus-navigans.webp)<br>*Tupandactylus navigans* · Křída |
+| [![Guiyu se dvěma hřbetními ploutvemi a kosodélníkovými šupinami nad silurským útesem.](../images/guiyu-oneiros.webp)](../images/guiyu-oneiros.webp)<br>*Guiyu oneiros* · Silur | [![Světlá kolonie drobných sumek porůstá úlomek schránky v mělkém moři. Mezi malými otvory jsou větší společné vývody.](../images/lissoclinum.webp)](../images/lissoclinum.webp)<br>*Lissoclinum* · Paleogén |
+| [![Akmonistion plave nad skalnatým dnem. Nad prsními ploutvemi má na hřbetě nápadný útvar s plochým vrškem.](../images/akmonistion-zangerli.webp)](../images/akmonistion-zangerli.webp)<br>*Akmonistion zangerli* · Karbon | [![Megapiranha s vysokým tělem a silnými čelistmi mezi kořeny v jihoamerické řece.](../images/megapiranha-paranensis.webp)](../images/megapiranha-paranensis.webp)<br>*Megapiranha paranensis* · Neogén |
+| [![Tanystropheus s malou hlavou na téměř rovném krku proplouvá mělčinou těsně pod hladinou.](../images/tanystropheus-hydroides.webp)](../images/tanystropheus-hydroides.webp)<br>*Tanystropheus hydroides* · Trias | [![Orel Haastův s široce roztaženými křídly se naklání nad údolím řeky na Jižním ostrově Nového Zélandu.](../images/hieraaetus-moorei.webp)](../images/hieraaetus-moorei.webp)<br>*Hieraaetus moorei* · Čtvrtohory |
 
 ## Galerie 27
 
