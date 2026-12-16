@@ -126,7 +126,7 @@ async function back(page) {
     await page.locator('[data-category="pterosaur"]').click();
     await page.locator('#search').fill('pterodactylus');
     await openResult(page, 'pterodactylus-antiquus');
-    assert.equal(await page.locator('.detail-position').textContent(), '7 / 11');
+    assert.equal(await page.locator('.detail-position').textContent(), '8 / 12');
     await step(page, 1, 'quetzalcoatlus-northropi');
     await back(page);
     assert.equal(await page.locator('#search').inputValue(), 'pterodactylus');

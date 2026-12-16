@@ -1,3 +1,5 @@
+> **15. 12. 2026 · Dino Atlas 1.1.0 (1010029)** má 426 zvířat a 426 ilustrací. V deseti kombinacích období a skupiny přibyla čtvrtá karta do kvízu. Z Česka pocházejí i nálezy lilijice Scyphocrinites a beznohého čtyřnožce Phlegethontia. [Galerie 29](docs/RELEASE-1.1.0.md#galerie-29)
+
 > **14. 12. 2026 · Dino Atlas 1.1.0 (1010028)** má 416 zvířat a 416 ilustrací. Poslední trojici do kvízu doplnily paleogenní sumky. V každé zastoupené kombinaci období a skupiny jsou nyní nejméně tři karty. [Galerie 28](docs/RELEASE-1.1.0.md#galerie-28)
 
 > **14. 12. 2026 · Dino Atlas 1.1.0 (1010027)** má 406 zvířat a 406 ilustrací. V deseti dalších obdobích si můžeš zahrát kvíz o raných strunatcích. U šesti trojic pomůže místo nálezu a popis poznávacího znaku. [Galerie 27](docs/RELEASE-1.1.0.md#galerie-27)

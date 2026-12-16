@@ -1,6 +1,6 @@
 # Dino Atlas 1.1.0 — souhrn novinek
 
-**14. 12. 2026.** Verze 1.1.0 (1010028) má 416 zvířat a ilustrací. [Nová desítka](#galerie-28).
+**15. 12. 2026.** Verze 1.1.0 (1010029) má 426 zvířat a ilustrací. [Nová desítka](#galerie-29).
 
 ## Nový obsah
 
@@ -37,6 +37,7 @@
 | 26 | Hovasaurus, Yuezhuornis, Yaksha, Xenocretosuchus, Periarchus, Pterosphenus, Eopelobates, Chelotriton, Trachyaspis, Leguán mořský | 396 |
 | 27 | Eriptychius, Jamoytius, Priscomyzon, Myxinikela, Zardinisoma, Khmeria minima, Yanliaomyzon, Tethymyxine, Cystodytes z Bretaně, Ohnivka | 406 |
 | 28 | Cambroraster, Bohemolichas, Guiyu, Akmonistion, Tanystropheus, Castorocauda, Tupandactylus, Sumka podobná rodu Lissoclinum, Megapiranha, Orel Haastův | 416 |
+| 29 | Scyphocrinites, Erbenochile, Phlegethontia, Triodus, Caelestiventus, Aspidorhynchus, Archelon, Presbyornis, Megamonodontium, Voay | 426 |
 
 Ilustrace mají formát WebP a rozměry 1536 × 1024. Nové české karty mají základní údaje, poznávací znaky, šest tematických částí a zdroje. Zapojují se do stávajícího hledání, oblíbených, čtení a kvízu.
 
@@ -78,6 +79,20 @@ V dávce 9 pochází třicet obrázků z vybraných sad WebP a prvních deset z 
 - Rozpětí křídel u Argentavise a Pelagornise; rozměry konkrétních rekonstrukcí jsou označené jako odhady. Chybějící podklady se nenahrazují vymyšlenými čísly.
 
 Čtyři starší karty mají novou ilustraci. Jde o rody Baryonyx, Corythosaurus, Lambeosaurus a Euoplocephalus. U dalších šesti souhlasil vybraný soubor s dosavadní ilustrací. [Všech 23 vybraných souborů](dinosaur-batch08.json).
+
+## Galerie 29
+
+[Podklady k ilustracím](fauna-batch29.json) · [České karty se zdroji](../dinosaurs.json)
+
+Od siluru po čtvrtohory přibyla v každém z deseti období jedna karta. Všechny doplňují dosavadní trojice, včetně triasových ptakoještěrů. U lilijice Scyphocrinites ukazuje obrázek hypotézu o uchycení na dně. Druhou možnost s plovákem pod hladinou popisuje karta. Oči pavouka Megamonodontium vycházejí ze srovnání s jeho dnešními příbuznými.
+
+| Silur až trias | Jura až čtvrtohory |
+|---|---|
+| [![Lilijice rozvíjí ve vodě vějíř zpeřených ramen. Dlouhý článkovaný stonek končí u dna dutou koulí.](../images/scyphocrinites-elegans.webp)](../images/scyphocrinites-elegans.webp)<br>*Scyphocrinites elegans* · Silur | [![Pod hladinou jurské laguny pluje štíhlá ryba s protáhlou horní čelistí a vidlicovitou ocasní ploutví.](../images/aspidorhynchus-acutirostris.webp)](../images/aspidorhynchus-acutirostris.webp)<br>*Aspidorhynchus acutirostris* · Jura |
+| [![Trilobit s ostnitým hřbetem a dvěma vysokýma očima se pohybuje po písčitém dně.](../images/erbenochile-erbeni.webp)](../images/erbenochile-erbeni.webp)<br>*Erbenochile erbeni* · Devon | [![Obrovská mořská želva s hákovitým zobákem zabírá dlouhými předními ploutvemi v modré vodě.](../images/archelon-ischyros.webp)](../images/archelon-ischyros.webp)<br>*Archelon ischyros* · Křída |
+| [![Štíhlá beznohá Phlegethontia se v mělké vodě mezi přesličkami stáčí do širokého oblouku.](../images/phlegethontia-longissima.webp)](../images/phlegethontia-longissima.webp)<br>*Phlegethontia longissima* · Karbon | [![Dlouhonohý pták se v ranním světle sklání k hladině mělkého jezera a dotýká se jí širokým zobákem.](../images/presbyornis-pervetus.webp)](../images/presbyornis-pervetus.webp)<br>*Presbyornis pervetus* · Paleogén |
+| [![Štíhlý sladkovodní žralok s trnem za hlavou proplouvá mezi kořeny v prosluněném jezeře.](../images/triodus-sessilis.webp)](../images/triodus-sessilis.webp)<br>*Triodus sessilis* · Perm | [![Tmavohnědá samice pavouka na rezavém listu. Mezi čtyřmi páry nohou jsou vpředu dvě krátká makadla.](../images/megamonodontium-mccluskyi.webp)](../images/megamonodontium-mccluskyi.webp)<br>*Megamonodontium mccluskyi* · Neogén |
+| [![Ptakoještěr s vysokou hlavou a dlouhým ocasem klouže nad jezírkem mezi písečnými dunami.](../images/caelestiventus-hanseni.webp)](../images/caelestiventus-hanseni.webp)<br>*Caelestiventus hanseni* · Trias | [![Mohutný krokodýl plave při západu slunce. Za očima vystupují nad hladinu dva nízké růžky.](../images/voay-robustus.webp)](../images/voay-robustus.webp)<br>*Voay robustus* · Čtvrtohory |
 
 ## Galerie 28
 
