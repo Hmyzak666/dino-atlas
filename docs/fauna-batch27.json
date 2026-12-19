@@ -1,0 +1,77 @@
+{
+  "previousCount": 396,
+  "countAfter": 406,
+  "promptFormat": "Reconstructed descriptions of the generated illustrations and final edits.",
+  "images": [
+    {
+      "id": "eriptychius-americanus",
+      "sourceFile": "Jawless Ordovician Fish Over Red Sandstone.png",
+      "sourceSha256": "3fa65d79c6615daadc3fe537641102dc309ad1bb20462bdffe55e6d7a0465e7a",
+      "sha256": "f11e40858ad24f2126d8dc845587d405a3a1958db9da7a8e9623541cb75beb5c",
+      "prompt": "Natural history atlas. Single photorealistic Eriptychius americanus in its environment, entire subject in frame, 1536 by 1024 landscape. Broad dorsoventrally flattened head shield made of many small ridged tesserae, jawless terminal mouth, small lateral eyes, gill slits, tapering scaled trunk, no paired fins. A shallow sea over red sandstone in Colorado. No text, graphics or borders."
+    },
+    {
+      "id": "jamoytius-kerwoodi",
+      "sourceFile": "Jamoytius in Ancient Silurian Waters.png",
+      "sourceSha256": "634edc7bcb6a898af53f719bb4b1b08e991b112062f29f9c5e71112f22013ae6",
+      "sha256": "8eb662b786c25b59aa066ba71c7cd9f193bafa4ff8ce0f951be717d892ce6e0c",
+      "prompt": "Natural history atlas. Single photorealistic Jamoytius kerwoodi in its environment, entire subject in frame, 1536 by 1024 landscape. Slender Silurian jawless swimmer, phosphatic W-shaped scales, ten or more small lateral gill openings, small ventral mouth and subterminal snout. No paired fins. Peaty water and shale in Scotland. No text, graphics or borders."
+    },
+    {
+      "id": "priscomyzon-riniensis",
+      "sourceFile": "pr-final.png",
+      "sourceSha256": "52a87c3ed19a0a5dd1e56e17ed671853b5c0637645521ca06d44dffb3ce1ea55",
+      "sha256": "6fb7b9592ca31339cee86de6954d6a34af91b112a6a2b5b5744af368a533392c",
+      "prompt": "Natural history atlas. Single photorealistic Priscomyzon riniensis in its environment, entire subject in frame, 1536 by 1024 landscape. Tiny Late Devonian South African lamprey with large downward oral disc, soft rim, small eye and short body. Single dorsal fin fold, no paired fins. Amber lagoon with submerged stems. Local edits to show seven gill openings on the visible flank and a single sparse ring of fourteen small toothlets. No text, graphics or borders."
+    },
+    {
+      "id": "myxinikela-siroka",
+      "sourceFile": "Tiny Primitive Hagfish of Mazon Creek.png",
+      "sourceSha256": "2cc8b1f6b0ea2da13c8a613fed3779f10d2727468349e801a9535bbb557e7533",
+      "sha256": "40c892938d1940ddafa9ad866fe111b24e59c23de9feb507815ed1c26d836f45",
+      "prompt": "Natural history atlas. Single photorealistic Myxinikela siroka in its environment, entire subject in frame, 1536 by 1024 landscape. Early stem hagfish with pigmented eye, a short tactile filament near a terminal nasal opening, scales absent, median fin fold. Mazon Creek waters above a lycopsid branch. No text, graphics or borders."
+    },
+    {
+      "id": "zardinisoma-japonicum",
+      "sourceFile": "Permian pearl-shell reef dweller.png",
+      "sourceSha256": "69b06e260f44c8c19592d31403a207d18aaedaea1796b4156128229f40e596eb",
+      "sha256": "639c45307ff81d1e02a7072bc07edf724cda15ae92e72ffb4ddb67d9497b6f40",
+      "prompt": "Natural history atlas. Single photorealistic Zardinisoma japonicum in its environment, entire subject in frame, 1536 by 1024 landscape. Small rounded shell with five to six tightly joined aragonitic plates, raised overlapping edges, no holes. Closeup beside crinoid fragments in a Permian reef in Japan. No text, graphics or borders."
+    },
+    {
+      "id": "khmeria-minima",
+      "sourceFile": "Tiny Khmeria minima on oyster shell.png",
+      "sourceSha256": "13ed753b330143f67670b0e9a9bc6736ca4f21e4dadc563101a02c4fea1c3ac5",
+      "sha256": "7b31118adc231d42b114adc5c37b7c9808cd45dd70d685af2e59ae3e7dfd1fe1",
+      "prompt": "Natural history atlas. Single photorealistic Khmeria minima in its environment, entire subject in frame, 1536 by 1024 landscape. Minute cone shaped cup with pointed base attached to shell fragment. One closed circular lid, finely crenulated edge, peach orange aragonite. Shallow Triassic reef in the Dolomites. No text, graphics or borders."
+    },
+    {
+      "id": "yanliaomyzon-occisor",
+      "sourceFile": "Yanliaomyzon-occisor-oral-disc-v2.png",
+      "sourceSha256": "403fcdc3f6d127267c81b180436be9687d11d9154d8beb0ce9e8dd78829369a5",
+      "sha256": "a227b30fc2daabd112d08db823feda2dfc91a51961dd1fb4ad4f3d3e14da2305",
+      "prompt": "Natural history atlas. Single photorealistic Yanliaomyzon occisor in its environment, entire subject in frame, 1536 by 1024 landscape. Large adult lamprey, sinuous S pose, seven lateral gill pores, marbled flanks, circular oral disc with amber toothlets mainly above and at sides, no paired fins. Late Jurassic Chinese lake with submerged branch. No text, graphics or borders. Local oral-disc revision informed by Wu et al. (2023), Fig. 2f. Closely set, flattened disc teeth except at the rear. Sixteen larger circumoral teeth. A transverse lingual plate with three cusps seated on the tongue, a supraoral plate with paired main and accessory points, and nine cusps on the infraoral plate. Soft-tissue contours and tooth angles are approximate."
+    },
+    {
+      "id": "tethymyxine-tapirostrum",
+      "sourceFile": "Tapir-Snouted Hagfish Over White Limestone.png",
+      "sourceSha256": "111ca71b4d1a99a0ec0837cbd0a5e87b04cf96bfdde15029a954b1be8a01d82f",
+      "sha256": "cc432669687eee0af980ecab7dec5e0378e859fcead39ad9087885199d8c014a",
+      "prompt": "Natural history atlas. Single photorealistic Tethymyxine tapirostrum in its environment, entire subject in frame, 1536 by 1024 landscape. Long tapering tapir-like snout, nostril on tip, short barbels set back, tiny slime gland pores on lower flank, inconspicuous covered eyes. Hagfish in deep water over limestone, Lebanon. No text, graphics or borders."
+    },
+    {
+      "id": "cystodytes-incrassatus",
+      "sourceFile": "Glassy violet tunicate on ancient rock.png",
+      "sourceSha256": "44697d0df3a5405a23ca1e0ab772db248de107428f71158de0a63558578ffcf3",
+      "sha256": "6d9dbd9423b3706c7d5c8321989de58db31c1f560d4f3ccdbda87167a165f303",
+      "prompt": "Natural history atlas. Single photorealistic Cystodytes incrassatus in its environment, entire subject in frame, 1536 by 1024 landscape. Hypothetical Pliocene tunicate colony modelled on living Cystodytes dellechiajei, translucent violet tunic, small rosettes with common openings, tiny white discs underneath. Coastal Brittany. No text, graphics or borders."
+    },
+    {
+      "id": "pyrosoma-atlanticum",
+      "sourceFile": "Bioluminescent sea pickle in deep water.png",
+      "sourceSha256": "d5708e6bad720da525007e68735013da9ffb6bcaec12f84c17d961981e592bce",
+      "sha256": "cb7a181ef17e199020c1057046ad35502193be2baba8316b13127beef7bfd47f",
+      "prompt": "Natural history atlas. Single photorealistic Pyrosoma atlanticum in its environment, entire subject in frame, 1536 by 1024 landscape. Single hollow tube of gelatinous zooids. One broad open end and one rounded closed tip, scattered blue-green bioluminescence, pink opalescent surface. Blackwater pelagic night. No text, graphics or borders."
+    }
+  ]
+}

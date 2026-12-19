@@ -1,0 +1,79 @@
+{
+  "previousCount": 426,
+  "countAfter": 436,
+  "sourceArchive": "Dino-Atlas-30-WebP.zip",
+  "approvedArchive": "Dino-Atlas-30-WebP-v3.zip",
+  "promptFormat": "Source hashes refer to the first WebP set, final hashes to the approved set. Only the local correction prompts are available.",
+  "images": [
+    {
+      "id": "calymene-blumenbachii",
+      "sourceFile": "calymene-blumenbachii.webp",
+      "sourceSha256": "bf0d2d680bf1cf7d57cce781093bab5785dcddbbb7c40bb97068dc57031bc0e1",
+      "sha256": "bf0d2d680bf1cf7d57cce781093bab5785dcddbbb7c40bb97068dc57031bc0e1"
+    },
+    {
+      "id": "hercoceras-mirum",
+      "sourceFile": "hercoceras-mirum.webp",
+      "sourceSha256": "9c643f57746cca237ec999ef0dcf3e41140dc7ae5a2fedc55fb8ec07dbfe2db0",
+      "sha256": "9c643f57746cca237ec999ef0dcf3e41140dc7ae5a2fedc55fb8ec07dbfe2db0"
+    },
+    {
+      "id": "prolimulus-woodwardi",
+      "sourceFile": "prolimulus-woodwardi.webp",
+      "sourceSha256": "cc566a6b1ad3d157078b1fea978187e35038392ce77c2268310270d9a49265a9",
+      "sha256": "cc566a6b1ad3d157078b1fea978187e35038392ce77c2268310270d9a49265a9"
+    },
+    {
+      "id": "archegosaurus-decheni",
+      "sourceFile": "archegosaurus-decheni.webp",
+      "sourceSha256": "fa355763b36b8846a147c5c133b605a73bfd2eb7f0b14a6bb5b034b74723a7be",
+      "sha256": "fa355763b36b8846a147c5c133b605a73bfd2eb7f0b14a6bb5b034b74723a7be"
+    },
+    {
+      "id": "desmatosuchus-spurensis",
+      "sourceFile": "desmatosuchus-spurensis.webp",
+      "sourceSha256": "b29e893cd10a92c18a1d07c5eef8e47fbcafb22c306032e0bef5456242628f02",
+      "sha256": "71b06a1d3148c7468a68a844775d68ec8c71eff88a94e48bafc3352118a5c5b1",
+      "edits": [
+        "Use case: precise-object-edit. The input is the edit target, a close-up of the head, armored neck and shoulder of Desmatosuchus spurensis walking right in Triassic river shallows at sunset. Keep the camera, crop, composition, perspective, original shoulder, neck, head, limb and background exactly registered with this image. Correct ONLY the lateral armor along the visible side of the NECK in between the existing massive sweeping shoulder spike and the small head. This is an aetosaur. The great backward-curving spike above the front leg must remain exactly in place, by far the largest spike.\nAdd a short, anatomically integrated series of successively smaller conical bony spikes on the side plates just IN FRONT of that massive spike, towards the head. One smaller broad-based, slightly recurved lateral spike rooted on the plate immediately to its right, then one distinctly smaller lateral spike on the next plate towards the head, then a short low conical knob on the next one. Project out towards the viewer and a little UP and BACK to the left, gently foreshortened in this side view. Each separate spine grows smoothly from the center of its own lateral osteoderm in a row at shoulder-spike base height, not on the top midline. Their visible lengths taper stepwise, about 40%, 27% and 12% of the giant shoulder spike. The tips are visible against the neck armor. Same pitted, weathered earthy brown bony texture, light, cast shadows, warm rim light and natural anatomy as the existing pair. The opposite side can remain concealed by the neck. Keep the original snout, skull and eyes untouched. Keep broad dorsal armor flat, no tall dorsal blade row or horns on head. No other change, no text, no zoom, same 3:2 aspect and limits. Return only this corrected photo crop."
+      ]
+    },
+    {
+      "id": "longipteryx-chaoyangensis",
+      "sourceFile": "longipteryx-chaoyangensis.webp",
+      "sourceSha256": "f548ec7c8c92355792a555805685e626c513c966e62264522d1fb88cf781d6ba",
+      "sha256": "d57645548dbde8cb08ba38bb016213a24a120fad287dac8b9dafc6918d19c6c3",
+      "edits": [
+        "Create a photorealistic local edit of the attached image. Image 1 is a 3:2 close up of the two lower legs of a small early bird Longipteryx chaoyangensis. Its body and beak face RIGHT in side profile. The task is to REPLACE the two feet entirely, correcting their anatomy and direction, as if photographing a real bird perched side-on. The brown belly feathers at top, placement of the shins where they emerge from feathers, the original thick sloping lichen-covered branch, and the distant out-of-focus gray lake are the locked background plate. Preserve the exact framing and subject scale, do not zoom, pan, add objects or change lighting.\nThe important change is the pose. Throw away the stiff star-shaped feet in this reference. Draw small narrow, weight-bearing perching feet oriented to the RIGHT, seen in oblique side view. Each shin slopes toward the lower right, meeting a small knuckle on the crest of the branch. Toes conform closely to this rounded branch. The two legs are anatomically paired, not stamped duplicates.\nThe NEAR foot (on the left of the photo) is seen from its outer side. THREE closely spaced forward toes sweep diagonally RIGHT from the knuckle toward the bird's beak, drape tightly DOWN over the near side of the branch, bending through natural joints. The longest of those three is the OUTERMOST digit IV, the one closest to the camera (LEFTMOST of the three in the picture), which reaches farthest DOWN the visible bark. The middle toe stops higher and to its right. The inner toe with slightly stouter hook stops even higher and farther right. The single opposing hind toe goes back to the LEFT with its soft pad pressed flat against the bark. Its tip curls away behind the top of the branch out of view. There is NO daylight under this toe, no silhouetted raised talon.\nThe other foot on the right is further back in depth, planted toward the far edge. Show its three forward toes turned more to the RIGHT, almost in profile, naturally partially overlapping and foreshortened. Its outermost (RIGHTMOST) toe is elongated, the inner toe shorter. Its rear toe grips BEHIND the branch, mostly occluded by the tree. \nEvery toe ends in a single tapered, dark horn-colored, sharply recurved claw hooking inward tight against bark. No detached claws. Exactly 3 forward toes and 1 opposing rear toe PER foot. No extra toes, no spurs, no doubled, splayed or disconnected digits. Vary toe lengths naturally, slim scale texture following each joint, subtle shadow directly UNDER all contact pads. Small, graceful bird feet, like a perched thrush, NO oversized eagle talons. Realistic macro wildlife photograph. Keep all four image edges and the rest of the scene as in Image 1. No type or markings.",
+        "Edit only this photograph of ONE bird foot in side view, image 1. Keep the 3:2 frame, background, position and angle of the incoming lower leg and knuckle, bark, lichen and light EXACTLY the same. The problem is that the middle visible claw lies across another toe. Redraw only the THREE forward toes with a very clear strip of bark separating each, and pointed tips pressing into bark. The goal is a real bird balancing on the branch, facing RIGHT. No other foot. The rear toe is already behind the ridge of the branch to the LEFT, keep it hidden.\nAnatomy in this exact view: the slender brown scaly shank coming from upper left ends on top of the limb, with the three forward toes all growing directly and SEPARATELY from the same existing knuckle. All three are directed to the RIGHT with a small downward fan over the bark. The closest of these three extends down and to the right, ending in a stout pointed dark claw near the LOWER LEFT of the group of claws. The second drapes a little farther right with a smaller downward-curving claw. The farthest toe runs along the ridge and reaches farthest to the RIGHT in the photograph, slightly longer than the middle one. The tips of the three claws form a diagonal line from lower left to upper right. No more than these THREE visible toes in total, the opposing rear toe remains obscured. Show a strip of bark between each of the three forward toes, three distinct points of contact, no claw touches any other digit. No talon growing out of another. Each small, slim, jointed toe ends in a SINGLE dark horn claw, thin at the tip, arcing down then hooking back against the bark. Modest scale texture, real small perching bird, not the feet of an eagle. Soft focus like the input. Preserve the angle of the tree and all edges of the original closely so the result fits back into the existing image. No text."
+      ]
+    },
+    {
+      "id": "adalatherium-hui",
+      "sourceFile": "adalatherium-hui.webp",
+      "sourceSha256": "9c7fa295196ec10e003d7a6f48903004ab93aceb340abce4df4a5bbfd1da48e3",
+      "sha256": "9c7fa295196ec10e003d7a6f48903004ab93aceb340abce4df4a5bbfd1da48e3"
+    },
+    {
+      "id": "heliobatis-radians",
+      "sourceFile": "heliobatis-radians.webp",
+      "sourceSha256": "e1306ab5fa580e418b454072e684957958008460450bc9f49154d16d6144d637",
+      "sha256": "e1306ab5fa580e418b454072e684957958008460450bc9f49154d16d6144d637"
+    },
+    {
+      "id": "megalochelys-sivalensis",
+      "sourceFile": "megalochelys-sivalensis.webp",
+      "sourceSha256": "98b0850dc7eaec69a62f1ac71e4baf9544103c1cabe7a6aa064da3d2bd4825a7",
+      "sha256": "98b0850dc7eaec69a62f1ac71e4baf9544103c1cabe7a6aa064da3d2bd4825a7"
+    },
+    {
+      "id": "rheobatrachus-silus",
+      "sourceFile": "rheobatrachus-silus.webp",
+      "sourceSha256": "05761bcabd77e5bbba37dfad58d095898d505a7564a3420e5d9b33993ab2308e",
+      "sha256": "144081b1f7ba5eeb06de1a699c8b5a2b5ca4099d3db93e33ba80c3dad74aa138",
+      "edits": [
+        "Use case: precise-object-edit. This is a local scientific correction on Image 1, the existing tightly cropped wildlife photograph of Rheobatrachus silus. Keep exactly the same photograph and 3:2 framing. Change ONLY the shape and orientation of the black pupil INSIDE the prominent gold eye. The central pupil must be a distinctly VERTICAL upright black spindle, a tall slim oval running from 12 o'clock to 6 o'clock, approximately three times as tall as wide, gently tapered at both ends, with the broad sides of the gold iris to its LEFT and RIGHT. Completely remove the horizontal pupil and replace its ends with the original finely black-reticulated gold iris texture. Keep the round outer eyeball in the same position, diameter and tilt, with wet corneal reflections and a small white light glint. Maintain the very partial, occluded glimpse of the opposite eye, with upright pupil orientation consistent if visible. Do not change the pattern, face, skin, reflections, nostrils, expression, angle of view, surroundings or lighting. Preserve precise original crop and all edges with no shift, no text or labels. Photographic realism."
+      ]
+    }
+  ]
+}
