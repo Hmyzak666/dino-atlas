@@ -1,6 +1,6 @@
 # Dino Atlas 1.1.0 — souhrn novinek
 
-**15. 12. 2026.** Verze 1.1.0 (1010029) má 426 zvířat a ilustrací. [Nová desítka](#galerie-29).
+**19. 12. 2026.** Verze 1.1.0 (1010030) má 436 zvířat a ilustrací. [Nová desítka](#galerie-30).
 
 ## Nový obsah
 
@@ -38,6 +38,7 @@
 | 27 | Eriptychius, Jamoytius, Priscomyzon, Myxinikela, Zardinisoma, Khmeria minima, Yanliaomyzon, Tethymyxine, Cystodytes z Bretaně, Ohnivka | 406 |
 | 28 | Cambroraster, Bohemolichas, Guiyu, Akmonistion, Tanystropheus, Castorocauda, Tupandactylus, Sumka podobná rodu Lissoclinum, Megapiranha, Orel Haastův | 416 |
 | 29 | Scyphocrinites, Erbenochile, Phlegethontia, Triodus, Caelestiventus, Aspidorhynchus, Archelon, Presbyornis, Megamonodontium, Voay | 426 |
+| 30 | Calymene, Hercoceras, Prolimulus, Archegosaurus, Desmatosuchus, Longipteryx, Adalatherium, Heliobatis, Megalochelys, Tlamorodka zázračná | 436 |
 
 Ilustrace mají formát WebP a rozměry 1536 × 1024. Nové české karty mají základní údaje, poznávací znaky, šest tematických částí a zdroje. Zapojují se do stávajícího hledání, oblíbených, čtení a kvízu.
 
@@ -79,6 +80,22 @@ V dávce 9 pochází třicet obrázků z vybraných sad WebP a prvních deset z 
 - Rozpětí křídel u Argentavise a Pelagornise; rozměry konkrétních rekonstrukcí jsou označené jako odhady. Chybějící podklady se nenahrazují vymyšlenými čísly.
 
 Čtyři starší karty mají novou ilustraci. Jde o rody Baryonyx, Corythosaurus, Lambeosaurus a Euoplocephalus. U dalších šesti souhlasil vybraný soubor s dosavadní ilustrací. [Všech 23 vybraných souborů](dinosaur-batch08.json).
+
+## Galerie 30
+
+[Podklady k ilustracím](fauna-batch30.json) · [České karty se zdroji](../dinosaurs.json)
+
+Deset dosavadních trojic získalo čtvrtou kartu. V křídě si tak můžeš vyzkoušet poznávání čtyř ptáků i čtyř savců. Dva nálezy pocházejí z Česka. V pražských Hlubočepích se našly schránky hlavonožce Hercoceras a v Nýřanech u Plzně otisky drobného ostrorepa Prolimulus.
+
+Na obrázku ptáka Longipteryx si všimni delšího vnějšího prstu. U desmatosucha sleduj menší trny před velkým ramenním trnem a u tlamorodky zázračné svislé zornice. Přesná poloha prstů na větvi i sklon trnů jsou součástí rekonstrukce.
+
+| Silur až trias | Křída až čtvrtohory |
+|---|---|
+| [![Hnědě skvrnitý trilobit s nízkými složenými očima a dvěma tykadly leze mezi korály na světlém dně.](../images/calymene-blumenbachii.webp)](../images/calymene-blumenbachii.webp)<br>*Calymene blumenbachii* · Silur | [![Pták s dlouhými složenými křídly sedí na větvi nad jezerem. Mezi pootevřenými špičkami čelistí jsou vidět drobné zahnuté zuby. Tři přední prsty každé nohy míří doprava. Palec bližší nohy se opírá o kůru, palec vzdálenější nohy je z větší části za větví.](../images/longipteryx-chaoyangensis.webp)](../images/longipteryx-chaoyangensis.webp)<br>*Longipteryx chaoyangensis* · Křída |
+| [![Hlavonožec se světlou spirálovitou schránkou s ostny spouští ramena šikmo dolů k mořskému dnu.](../images/hercoceras-mirum.webp)](../images/hercoceras-mirum.webp)<br>*Hercoceras mirum* · Devon | [![Hnědý chlupatý savec s hmatovými vousky ryje předními tlapami v kypré hlíně. Zadní nohy má rozkročené do stran.](../images/adalatherium-hui.webp)](../images/adalatherium-hui.webp)<br>*Adalatherium hui* · Křída |
+| [![Drobný ostrorep se dvěma hladkými zaoblenými štíty a dlouhým úzkým hrotem leží mezi zbytky rostlin na dně.](../images/prolimulus-woodwardi.webp)](../images/prolimulus-woodwardi.webp)<br>*Prolimulus woodwardi* · Karbon | [![Plochý hnědý rejnok klouže těsně nad písčitým dnem. Za každým okem má malý oválný otvor a za tělem se táhne tenký ocas.](../images/heliobatis-radians.webp)](../images/heliobatis-radians.webp)<br>*Heliobatis radians* · Paleogén |
+| [![Larva obojživelníka s péřovitými vnějšími žábrami, krátkými končetinami a plochým ocasem plave mezi zatopenými kořeny.](../images/archegosaurus-decheni.webp)](../images/archegosaurus-decheni.webp)<br>*Archegosaurus decheni* · Perm | [![Mohutná želva s vysokým klenutým krunýřem a silnými sloupovitými končetinami kráčí suchým porostem pod horami.](../images/megalochelys-sivalensis.webp)](../images/megalochelys-sivalensis.webp)<br>*Megalochelys sivalensis* · Neogén |
+| [![Mohutný plaz s řadami kostěných štítků a párem velkých zahnutých trnů za krkem se brodí mělkou řekou. Mezi velkým ramenním trnem a hlavou vystupují z bočních štítků dva menší trny a nízký hrbolek.](../images/desmatosuchus-spurensis.webp)](../images/desmatosuchus-spurensis.webp)<br>*Desmatosuchus spurensis* · Trias | [![Hnědě skvrnitá tlamorodka sedí na mokrém kameni v potoce. Přední prsty má volné, zadní noha s plovací blánou je pod hladinou. Obě oči mají svislé zornice a zlaté duhovky s jemnou černou kresbou.](../images/rheobatrachus-silus.webp)](../images/rheobatrachus-silus.webp)<br>*Rheobatrachus silus* · Čtvrtohory |
 
 ## Galerie 29
 

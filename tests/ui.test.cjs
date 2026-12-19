@@ -91,9 +91,10 @@ async function openAnimal(page,id) {
         const fauna27 = require('../docs/fauna-batch27.json');
         const fauna28 = require('../docs/fauna-batch28.json');
         const fauna29 = require('../docs/fauna-batch29.json');
+        const fauna30 = require('../docs/fauna-batch30.json');
         // Compare the reviewed source orientations with the gallery and detail view.
-        const flippedImages = new Set(['plumulites-bengtsoni', 'gerrothorax-pulcherrimus', 'koolasuchus-cleelandi', 'pakasuchus-kapilimai', 'sphenofontis-velserae', 'cryptolithus-tesselatus', 'ventastega-curonica', 'xenacanthus-decheni', 'euparkeria-capensis', 'jamoytius-kerwoodi', 'priscomyzon-riniensis', 'yanliaomyzon-occisor', 'bohemolichas-incola', 'megapiranha-paranensis', 'aspidorhynchus-acutirostris']);
-        for (const {id} of [...batch.added, ...batch.replacements, ...batch.retained, ...previousFauna.images, ...invertebrates.images, ...fauna13.images, ...fauna14.images, ...fauna15.images, ...fauna16.images, ...fauna17.images, ...fauna18.images, ...fauna19.images, ...fauna20.images, ...fauna21.images, ...fauna22.images, ...fauna23.images, ...fauna24.images, ...fauna25.images, ...fauna26.images, ...fauna27.images, ...fauna28.images, ...fauna29.images]) {
+        const flippedImages = new Set(['plumulites-bengtsoni', 'gerrothorax-pulcherrimus', 'koolasuchus-cleelandi', 'pakasuchus-kapilimai', 'sphenofontis-velserae', 'cryptolithus-tesselatus', 'ventastega-curonica', 'xenacanthus-decheni', 'euparkeria-capensis', 'jamoytius-kerwoodi', 'priscomyzon-riniensis', 'yanliaomyzon-occisor', 'bohemolichas-incola', 'megapiranha-paranensis', 'aspidorhynchus-acutirostris', 'hercoceras-mirum', 'prolimulus-woodwardi', 'adalatherium-hui']);
+        for (const {id} of [...batch.added, ...batch.replacements, ...batch.retained, ...previousFauna.images, ...invertebrates.images, ...fauna13.images, ...fauna14.images, ...fauna15.images, ...fauna16.images, ...fauna17.images, ...fauna18.images, ...fauna19.images, ...fauna20.images, ...fauna21.images, ...fauna22.images, ...fauna23.images, ...fauna24.images, ...fauna25.images, ...fauna26.images, ...fauna27.images, ...fauna28.images, ...fauna29.images, ...fauna30.images]) {
           const transform = flippedImages.has(id) ? 'matrix(-1, 0, 0, 1, 0, 0)' : 'none';
           const card = page.locator('#card-' + id);
           const thumbnail = page.locator('#gallery img[src="images/' + id + '.webp"]');
@@ -333,20 +334,22 @@ async function openAnimal(page,id) {
         await page.locator('[data-quiz-category="arthropod"]').click();
         await page.locator('[data-quiz-era="paleozoic"]').click();
         await page.locator('[data-quiz-period="carboniferous"]').click();
-        const croppedSeen = new Set();
-        for (let i=0;i<3;i++) {
+        const carboniferousIds = db.dinosaurs
+          .filter(a => a.period === 'carboniferous' && a.category === 'arthropod')
+          .map(a => a.id);
+        const seen = new Set();
+        for (let i=0; i<carboniferousIds.length; i++) {
           const src = await page.locator('.quiz-picture img').getAttribute('src');
           const id = src.match(/images\/(.+)\.webp/)[1];
-          const ratios = {'pulmonoscorpius-kirktonensis':3/2,'arthropleura-armata':3/2};
-          if (ratios[id]) {
-            croppedSeen.add(id);
-            const box = await page.locator('.quiz-picture').boundingBox();
-            assert.ok(Math.abs(box.width/box.height-ratios[id])<0.01,'Quiz frame fits '+id);
-          }
+          seen.add(id);
+          const box = await page.locator('.quiz-picture').boundingBox();
+          assert.ok(Math.abs(box.width/box.height-3/2)<0.01,'Quiz frame fits '+id);
           await page.locator('[data-answer="'+id+'"]').click();
           await page.locator('#quiz-next').click();
         }
-        assert.equal(croppedSeen.size,2,'Both approved crops exercised in the quiz');
+        assert.deepEqual(seen, new Set(carboniferousIds));
+        assert.ok(seen.has('prolimulus-woodwardi'));
+        assert.match(await page.locator('.score').textContent(), /4 z 4/);
       }
 
       for(const id of ['rhamphorhynchus-muensteri','liopleurodon-ferox','ceratosaurus-nasicornis','eoraptor-lunensis','herrerasaurus-ischigualastensis','eodromaeus-murphi','saturnalia-tupiniquim','riojasaurus-incertus','eudimorphodon-ranzii','peteinosaurus-zambellii','nothosaurus-mirabilis','shonisaurus-popularis']) {

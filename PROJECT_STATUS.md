@@ -1,3 +1,5 @@
+> **19. 12. 2026 · Dino Atlas 1.1.0 (1010030)** má 436 zvířat a 436 ilustrací. Deset dalších kombinací období a skupiny nabízí čtyři karty do kvízu. Z Česka přibyli hlavonožec Hercoceras z pražských Hlubočep a ostrorep Prolimulus z Nýřan. [Galerie 30](docs/RELEASE-1.1.0.md#galerie-30)
+
 > **15. 12. 2026 · Dino Atlas 1.1.0 (1010029)** má 426 zvířat a 426 ilustrací. V deseti kombinacích období a skupiny přibyla čtvrtá karta do kvízu. Z Česka pocházejí i nálezy lilijice Scyphocrinites a beznohého čtyřnožce Phlegethontia. [Galerie 29](docs/RELEASE-1.1.0.md#galerie-29)
 
 > **14. 12. 2026 · Dino Atlas 1.1.0 (1010028)** má 416 zvířat a 416 ilustrací. Poslední trojici do kvízu doplnily paleogenní sumky. V každé zastoupené kombinaci období a skupiny jsou nyní nejméně tři karty. [Galerie 28](docs/RELEASE-1.1.0.md#galerie-28)
