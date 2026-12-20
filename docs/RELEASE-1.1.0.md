@@ -1,6 +1,16 @@
 # Dino Atlas 1.1.0 — souhrn novinek
 
-**20. 12. 2026.** Verze 1.1.0 (1010031) má 445 zvířat a ilustrací. [Devět zvířat z pexesa](#galerie-31).
+**20. 12. 2026.** Verze 1.1.0 (1010032) má 445 zvířat a 445 ilustrací. [Devět zvířat z pexesa](#galerie-31) přibylo v sestavení 1010031.
+
+## Galerie a vyhledávání
+
+- **Vymazat filtry** zruší omezení podle éry, období, skupiny, potravy a oblíbených. Hledaný text zůstane v hlavním i rychlém vyhledávání. Křížek **×** v poli smaže jen text. Uložené oblíbené položky zůstanou v telefonu.
+- Zadej **pexeso**. Po výběru prvohor a permu uvidíš 4 karty. Po klepnutí na **Vymazat filtry** se znovu zobrazí všech 32 karet pexesa. Tlačítko **Galerie** otevře obrázky výsledků v pořadí podle názvu. Začít můžeš také klepnutím na obrázek v detailu zvířete.
+- Listuj tahem do stran nebo šipkami. Jedním klepnutím skryješ a zase zobrazíš ovládání. Obrázek přiblížíš dvěma prsty nebo dvojím klepnutím. Zvětšený obrázek můžeš posouvat prstem. **Detail** otevře kartu právě zobrazeného zvířete. Křížek v záhlaví galerie vrátí původní zobrazení.
+- **Promítat** mění obrázky po pěti sekundách a po posledním pokračuje prvním. Přiblížení, ruční listování a odchod z aplikace promítání pozastaví. **Číst názvy** zapíná české předčítání i při ručním listování. V kvízu zůstane obrázek beze jména.
+- **Historie** ukazuje až 20 posledních zvířat z detailu a galerie. Ukládá se jen v zařízení. Automatické promítání zaznamená poslední zobrazený snímek při zavření. Kvíz sám historii nemění.
+- V detailu klepni na **Porovnat zvířata** a vyhledej druhé zvíře podle českého nebo vědeckého jména. Porovnej období, potravu, velikost, hmotnost a výskyt. Společné měřítko s dospělým nebo dítětem používá dostupné rozměry u 233 zvířat. U zbylých karet se zobrazí dostupný popis. U malých zvířat zůstává v detailu i úsek pravítka.
+- **Obrázkový kvíz** nabízí celý atlas, aktuální výsledky nebo pexeso. Vyber 5, 10 nebo všechny dostupné otázky. Při malém výběru může být otázek méně. Změna výběru, počtu otázek či filtrů spustí nové kolo.
 
 ## Nový obsah
 

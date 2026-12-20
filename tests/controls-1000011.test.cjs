@@ -22,6 +22,13 @@ const server=http.createServer(async(req,res)=>{try{const f=path.join(root,new U
   await page.locator('#favorites-filter').click();
   await page.locator('#search').fill('nenalezeno');
   await page.locator('#clear-filters').click();
+  assert.equal(await page.locator('#search').inputValue(),'nenalezeno');
+  assert.equal(await page.locator('#quick-search').inputValue(),'nenalezeno');
+  assert.equal(await page.locator('.dino-card').count(),0);
+  assert.equal(await page.locator('#empty-state').isVisible(),true);
+  assert.equal(await page.locator('#empty-state button').count(),0);
+  await page.locator('#clear-search').tap();
+  await page.locator('#gallery-title').click();
   assert.equal(await page.locator('.dino-card').count(),require('../dinosaurs.json').dinosaurs.length);
   assert.equal(await page.locator('#search').inputValue(),'');
   assert.equal(await page.locator('#diet-filter').inputValue(),'all');
@@ -68,7 +75,7 @@ const server=http.createServer(async(req,res)=>{try{const f=path.join(root,new U
   const dir=process.env.DINO_QA_DIR||path.join(root,'.qa');await fs.mkdir(dir,{recursive:true});
   await page.screenshot({path:path.join(dir,`controls-${width}-${theme}.png`)});
   assert.deepEqual(errors,[]);await context.close();
-  console.log(`PASS controls ${width} ${theme}: six-filter reset, search clear, 48px targets, order, preserved filters and scroll on both return buttons`);
+  console.log(`PASS controls ${width} ${theme}: separate filter reset and search clear, 48px targets, order, preserved filters and scroll on both return buttons`);
  }
  }finally{await browser.close();await new Promise(r=>server.close(r));}
 })().catch(e=>{console.error(e);process.exit(1);});

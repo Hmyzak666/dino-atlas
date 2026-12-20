@@ -75,7 +75,7 @@
     return sortAnimals(dinosaurs.filter(dino => {
       const words = [dino.scientificName, copy(dino).displayName, ...(dino.aliases || [])].map(normalize);
       const matchesName = collection ? collection.ids.includes(dino.id) : !query || words.some(word => word.includes(query) || compactName(word).includes(compactName(query)));
-      return matchesName && matchesCategory(dino, state.category)
+      return matchesName && (!state.allowedIds || state.allowedIds.has(dino.id)) && matchesCategory(dino, state.category)
         && periodInEra(dino.period, state.era)
         && (state.period === 'all' || dino.period === state.period)
         && (state.diet === 'all' || dino.diet === state.diet)
@@ -261,7 +261,7 @@
     if (sectionId === 'comparison') {
       const data = comparisonData(dino, humanHeight);
       if (!data) return '';
-      if (data.small) return pronunciationText(speechMeasurements(`${text.displayName}. ${data.kind === 'wingspan' ? 'Rozpětí křídel' : 'Délka těla'} přibližně ${measureLabel(data.valueM)}. Porovnáváme s úsekem pravítka dlouhým ${measureLabel(data.referenceM)}. ${localized(dino.comparison.note)}`));
+      if (data.small) return pronunciationText(speechMeasurements(`${text.displayName}. ${data.kind === 'wingspan' ? 'Rozpětí křídel' : 'Délka těla'} přibližně ${measureLabel(data.valueM)}. Porovnáváme s úsekem pravítka dlouhým ${measureLabel(data.referenceM)}. Do výšky člověka ${measureLabel(humanHeight)} se tento rozměr vejde přibližně ${numberLabel(humanHeight / data.valueM)}krát. ${localized(dino.comparison.note)}`));
       return pronunciationText(speechMeasurements(`${text.displayName}. Jak velký byl? ${data.kind === 'wingspan' ? 'Rozpětí křídel' : 'Délka těla'} přibližně ${numberLabel(data.valueM)} m. Výška člověka pro porovnání ${numberLabel(humanHeight)} m. ${localized(dino.comparison.note)}`));
     }
     if (sectionId === 'contemporaries') {
@@ -286,6 +286,7 @@
   let lastOpenedId = '';
   let detailIds = [];
   let detailFilter = null;
+  let detailSearch = '';
   let detailSwipe = null;
   let suppressDetailClickUntil = 0;
   let scrollFrame = 0;
@@ -318,6 +319,7 @@
   function paintPicture(scale = pictureView.scale, x = pictureView.x, y = pictureView.y) {
     const view = pictureView;
     view.scale = Math.max(1, Math.min(4, scale));
+    if (view.scale > 1 && picturePlaying) setPlaying(false);
     const limitX = Math.max(0, (view.width * view.scale - pictureStage.clientWidth) / 2);
     const limitY = Math.max(0, (view.height * view.scale - pictureStage.clientHeight) / 2);
     view.x = Math.max(-limitX, Math.min(limitX, x));
@@ -346,56 +348,189 @@
     const box = pictureStage.getBoundingClientRect();
     return { x: event.clientX - box.left - box.width / 2, y: event.clientY - box.top - box.height / 2 };
   }
-  function hidePicture(restore = true) {
-    if (!pictureDialog.open) return;
-    pictureDialog.close();
+  // The viewer owns one history entry, regardless of how many images are shown.
+  const SLIDE_MS = 5000;
+  let pictureIds = [];
+  let pictureIndex = 0;
+  let pictureQuiz = false;
+  let pictureDetail = '';
+  let pictureTimer = null;
+  let picturePlaying = false;
+  let pictureSpeech = false;
+  let pictureTapTimer;
+
+  function setPictureControls(visible) {
+    clearTimeout(pictureTapTimer);
+    pictureTap = null;
+    pictureDialog.classList.toggle('controls-hidden', !visible);
+    if (!visible) pictureStage.focus({ preventScroll: true });
+  }
+  function queueSlide() {
+    clearTimeout(pictureTimer);
+    if (picturePlaying && pictureDialog.open && !pictureClosing && !document.hidden) {
+      pictureTimer = setTimeout(() => {
+        if (picturePointers.size) queueSlide();
+        else stepPicture(1, true);
+      }, SLIDE_MS);
+    }
+  }
+  function setPlaying(enabled) {
+    picturePlaying = enabled && !pictureQuiz && pictureIds.length > 1;
+    $('image-play').setAttribute('aria-pressed', String(picturePlaying));
+    $('image-play').querySelector('span').textContent = picturePlaying ? 'Pauza' : 'Promítat';
+    queueSlide();
+  }
+  function setPictureSpeech(enabled) {
+    pictureSpeech = enabled && !pictureQuiz;
+    $('image-speech').setAttribute('aria-pressed', String(pictureSpeech));
+    $('image-status').textContent = '';
+    if (pictureSpeech) readText(narrationText(byId.get(pictureIds[pictureIndex]), 'name'), 'viewer');
+    else if (readTarget === 'viewer') stopNarration(false);
+  }
+  function displayPicture(index, automatic = false) {
+    pictureIndex = index;
+    const animal = byId.get(pictureIds[index]);
+    const total = pictureIds.length;
+    const title = pictureQuiz ? 'Obrázek v kvízu' : copy(animal).displayName;
+    clearTimeout(pictureTapTimer);
+    pictureTap = pictureGesture = null;
+    picturePointers.clear();
+    pictureView = { scale: 1, x: 0, y: 0, width: 0, height: 0, flipped: !pictureQuiz && !!atlasImageClass(animal) };
+    $('image-status').textContent = '';
+    $('image-viewer-title').textContent = title;
+    $('image-position').textContent = pictureQuiz ? '' : (index + 1) + ' / ' + total;
+    $('image-detail').hidden = pictureQuiz;
+    $('image-browse').hidden = pictureQuiz;
+    $('image-prev').disabled = index === 0;
+    $('image-next').disabled = index === total - 1;
+    $('image-play').disabled = total < 2;
+    $('image-viewer-hint').textContent = (total > 1 ? 'Tahem do stran listuješ. ' : '') +
+      'Klepnutím skryješ ovládání. Dvěma prsty přiblížíš obrázek.';
+    picture.alt = pictureQuiz ? 'Pravěké zvíře z kvízové otázky' : localized(animal.image.alt);
+    picture.src = animal.image.src;
+    paintPicture(1, 0, 0);
+    fitPicture();
+    if (!pictureQuiz && !automatic) rememberAnimal(animal.id);
+    if (pictureSpeech) setPictureSpeech(true);
+    queueSlide();
+  }
+  function stepPicture(direction, automatic = false) {
+    if (!pictureDialog.open || pictureQuiz || pictureClosing || pictureIds.length < 2) return;
+    if (!automatic) setPlaying(false);
+    let next = pictureIndex + direction;
+    if (automatic && next === pictureIds.length) next = 0;
+    if (!pictureIds[next]) return;
+    displayPicture(next, automatic);
+    history.replaceState({ ...history.state, dinoAtlasImage: { id: pictureIds[next], route: location.hash } }, '', location.href);
+  }
+  function finishPicture(restore) {
+    if (!pictureFocus) return;
+    const target = pictureFocus, top = pictureScroll, detail = pictureDetail;
+    const selected = pictureIds[pictureIndex];
+    if (!pictureQuiz && selected) rememberAnimal(selected);
+    pictureFocus = null;
+    pictureDetail = '';
+    setPlaying(false);
+    setPictureSpeech(false);
+    clearTimeout(pictureTapTimer);
     document.body.classList.remove('image-viewing');
     document.body.style.removeProperty('--picture-scrollbar-width');
     picturePointers.clear();
     pictureGesture = pictureTap = null;
     pictureClosing = false;
-    if (restore) {
-      const target = pictureFocus, top = pictureScroll;
-      requestAnimationFrame(() => {
-        if (!pictureDialog.open) { if (target?.isConnected) target.focus({ preventScroll: true }); window.scrollTo(0, top); }
-      });
+    pictureIds = [];
+    if (!restore) return;
+    if (detail && detail !== lastOpenedId && currentRoute.startsWith('#dinosaurus/')) {
+      history.replaceState(null, '', '#dinosaurus/' + detail);
+      route();
+      return;
     }
+    requestAnimationFrame(() => {
+      if (!pictureDialog.open && currentRoute === (location.hash || '#atlas')) {
+        if (target.isConnected) target.focus({ preventScroll: true });
+        window.scrollTo(0, top);
+      }
+    });
+  }
+  function hidePicture(restore = true) {
+    if (pictureDialog.open) pictureDialog.close();
+    finishPicture(restore);
   }
   function closePicture() {
-    if (!pictureDialog.open || pictureClosing) return;
-    if (history.state?.dinoAtlasImage?.route === location.hash) { pictureClosing = true; history.back(); }
-    else hidePicture();
+    if (!pictureFocus || pictureClosing) return;
+    setPlaying(false);
+    setPictureSpeech(false);
+    if (history.state?.dinoAtlasImage?.route === location.hash) {
+      pictureClosing = true;
+      history.back();
+    } else hidePicture();
   }
-  function showPicture(data, trigger, push = true) {
-    if (pictureDialog.open || !dinosaurs.some(animal => animal.image.src === data.src)) return;
-    pictureFocus = trigger || document.querySelector(location.hash === '#kviz' ? '.quiz-picture .image-zoom-open' : '.detail-image .image-zoom-open');
+  function showPicture(id, trigger, push = true) {
+    if (pictureDialog.open || !byId.has(id)) return;
+    pictureQuiz = currentRoute === '#kviz';
+    const fromAtlas = currentRoute === '#atlas';
+    if (pictureQuiz) {
+      if (quiz?.questions[quiz.index]?.answerId !== id) return;
+      pictureIds = [id];
+    } else if (fromAtlas) {
+      pictureIds = filteredDinosaurs(dinosaurs, state).map(item => item.id);
+    } else {
+      // A regular name search can start a wider detail sequence. In the
+      // viewer keep the exact search results until the reader leaves that set.
+      const searched = detailSearch ? filteredDinosaurs(dinosaurs, { ...detailFilter, query: detailSearch }).map(item => item.id) : [];
+      pictureIds = searched.includes(lastOpenedId) ? searched : detailIds;
+    }
+    const index = pictureIds.indexOf(id);
+    if (index < 0) return;
+    stopNarration(false);
+    pictureFocus = trigger || (fromAtlas ? $('open-gallery') : document.querySelector(pictureQuiz ? '.quiz-picture .image-zoom-open' : '.detail-image .image-zoom-open'));
     pictureScroll = window.scrollY;
-    pictureView = { scale: 1, x: 0, y: 0, width: 0, height: 0, flipped: Boolean(data.flipped) };
-    picturePointers.clear();
-    pictureGesture = pictureTap = null;
     pictureClosing = false;
-    $('image-viewer-title').textContent = data.title;
-    picture.alt = data.alt;
-    picture.src = data.src;
-    $('image-viewer-hint').textContent = 'Dvěma prsty přibliž, jedním posouvej. Dvojím klepnutím přiblížíš nebo oddálíš.';
-    // Keep the page width stable when a desktop scrollbar is hidden by the modal.
+    setPictureControls(true);
     document.body.style.setProperty('--picture-scrollbar-width', Math.max(0, window.innerWidth - document.documentElement.clientWidth) + 'px');
     document.body.classList.add('image-viewing');
     pictureDialog.showModal();
-    paintPicture(1, 0, 0);
-    fitPicture();
-    if (push) history.pushState({ ...history.state, dinoAtlasImage: { ...data, route: location.hash } }, '', location.href);
+    displayPicture(index);
+    if (push) history.pushState({ ...history.state, dinoAtlasImage: { id, route: location.hash } }, '', location.href);
     $('image-viewer-close').focus({ preventScroll: true });
   }
   function openPicture(trigger) {
-    const box = trigger.closest('.detail-image, .quiz-picture'), img = box?.querySelector('img');
-    if (!img) return;
-    showPicture({ src: img.getAttribute('src'), alt: img.alt, flipped: img.classList.contains('image-flipped'),
-      title: box.closest('#detail-view') ? $('detail-title').textContent : 'Obrázek v kvízu' }, box.querySelector('.image-zoom-open'));
+    const id = currentRoute === '#kviz' ? quiz?.questions[quiz.index]?.answerId : lastOpenedId;
+    showPicture(id, trigger.closest('.detail-image, .quiz-picture')?.querySelector('.image-zoom-open'));
   }
+  $('open-gallery').addEventListener('click', event => {
+    const first = filteredDinosaurs(dinosaurs, state)[0];
+    if (first) showPicture(first.id, event.currentTarget);
+  });
+  $('image-prev').addEventListener('click', () => stepPicture(-1));
+  $('image-next').addEventListener('click', () => stepPicture(1));
+  $('image-play').addEventListener('click', () => {
+    if (!picturePlaying) paintPicture(1, 0, 0);
+    setPlaying(!picturePlaying);
+  });
+  $('image-speech').addEventListener('click', () => setPictureSpeech(!pictureSpeech));
+  $('image-detail').addEventListener('click', () => {
+    if (pictureQuiz || pictureClosing) return;
+    const id = pictureIds[pictureIndex];
+    if (currentRoute === '#atlas') {
+      // Reuse the viewer's history slot so Back returns directly to the list.
+      hidePicture(false);
+      history.replaceState(null, '', '#dinosaurus/' + id);
+      route();
+    } else {
+      pictureDetail = id;
+      closePicture();
+    }
+  });
+  // Android's native Back handler calls dialog.close() directly.
+  pictureDialog.addEventListener('close', () => {
+    if (!pictureDialog.open && pictureFocus) closePicture();
+  });
   function rebasePictureGesture() {
     const points = [...picturePointers.values()];
     if (points.length >= 2) {
+      pictureTap = null;
+      setPlaying(false);
       points.forEach(point => { point.multi = true; });
       const [a, b] = points;
       pictureGesture = { pinch: true, distance: Math.max(1, Math.hypot(a.x - b.x, a.y - b.y)), cx: (a.x + b.x) / 2, cy: (a.y + b.y) / 2, ...pictureView };
@@ -404,6 +539,7 @@
   pictureStage.addEventListener('pointerdown', event => {
     if (event.pointerType === 'mouse' && event.button !== 0) return;
     event.preventDefault();
+    clearTimeout(pictureTapTimer);
     const point = picturePoint(event);
     picturePointers.set(event.pointerId, { ...point, startX: point.x, startY: point.y, moved: false, multi: false });
     pictureStage.setPointerCapture(event.pointerId);
@@ -424,19 +560,27 @@
     const point = picturePointers.get(event.pointerId);
     if (!point) return;
     picturePointers.delete(event.pointerId);
-    if (event.type === 'pointerup' && event.pointerType !== 'mouse' && !point.moved && !point.multi) {
-      const now = performance.now();
-      if (pictureTap && now - pictureTap.time < 320 && Math.hypot(point.x - pictureTap.x, point.y - pictureTap.y) < 30) {
-        zoomPicture(pictureView.scale > 1 ? 1 : 2, point.x, point.y); pictureTap = null;
-      } else pictureTap = { x: point.x, y: point.y, time: now };
-    } else pictureTap = null;
+    if (event.type === 'pointerup' && !point.multi) {
+      const end = picturePoint(event);
+      const dx = end.x - point.startX, dy = end.y - point.startY;
+      const threshold = Math.min(100, Math.max(50, pictureStage.clientWidth * .16));
+      if (pictureView.scale === 1 && Math.abs(dx) >= threshold && Math.abs(dx) > Math.abs(dy) * 1.6) {
+        stepPicture(dx < 0 ? 1 : -1);
+      } else if (!point.moved && Math.hypot(dx, dy) < 8) {
+        const now = performance.now();
+        clearTimeout(pictureTapTimer);
+        if (pictureTap && now - pictureTap.time < 320 && Math.hypot(end.x - pictureTap.x, end.y - pictureTap.y) < 30) {
+          zoomPicture(pictureView.scale > 1 ? 1 : 2, end.x, end.y);
+          pictureTap = null;
+        } else {
+          pictureTap = { ...end, time: now };
+          pictureTapTimer = setTimeout(() => setPictureControls(pictureDialog.classList.contains('controls-hidden')), 320);
+        }
+      }
+    }
     rebasePictureGesture();
   }
   ['pointerup', 'pointercancel', 'lostpointercapture'].forEach(type => pictureStage.addEventListener(type, endPicturePointer));
-  pictureStage.addEventListener('dblclick', event => {
-    if (event.sourceCapabilities?.firesTouchEvents) return;
-    event.preventDefault(); const point = picturePoint(event); zoomPicture(pictureView.scale > 1 ? 1 : 2, point.x, point.y);
-  });
   pictureStage.addEventListener('wheel', event => {
     event.preventDefault(); const point = picturePoint(event); zoomPicture(pictureView.scale * Math.exp(-event.deltaY * .002), point.x, point.y);
   }, { passive: false });
@@ -447,10 +591,17 @@
   pictureDialog.addEventListener('cancel', event => { event.preventDefault(); closePicture(); });
   pictureDialog.addEventListener('keydown', event => {
     if (event.key === 'Tab') {
+      setPictureControls(true);
       const targets = [...pictureDialog.querySelectorAll('button:not(:disabled), [tabindex="0"]')].filter(node => node.getClientRects().length);
       const index = targets.indexOf(document.activeElement);
       event.preventDefault();
       targets[(index + (event.shiftKey ? -1 : 1) + targets.length) % targets.length]?.focus({ preventScroll: true });
+    } else if (event.target === pictureStage && [' ', 'Enter'].includes(event.key)) {
+      event.preventDefault();
+      setPictureControls(pictureDialog.classList.contains('controls-hidden'));
+    } else if (['ArrowLeft', 'ArrowRight'].includes(event.key) && pictureView.scale === 1) {
+      event.preventDefault();
+      stepPicture(event.key === 'ArrowLeft' ? -1 : 1);
     } else if (['+', '=', '-', '0'].includes(event.key)) {
       event.preventDefault(); if (event.key === '0') paintPicture(1, 0, 0); else zoomPicture(pictureView.scale + (event.key === '-' ? -.5 : .5));
     } else if (['ArrowLeft', 'ArrowRight', 'ArrowUp', 'ArrowDown'].includes(event.key) && pictureView.scale > 1) {
@@ -458,11 +609,17 @@
     }
   });
   picture.addEventListener('load', fitPicture);
-  picture.addEventListener('error', () => { $('image-viewer-hint').textContent = 'Obrázek se nepodařilo načíst. Zavři ho a zkus to znovu.'; });
+  picture.addEventListener('error', () => {
+    setPlaying(false);
+    setPictureControls(true);
+    $('image-status').textContent = 'Obrázek se nepodařilo načíst.';
+  });
   window.addEventListener('popstate', () => {
     const saved = history.state?.dinoAtlasImage;
-    if (saved?.route === location.hash && location.hash === currentRoute) { if (!pictureDialog.open) showPicture(saved, null, false); }
-    else hidePicture(location.hash === currentRoute);
+    const sameRoute = (location.hash || '#atlas') === currentRoute;
+    if (saved?.route === location.hash && sameRoute) {
+      if (!pictureDialog.open) showPicture(saved.id, null, false);
+    } else hidePicture(sameRoute);
   });
   if (typeof ResizeObserver !== 'undefined') new ResizeObserver(() => { picturePointers.clear(); pictureGesture = null; fitPicture(); }).observe(pictureStage);
   function imageZoomButton() {
@@ -530,6 +687,12 @@
   function setReadingStatus(status, message, target = readTarget) {
     reading = status === 'loading' || status === 'reading';
     if (status !== 'loading') clearTimeout(readTimer);
+    if (target === 'viewer' && status === 'error') {
+      setPictureSpeech(false);
+      setPictureControls(true);
+      $('image-status').textContent = message;
+      return;
+    }
     document.querySelectorAll('[data-read-controls]').forEach(group => { group.querySelector('[data-stop-read]').hidden = !reading || group.dataset.readControls !== target; });
     document.querySelectorAll('[data-read]').forEach(button => {
       button.disabled = reading && button.dataset.read === readTarget;
@@ -552,7 +715,9 @@
   function readDetail(target) {
     const dino = byId.get(lastOpenedId);
     if (!dino || !currentRoute.startsWith('#dinosaurus/')) return;
-    const text = narrationText(dino, target, comparisonHeight);
+    readText(narrationText(dino, target, comparisonHeight), target);
+  }
+  function readText(text, target) {
     if (!text) return;
     stopNarration(false);
     readTarget = target;
@@ -562,7 +727,7 @@
     readTimer = setTimeout(() => {
       if (request !== readRequest) return;
       stopNarration(false);
-      setReadingStatus('error', 'Čtení se nepodařilo spustit. Zkontroluj český hlas v nastavení telefonu.');
+      setReadingStatus('error', 'Čtení se nepodařilo spustit. Zkontroluj český hlas v nastavení telefonu.', target);
     }, 15000);
     if (typeof window.DinoSpeech?.read === 'function') {
       try { window.DinoSpeech.read(text, request); }
@@ -631,6 +796,7 @@
     $('result-count').textContent = `Zobrazeno ${visible.length} z ${categoryAnimals(dinosaurs, state.category).length}`;
     $('empty-state').hidden = visible.length !== 0;
     $('random-button').disabled = visible.length === 0;
+    $('open-gallery').disabled = visible.length === 0;
     $('favorites-filter').setAttribute('aria-pressed', String(state.favoritesOnly));
     $('clear-search').hidden = !state.query;
     syncDietDialog();
@@ -664,12 +830,14 @@
     if (!quickSelection && currentRoute.startsWith('#dinosaurus/') && detailIds.includes(dino.id)) return;
     // A name selects the first animal to visit. A collection stays active while browsing.
     const fromAtlas = quickSelection || currentRoute === '#atlas';
+    detailSearch = fromAtlas ? state.query : '';
     quickSelection = false;
     detailFilter = fromAtlas ? { ...state, query: searchCollection(state, normalize(state.query)) ? state.query : '', favorites: new Set(state.favorites) }
-      : { ...state, ...(currentRoute === '#kviz' ? quizFilters : {}), query: '', diet: 'all', favoritesOnly: false };
+      : { ...state, ...(currentRoute === '#kviz' ? { ...quizFilters, allowedIds: quiz?.allowedIds } : {}), query: '', diet: 'all', favoritesOnly: false };
     let selected = filteredDinosaurs(dinosaurs, detailFilter);
     if (!selected.some(item => item.id === dino.id)) {
-      detailFilter = { ...detailFilter, query: '', category: matchesCategory(dino, detailFilter.category) ? detailFilter.category : categoryOf(dino), period: 'all', diet: 'all', favoritesOnly: false };
+      detailSearch = '';
+      detailFilter = { ...detailFilter, query: '', category: matchesCategory(dino, detailFilter.category) ? detailFilter.category : categoryOf(dino), era: 'all', period: 'all', diet: 'all', favoritesOnly: false, allowedIds: null };
       selected = filteredDinosaurs(dinosaurs, detailFilter);
     }
     detailIds = selected.map(item => item.id);
@@ -738,15 +906,24 @@
     return true;
   }
 
+  function humanChoices(attribute = 'human') {
+    return `<div class="human-choices" role="group" aria-label="Výška člověka pro porovnání">
+      <button type="button" data-${attribute}="1.8" aria-pressed="${comparisonHeight === 1.8}">Dospělý · 1,8 m</button>
+      <button type="button" data-${attribute}="1.1" aria-pressed="${comparisonHeight === 1.1}">Dítě · 1,1 m</button>
+    </div>`;
+  }
   function renderComparison(dino) {
     const data = comparisonData(dino, comparisonHeight);
     if (!data) return '';
-    if (data.small) return `<details class="detail-section size-section"><summary>Jak velký byl?</summary><div class="section-text">${readControls('comparison', 'Přečíst porovnání')}<p>Porovnej ${data.kind === 'wingspan' ? 'rozpětí křídel' : 'délku těla'} s úsekem pravítka. Oba proužky mají stejné měřítko; skutečná velikost na displeji závisí na zařízení.</p><figure class="size-chart"><div class="size-row"><div class="size-label"><strong>${escapeHtml(copy(dino).displayName)}</strong><span>Asi ${measureLabel(data.valueM)}</span></div><div class="size-track"><div class="size-bar animal-bar" style="width:${data.animalPercent}%"></div></div></div><div class="size-row"><div class="size-label"><strong>Úsek pravítka</strong><span>${measureLabel(data.referenceM)}</span></div><div class="size-track"><div class="size-bar human-bar" style="width:${data.humanPercent}%"></div></div></div></figure>${confidenceBadge(dino.comparison.confidence)}<p class="measurement-note">${escapeHtml(localized(dino.comparison.note))}</p></div></details>`;
+    if (data.small) return `<details class="detail-section size-section"><summary>Jak velký byl?</summary><div class="section-text">${readControls('comparison', 'Přečíst porovnání')}<p>Porovnej ${data.kind === 'wingspan' ? 'rozpětí křídel' : 'délku těla'} s úsekem pravítka. Oba proužky mají stejné měřítko. Skutečná velikost na displeji závisí na zařízení.</p><figure class="size-chart"><div class="size-row"><div class="size-label"><strong>${escapeHtml(copy(dino).displayName)}</strong><span>Asi ${measureLabel(data.valueM)}</span></div><div class="size-track"><div class="size-bar animal-bar" style="width:${data.animalPercent}%"></div></div></div><div class="size-row"><div class="size-label"><strong>Úsek pravítka</strong><span>${measureLabel(data.referenceM)}</span></div><div class="size-track"><div class="size-bar human-bar" style="width:${data.humanPercent}%"></div></div></div></figure>
+      ${humanChoices()}
+      <p>Do výšky ${measureLabel(comparisonHeight)} se tento rozměr vejde přibližně ${numberLabel(comparisonHeight / data.valueM)}krát.</p>
+      ${confidenceBadge(dino.comparison.confidence)}<p class="measurement-note">${escapeHtml(localized(dino.comparison.note))}</p></div></details>`;
     const metric = data.kind === 'wingspan' ? 'Rozpětí křídel' : 'Délka od hlavy po ocas';
     return `<details class="detail-section size-section"><summary>Jak velký byl?</summary><div class="section-text">
       ${readControls('comparison', 'Přečíst porovnání')}
       <p>Porovnej ${data.kind === 'wingspan' ? 'rozpětí křídel' : 'délku těla'} s výškou člověka. Oba proužky mají stejné měřítko.</p>
-      <div class="human-choices" role="group" aria-label="Výška člověka pro porovnání"><button type="button" data-human="1.8" aria-pressed="${comparisonHeight === 1.8}">Dospělý · 1,8 m</button><button type="button" data-human="1.1" aria-pressed="${comparisonHeight === 1.1}">Dítě · 1,1 m</button></div>
+      ${humanChoices()}
       <figure class="size-chart" aria-label="${escapeHtml(metric)} asi ${numberLabel(data.valueM)} metru; výška člověka ${numberLabel(data.humanHeight)} metru.">
         <div class="size-row"><div class="size-label"><strong>${escapeHtml(copy(dino).displayName)}</strong><span>${metric} · asi ${numberLabel(data.valueM)} m</span></div><div class="size-track"><div class="size-bar animal-bar" style="width:${data.animalPercent}%"></div></div></div>
         <div class="size-row"><div class="size-label"><strong><svg class="human-icon" viewBox="0 0 24 40" width="16" height="27" aria-hidden="true"><circle cx="12" cy="5" r="4"/><path d="M7 12h10l3 12h-4l-1-8v22h-4V25h-1v13H6V16l-2 8H0l4-12z"/></svg>Člověk</strong><span>Výška · ${numberLabel(data.humanHeight)} m</span></div><div class="size-track"><div class="size-bar human-bar" style="width:${data.humanPercent}%"></div></div></div>
@@ -755,6 +932,148 @@
       ${confidenceBadge(dino.comparison.confidence)}<p class="measurement-note">${escapeHtml(localized(dino.comparison.note))}</p>
     </div></details>`;
   }
+
+  const RECENT_LIMIT = 20;
+  let recentIds = [];
+  function readIds(key) {
+    try {
+      const ids = JSON.parse(readStorage(key, '[]'));
+      return Array.isArray(ids) ? [...new Set(ids.filter(id => byId.has(id)))] : [];
+    } catch (_) { return []; }
+  }
+  function rememberAnimal(id) {
+    if (!byId.has(id) || recentIds[0] === id) return;
+    recentIds = [id, ...recentIds.filter(previous => previous !== id)].slice(0, RECENT_LIMIT);
+    saveStorage('dinoatlas-recent', JSON.stringify(recentIds));
+  }
+  function animalChoice(animal, action) {
+    return `<button type="button" class="animal-choice" data-${action}="${animal.id}">
+      <img class="${atlasImageClass(animal)}" src="${escapeHtml(animal.image.src)}" alt="" width="90" height="60" loading="lazy">
+      <span>${escapeHtml(copy(animal).displayName)}<small>${escapeHtml(animal.scientificName)}</small></span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg>
+    </button>`;
+  }
+  function renderRecent() {
+    $('recent-list').innerHTML = recentIds.map(id => animalChoice(byId.get(id), 'recent')).join('') ||
+      '<p>Tady najdeš až 20 zvířat, která si prohlédneš v atlasu nebo v galerii.</p>';
+    $('recent-clear').hidden = !recentIds.length;
+    $('recent-dialog').scrollTop = 0;
+  }
+  $('open-recent').addEventListener('click', () => {
+    renderRecent();
+    $('recent-dialog').showModal();
+  });
+  $('recent-list').addEventListener('click', event => {
+    const button = event.target.closest('[data-recent]');
+    if (!button) return;
+    $('recent-dialog').close();
+    location.hash = 'dinosaurus/' + button.dataset.recent;
+  });
+  $('recent-clear').addEventListener('click', () => {
+    recentIds = [];
+    saveStorage('dinoatlas-recent', '[]');
+    renderRecent();
+    $('recent-dialog').querySelector('[data-close-dialog]').focus();
+  });
+
+  // Pair selection uses its own query and never changes the atlas results.
+  let pairId = '';
+  function renderPairOptions() {
+    const query = $('compare-search').value;
+    $('compare-clear').hidden = !query;
+    const matches = filteredDinosaurs(dinosaurs, { query, period: 'all', diet: 'all', searchCollections: state.searchCollections });
+    const suggestions = query ? [] : recentIds.map(id => byId.get(id));
+    const choices = [...new Set([...suggestions, ...matches])].filter(animal => animal.id !== lastOpenedId);
+    $('compare-options').innerHTML = choices.map(animal => animalChoice(animal, 'pair')).join('') ||
+      '<p>Zkus jiné jméno. První zvíře je už vybrané.</p>';
+    $('compare-dialog').scrollTop = 0;
+  }
+  function choosePartner() {
+    $('compare-result').hidden = true;
+    $('compare-choose').hidden = false;
+    $('compare-label').textContent = copy(byId.get(lastOpenedId)).displayName + ' · Vyber druhé zvíře';
+    $('compare-search').value = '';
+    renderPairOptions();
+    if (!$('compare-dialog').open) $('compare-dialog').showModal();
+    $('compare-search').focus({ preventScroll: true });
+  }
+  function renderPairScale(animals) {
+    const measured = animals.filter(animal => animal.comparison);
+    if (!measured.length) return '<p>U této dvojice chybějí údaje pro společné měřítko.</p>';
+    const maximum = Math.max(comparisonHeight, ...measured.map(animal => animal.comparison.valueM));
+    const bar = (name, value, label, style) => `<div class="size-row">
+      <div class="size-label"><strong>${escapeHtml(name)}</strong><span>${label} · ${measureLabel(value)}</span></div>
+      <div class="size-track"><div class="size-bar ${style}" style="width:${value / maximum * 100}%"></div></div></div>`;
+    return `<h3>Společné měřítko</h3>
+      ${humanChoices('pair-human')}
+      <figure class="size-chart">
+        ${measured.map(animal => bar(copy(animal).displayName, animal.comparison.valueM, animal.comparison.kind === 'wingspan' ? 'Rozpětí křídel' : 'Délka', 'animal-bar')).join('')}
+        ${bar('Člověk', comparisonHeight, 'Výška', 'human-bar')}
+        <figcaption>Proužky porovnávají uvedené rozměry s výškou člověka. Ilustrace mají vlastní měřítko.</figcaption>
+      </figure>
+      ${measured.map(animal => `<p class="pair-note"><strong>${escapeHtml(copy(animal).displayName)}</strong> · ${escapeHtml(localized(animal.comparison.note))}</p>`).join('')}`;
+  }
+  function renderPair() {
+    const animals = [byId.get(lastOpenedId), byId.get(pairId)];
+    const cell = (animal, field) => `<div>${escapeHtml(field(animal))}</div>`;
+    const row = (label, field) => `<div class="pair-row"><h3>${label}</h3>${animals.map(animal => cell(animal, field)).join('')}</div>`;
+    const size = animal => {
+      const measure = animal.comparison;
+      if (measure) return (measure.kind === 'wingspan' ? 'Rozpětí křídel' : 'Délka') + ' asi ' + measureLabel(measure.valueM);
+      const fact = animal.facts.find(item => /^(Délka|Rozpětí)/.test(localized(item.label)));
+      return fact ? localized(fact.label) + ' · ' + localized(fact.value) : 'Neznámá';
+    };
+    $('compare-pair').innerHTML = `<div class="pair-head">${animals.map(animal => `<div>
+      <img class="${atlasImageClass(animal)}" src="${escapeHtml(animal.image.src)}" alt="${escapeHtml(localized(animal.image.alt))}" width="1536" height="1024">
+      <strong>${escapeHtml(copy(animal).displayName)}</strong><small>${escapeHtml(animal.scientificName)}</small>
+    </div>`).join('')}</div>
+    ${row('Skupina', categoryLabel)}
+    ${row('Období', animal => PERIODS[animal.period] + ' · ' + copy(animal).ageLabel)}
+    ${row('Potrava', animal => DIETS[animal.diet])}
+    ${row('Velikost', size)}
+    ${row('Hmotnost', animal => localized(animal.facts.find(fact => localized(fact.label) === 'Hmotnost')?.value) || 'Neznámá')}
+    ${row('Oblast', animal => copy(animal).location)}
+    <div id="pair-scale">${renderPairScale(animals)}</div>`;
+  }
+  $('detail-view').addEventListener('click', event => {
+    if (!event.target.closest('#compare-open')) return;
+    stopNarration(false);
+    choosePartner();
+  });
+  $('compare-search').addEventListener('input', renderPairOptions);
+  $('compare-clear').addEventListener('click', () => {
+    $('compare-search').value = '';
+    renderPairOptions();
+    $('compare-search').focus();
+  });
+  $('compare-change').addEventListener('click', choosePartner);
+  $('compare-options').addEventListener('click', event => {
+    const button = event.target.closest('[data-pair]');
+    if (!button) return;
+    pairId = button.dataset.pair;
+    $('compare-choose').hidden = true;
+    $('compare-options').textContent = '';
+    $('compare-result').hidden = false;
+    renderPair();
+    $('compare-dialog').scrollTop = 0;
+    $('compare-change').focus({ preventScroll: true });
+  });
+  $('compare-pair').addEventListener('click', event => {
+    const button = event.target.closest('[data-pair-human]');
+    if (!button) return;
+    comparisonHeight = Number(button.dataset.pairHuman);
+    $('pair-scale').innerHTML = renderPairScale([byId.get(lastOpenedId), byId.get(pairId)]);
+    $('pair-scale').querySelector('[aria-pressed="true"]').focus({ preventScroll: true });
+    const detailChart = document.querySelector('.size-section');
+    if (detailChart) {
+      const wasOpen = detailChart.open;
+      detailChart.outerHTML = renderComparison(byId.get(lastOpenedId));
+      document.querySelector('.size-section').open = wasOpen;
+    }
+  });
+  $('compare-dialog').addEventListener('close', () => {
+    $('compare-options').textContent = '';
+    $('compare-pair').textContent = '';
+  });
 
   function renderRecognition(dino) {
     const traits = copy(dino).recognition;
@@ -780,7 +1099,7 @@
       ${detailNavigation(dino)}
       <figure class="detail-figure"><div class="detail-image"><img data-image-viewer class="${atlasImageClass(dino)}" src="${escapeHtml(dino.image.src)}" alt="${escapeHtml(localized(dino.image.alt))}" width="1536" height="1024">${imageZoomButton()}</div><figcaption>${escapeHtml(localized(dino.image.note))}</figcaption></figure>
       <p class="lead">${escapeHtml(text.summary)}</p>
-      <div class="narration">${readControls('summary', 'Přečíst popis')}</div>
+      <div class="narration">${readControls('summary', 'Přečíst popis')}<button class="button" id="compare-open" type="button" aria-haspopup="dialog"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="7" height="14" rx="2"/><rect x="14" y="5" width="7" height="14" rx="2"/></svg>Porovnat zvířata</button></div>
       ${renderRecognition(dino)}
       <div class="evidence-key" aria-label="Jak číst míru jistoty">${['evidence', 'estimate', 'unknown'].map(confidenceBadge).join('')}</div>
       <section class="basic-facts" aria-labelledby="facts-title"><h2 id="facts-title">Základní údaje</h2>${readControls('facts', 'Přečíst základní údaje')}<dl class="fact-grid">${facts}</dl></section>
@@ -793,11 +1112,26 @@
     $('quiz-category').textContent = `Kvíz · ${CATEGORIES[quizFilters.category]} · ${PERIODS[quizFilters.period] || ERAS[quizFilters.era] || 'Všechna období'}`;
   }
   function beginQuiz() {
-    const questions = makeAtlasQuiz(dinosaurs.filter(animal => matchesCategory(animal, quizFilters.category) && periodInEra(animal.period, quizFilters.era) && (quizFilters.period === 'all' || animal.period === quizFilters.period)));
+    const source = $('quiz-list').value;
+    const allowedIds = source === 'results' ? new Set(filteredDinosaurs(dinosaurs, state).map(animal => animal.id))
+      : source === 'pexeso' ? new Set(searchCollection(state, 'pexeso')?.ids) : null;
+    const pool = filteredDinosaurs(dinosaurs, { ...quizFilters, allowedIds, diet: 'all' });
+    const count = $('quiz-length').value === 'all' ? pool.length : Number($('quiz-length').value);
+    const questions = makeAtlasQuiz(pool, count);
     syncQuizFilters();
-    quiz = { questions, index: 0, firstTry: 0, answered: false, attempts: 0, hintRevealed: false, tried: new Set() };
+    if (allowedIds) $('quiz-category').textContent += ' · ' + (source === 'pexeso' ? 'Pexeso' : 'Výběr z atlasu');
+    quiz = { questions, allowedIds, index: 0, firstTry: 0, answered: false, attempts: 0, hintRevealed: false, tried: new Set() };
     renderQuiz();
   }
+  $('quiz-list').addEventListener('change', () => {
+    Object.assign(quizFilters, { category: 'all', era: 'all', period: 'all' });
+    beginQuiz();
+    scrollQuizToQuestion();
+  });
+  $('quiz-length').addEventListener('change', () => {
+    beginQuiz();
+    scrollQuizToQuestion();
+  });
   // When a question changes, prioritize the picture and choices on portrait screens.
   // Leave landscape scrolling alone: there is usually not enough vertical space.
   function scrollQuizToQuestion() {
@@ -876,7 +1210,7 @@
   function route() {
     if (!database) return;
     hidePicture(false);
-    if ($('quick-search-panel').open) $('quick-search-panel').close();
+    document.querySelectorAll('.atlas-dialog[open]').forEach(dialog => dialog.close());
     const hash = (!location.hash || location.hash === '#main') ? '#atlas' : location.hash;
     if (hash !== currentRoute) stopNarration(false);
     if (currentRoute === '#atlas' && hash !== '#atlas') galleryScroll = window.scrollY;
@@ -904,6 +1238,7 @@
       const dino = byId.get(detailMatch[1]);
       chooseDetailSequence(dino);
       lastOpenedId = dino.id;
+      rememberAnimal(dino.id);
       $('detail-view').hidden = false;
       renderDetail(dino);
       document.title = `${copy(dino).displayName} — Dino Atlas`;
@@ -1009,7 +1344,7 @@
     index = event.key === 'Home' ? 0 : event.key === 'End' ? buttons.length - 1 : (index + (['ArrowDown','ArrowRight'].includes(event.key) ? 1 : -1) + buttons.length) % buttons.length;
     buttons[index].focus();
   });
-  for (const id of ['diet-dialog', 'knowledge-dialog']) {
+  for (const id of ['diet-dialog', 'knowledge-dialog', 'recent-dialog', 'compare-dialog']) {
     const dialog = $(id);
     dialog.querySelector('[data-close-dialog]').addEventListener('click', () => dialog.close());
   }
@@ -1056,7 +1391,7 @@
   });
   $('quick-search').addEventListener('input', event => { state.query = event.target.value; renderGallery(); });
   $('quick-clear').addEventListener('click', () => { state.query = ''; renderGallery(); $('quick-search').focus(); });
-  $('quick-reset').addEventListener('click', () => $('clear-filters').click());
+  $('quick-reset').addEventListener('click', clearAtlasFilters);
   $('quick-search-panel').querySelector('[data-close-dialog]').addEventListener('click', () => $('quick-search-panel').close());
   $('quick-results').addEventListener('click', event => {
     if (!event.target.closest('a')) return;
@@ -1085,17 +1420,16 @@
     renderGallery();
   });
   $('favorites-filter').addEventListener('click', () => { state.favoritesOnly = !state.favoritesOnly; renderGallery(); });
-  $('clear-filters').addEventListener('click', () => {
-    Object.assign(state, { category: 'all', query: '', era: 'all', period: 'all', diet: 'all', favoritesOnly: false });
+  function clearAtlasFilters() {
+    Object.assign(state, { category: 'all', era: 'all', period: 'all', diet: 'all', favoritesOnly: false });
     saveStorage('dinoatlas-category', 'all');
     syncCategory();
     syncAtlasTimeFilters();
     galleryScroll = 0;
-    $('search').value = '';
     $('diet-filter').value = 'all';
-    document.querySelectorAll('[data-period]').forEach(item => item.setAttribute('aria-pressed', String(item.dataset.period === 'all')));
     renderGallery();
-  });
+  }
+  $('clear-filters').addEventListener('click', clearAtlasFilters);
   $('random-button').addEventListener('click', () => {
     const visible = filteredDinosaurs(dinosaurs, state);
     if (visible.length) location.hash = `dinosaurus/${visible[Math.floor(Math.random() * visible.length)].id}`;
@@ -1179,8 +1513,14 @@
     if (detail?.requestId !== readRequest || !readRequest) return;
     if (['loading', 'reading', 'done', 'error', 'idle'].includes(detail.state)) setReadingStatus(detail.state, String(detail.message || ''));
   });
-  document.addEventListener('visibilitychange', () => { if (document.hidden) stopNarration(false); });
-  window.addEventListener('pagehide', () => stopNarration(false));
+  function pauseMedia() {
+    setPlaying(false);
+    setPictureSpeech(false);
+    stopNarration(false);
+    if (pictureDialog.open) setPictureControls(true);
+  }
+  document.addEventListener('visibilitychange', () => { if (document.hidden) pauseMedia(); });
+  window.addEventListener('pagehide', pauseMedia);
   if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
 
   async function init() {
@@ -1198,9 +1538,8 @@
       $('category-filters').innerHTML = Object.entries(CATEGORIES)
         .filter(([id]) => id === 'all' || dinosaurs.some(animal => matchesCategory(animal, id)))
         .map(([id,label]) => `<button type="button" data-category="${id}" aria-pressed="${state.category === id}">${escapeHtml(label)}</button>`).join('');
-      let saved = [];
-      try { saved = JSON.parse(readStorage('dinoatlas-favorites', '[]')); } catch (_) {}
-      state.favorites = new Set((Array.isArray(saved) ? saved : []).filter(id => byId.has(id)));
+      state.favorites = new Set(readIds('dinoatlas-favorites'));
+      recentIds = readIds('dinoatlas-recent').slice(0, RECENT_LIMIT);
       const savedCategory = readStorage('dinoatlas-category', 'all');
       state.category = Object.prototype.hasOwnProperty.call(CATEGORIES, savedCategory) ? savedCategory : 'all';
       syncCategory();
