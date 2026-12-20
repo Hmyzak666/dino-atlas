@@ -1,3 +1,5 @@
+> **20. 12. 2026 · Dino Atlas 1.1.0 (1010031)** má 445 zvířat a 445 ilustrací. Do vyhledávání napiš **pexeso** a uvidíš 32 karet podle hry MFP Dino. Devět druhů má novou českou kartu i ilustraci. [Galerie 31](docs/RELEASE-1.1.0.md#galerie-31)
+
 > **19. 12. 2026 · Dino Atlas 1.1.0 (1010030)** má 436 zvířat a 436 ilustrací. Deset dalších kombinací období a skupiny nabízí čtyři karty do kvízu. Z Česka přibyli hlavonožec Hercoceras z pražských Hlubočep a ostrorep Prolimulus z Nýřan. [Galerie 30](docs/RELEASE-1.1.0.md#galerie-30)
 
 > **15. 12. 2026 · Dino Atlas 1.1.0 (1010029)** má 426 zvířat a 426 ilustrací. V deseti kombinacích období a skupiny přibyla čtvrtá karta do kvízu. Z Česka pocházejí i nálezy lilijice Scyphocrinites a beznohého čtyřnožce Phlegethontia. [Galerie 29](docs/RELEASE-1.1.0.md#galerie-29)

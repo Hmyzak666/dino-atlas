@@ -1,6 +1,6 @@
 # Dino Atlas 1.1.0 — souhrn novinek
 
-**19. 12. 2026.** Verze 1.1.0 (1010030) má 436 zvířat a ilustrací. [Nová desítka](#galerie-30).
+**20. 12. 2026.** Verze 1.1.0 (1010031) má 445 zvířat a ilustrací. [Devět zvířat z pexesa](#galerie-31).
 
 ## Nový obsah
 
@@ -39,6 +39,7 @@
 | 28 | Cambroraster, Bohemolichas, Guiyu, Akmonistion, Tanystropheus, Castorocauda, Tupandactylus, Sumka podobná rodu Lissoclinum, Megapiranha, Orel Haastův | 416 |
 | 29 | Scyphocrinites, Erbenochile, Phlegethontia, Triodus, Caelestiventus, Aspidorhynchus, Archelon, Presbyornis, Megamonodontium, Voay | 426 |
 | 30 | Calymene, Hercoceras, Prolimulus, Archegosaurus, Desmatosuchus, Longipteryx, Adalatherium, Heliobatis, Megalochelys, Tlamorodka zázračná | 436 |
+| 31 | Anteosaurus, Cryptoclidus, Eocarcharia, Postosuchus, Rhabdodon, Sarcosuchus, Sauropelta, Plateosaurus gracilis, Shastasaurus sikanniensis | 445 |
 
 Ilustrace mají formát WebP a rozměry 1536 × 1024. Nové české karty mají základní údaje, poznávací znaky, šest tematických částí a zdroje. Zapojují se do stávajícího hledání, oblíbených, čtení a kvízu.
 
@@ -80,6 +81,104 @@ V dávce 9 pochází třicet obrázků z vybraných sad WebP a prvních deset z 
 - Rozpětí křídel u Argentavise a Pelagornise; rozměry konkrétních rekonstrukcí jsou označené jako odhady. Chybějící podklady se nenahrazují vymyšlenými čísly.
 
 Čtyři starší karty mají novou ilustraci. Jde o rody Baryonyx, Corythosaurus, Lambeosaurus a Euoplocephalus. U dalších šesti souhlasil vybraný soubor s dosavadní ilustrací. [Všech 23 vybraných souborů](dinosaur-batch08.json).
+
+## Galerie 31
+
+V atlasu bez dalších filtrů vyhledej **pexeso**. Zobrazí se všech 32 protějšků z MFP Dino. Z toho 22 už mělo v atlasu vlastní kartu, včetně anatotitana pod jménem Edmontosaurus. Gorgonopsid označuje celou skupinu, kterou zde zastupuje Inostrancevia. Zbylých devět druhů přibylo v této sadě.
+
+Na jméno **Sellosaurus** najdeš druh *Plateosaurus gracilis*. Jméno **Shonisaurus sikanniensis** vede na *Shastasaurus sikanniensis*. Obě pojmenování se v literatuře používají. Při dalším listování z detailu zůstává výběr pexesa zachovaný.
+
+[Podklady k ilustracím](fauna-batch31.json) · [České karty se zdroji](../dinosaurs.json)
+
+### Anteosaurus magnificus
+
+Anteosaurus měl nad očima kostěné hrboly a v tlamě mimořádně velké špičáky. Jak dokázal s tak těžkou hlavou sledovat kořist? Stopu našli vědci hluboko uvnitř lebky.
+
+![Mohutný hnědý čtvernožec s vystouplými nadočnicemi a dlouhým špičákem se brodí mělčinou.](../images/anteosaurus-magnificus.webp)
+
+Na obrázku je dospělý jedinec. Zesílené kosti kolem očí a velké špičáky známe z lebek. Zbarvení kůže, obrysy svalů a zastávka u vody jsou domyšlené.
+
+[Benoit a kol. (2021)](https://www.app.pan.pl/archive/published/app66/app008002020.html) · [Univerzita ve Witwatersrandu (2021)](https://www.wits.ac.za/news/latest-news/opinion/2021/2021-03/new-study-reveals-the-secrets-of-an-ancient-extinct-super-predator.html) · [Kruger, Wits](https://wiredspace.wits.ac.za/items/7460ba3c-dd18-4e43-827e-dc847ebaf8a3)
+
+### Cryptoclidus eurymerus
+
+Cryptoclidus proplouval jurským mořem na čtyřech ploutvích s malou hlavou daleko před tělem. Krk měl dlouhý, ale při otáčení do stran ho omezoval tvar obratlů.
+
+![Plesiosaurus s malou hlavou a čtyřmi dlouhými ploutvemi plave nad mořským dnem.](../images/cryptoclidus-eurymerus.webp)
+
+Krk je jen mírně prohnutý. Jeho pohyblivost vychází z modelu obratlů. Vzor na kůži i okamžik záběru ploutví jsou výtvarnou volbou.
+
+[PeerJ (2019)](https://doi.org/10.7717/peerj.7658) · [Zhao (2026)](https://doi.org/10.7717/peerj.21146) · [Plesiosaur Directory](https://plesiosauria.com/anatomy/)
+
+### Eocarcharia dinops
+
+Eocarcharia měla nad okem silně zesílenou kost, která jí dodávala přísný výraz. Právě tato část lebky pomáhá rozplést záhadu, které nalezené kosti patří k sobě.
+
+![Skvrnitý dravý dinosaurus s výrazným obloukem nad okem stojí na písčitém břehu. Obě ruce má před tělem.](../images/eocarcharia-dinops.webp)
+
+Známe hlavně část lebky. Delší čenich a přední končetiny vycházejí z hypotézy o příbuznosti se spinosauridy z roku 2025. Celkový tvar těla i barvy zůstávají nejisté.
+
+[Sereno a Brusatte (2008)](https://www.app.pan.pl/article/item/app53-015.html) · [Cau a Paterna (2025)](https://doi.org/10.3301/IJG.2025.10)
+
+### Postosuchus kirkpatricki
+
+Postosuchus měl vysokou lebku a po hřbetě mu vedly dvě řady kostěných štítků. Na břehu sklání hlavu k vodě. Dokázal se na zadních nohách zase narovnat a odejít?
+
+![Dravec s kostěnými štítky podél páteře sklání hlavu k vodě a opírá se o kratší přední končetiny.](../images/postosuchus-kirkpatricki.webp)
+
+Pozice u vody je jednou z možností. Z kostry zatím nelze rozhodnout, jak často při chůzi používal přední nohy. Vzor na kůži neznáme.
+
+[Weinbaum (2011)](https://escholarship.org/uc/item/7848q4c8) · [Hutchinson a kol. (2026)](https://pmc.ncbi.nlm.nih.gov/articles/PMC13398517/) · [Weinbaum (2013)](https://pubs.geoscienceworld.org/gsl/books/edited-volume/1745/chapter-abstract/107615852/Postcranial-skeleton-of-Postosuchus-kirkpatricki)
+
+### Rhabdodon priscus
+
+Rhabdodon byl robustní ostrovní býložravec s krátkými předními končetinami a zobákem. K objevu jeho kostí pomohla stavba železničního tunelu na jihu Francie.
+
+![Robustní hnědý býložravec se zobákem kráčí na dvou silných nohách mezi kapradinami a jehličnany.](../images/rhabdodon-priscus.webp)
+
+Proporce končetin vycházejí z koster rhabdodontidů. Postoj uprostřed kroku, skvrny a přesný obrys zobáku jsou rekonstrukcí.
+
+[Augustin a kol. (2023)](https://doi.org/10.3897/fr.26.108967) · [Godefroit a kol. (2017)](https://doi.org/10.1038/s41598-017-13160-2) · [Ősi a kol. (2012)](https://doi.org/10.1371/journal.pone.0044318)
+
+### Sarcosuchus imperator
+
+Sarcosuchus měl na špičce dlouhého čenichu nápadnou kostěnou vyvýšeninu kolem nozder. Dnes se jeho kosti nacházejí na Sahaře. V době, kdy žil, tam tekly velké řeky.
+
+![Nad hladinu řeky vyčnívají oči velkého krokodýlovitého plaza, dlouhý čenich s rozšířenou špičkou a řady štítků.](../images/sarcosuchus-imperator.webp)
+
+Tvar čenichu a umístění očí vycházejí z lebky. Zbarvení a přesný tvar měkkých tkání kolem nozder neznáme.
+
+[Sereno a kol. (2001)](https://pubmed.ncbi.nlm.nih.gov/11679634/) · [Sereno a kol. (2001), obrázky a měření](https://d3qi0qp55mx5f5.cloudfront.net/paulsereno/i/docs/01-SCI-Sarcosuchus.pdf)
+
+### Sauropelta edwardsorum
+
+Sauropelta nosila na bocích krku řadu trnů, z nichž největší vyčnívaly nad rameny. Když vědci našli jeden takový trn odděleně, dlouho netušili, kam na tělo patří.
+
+![Zavalitá sauropelta mezi kapradinami má na bocích krku dlouhé hroty, nízký pancíř a ocas bez palice.](../images/sauropelta-edwardsorum.webp)
+
+Ramenní trny a kostěné štíty dokládají nálezy. Počet a natočení všech trnů, délka jejich rohovitého krytu i barvy kůže jsou nejisté.
+
+[Přírodovědné muzeum v Londýně](https://www.nhm.ac.uk/discover/dino-directory/sauropelta.html) · [Carpenter (1984)](https://web.ncf.ca/ee555/LWR/Sauropelta/sauropelta.pdf) · [Norman (2020)](https://academic.oup.com/zoolinnean/article/190/1/1/5716282)
+
+### Plateosaurus gracilis
+
+Plateosaurus gracilis měl malou hlavu na dlouhém krku a dlouhý ocas. Na starších obrázcích ho můžeš najít pod jménem Sellosaurus.
+
+![Dlouhokrký dinosaurus na dvou nohách se natahuje k zelenému listu, před tělem má ruce se zahnutými drápy.](../images/plateosaurus-gracilis.webp)
+
+Zvíře známé jako Sellosaurus je tu zobrazené podle kostí druhu gracilis a příbuzných plateosaurů. Poloha rukou, povrch těla a okusování listů jsou rekonstrukcí.
+
+[Sues a Schoch (2025)](https://zenodo.org/records/17824175) · [Přírodovědné muzeum v Londýně](https://www.nhm.ac.uk/discover/dino-directory/plateosaurus.html) · [Mallison (2010)](https://doi.org/10.4202/app.2009.0075)
+
+### Shastasaurus sikanniensis
+
+Shastasaurus sikanniensis byl obří ryboještěr s poměrně malou hlavou a tělem dlouhým snad až 21 metrů. Jeho kostru museli vědci vyzvednout u kanadské řeky.
+
+![Velký šedomodrý ryboještěr pluje pod hladinou. Má poměrně malou hlavu, dva páry ploutví a svislou ocasní ploutev.](../images/shastasaurus-sikanniensis.webp)
+
+Používáme jedno z navržených rodových jmen. Tvar čenichu vychází z výkladu z roku 2011. Profil hřbetu, obrys ocasní ploutve a vzor kůže zůstávají hypotetické.
+
+[Royal Tyrrell Museum](https://www.tyrrellmuseum.com/whats_on/exhibits/triassic_giant) · [Nicholls a Manabe (2004)](https://www.tandfonline.com/doi/abs/10.1671/0272-4634%282004%29024%5B0838%3AGIOTTN%5D2.0.CO%3B2) · [Sander a kol. (2011)](https://doi.org/10.1371/journal.pone.0019480)
 
 ## Galerie 30
 

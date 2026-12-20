@@ -66,11 +66,15 @@
 
   const measureLabel = value => value < 0.01 ? `${numberLabel(value * 1000)} mm` : value < 1 ? `${numberLabel(value * 100)} cm` : `${numberLabel(value)} m`;
 
+  // Match a whole collection name so short queries still find individual animals.
+  const searchCollection = (state, query) => state.searchCollections?.find(set => set.terms.includes(query));
+
   function filteredDinosaurs(dinosaurs, state) {
     const query = normalize(state.query);
+    const collection = searchCollection(state, query);
     return sortAnimals(dinosaurs.filter(dino => {
       const words = [dino.scientificName, copy(dino).displayName, ...(dino.aliases || [])].map(normalize);
-      const matchesName = !query || words.some(word => word.includes(query) || compactName(word).includes(compactName(query)));
+      const matchesName = collection ? collection.ids.includes(dino.id) : !query || words.some(word => word.includes(query) || compactName(word).includes(compactName(query)));
       return matchesName && matchesCategory(dino, state.category)
         && periodInEra(dino.period, state.era)
         && (state.period === 'all' || dino.period === state.period)
@@ -91,8 +95,8 @@
   function makeQuiz(dinosaurs, count = 5, random = Math.random) {
     const usable = dinosaurs.filter(dino => dino.quizEnabled !== false && dino.image?.src);
     if (usable.length < 3) return [];
-    // External body shape alone cannot distinguish these conodont reconstructions.
-    const quizGroup = dino => dino.quizLookalikeGroup || (dino.taxonomy?.includes('Conodonta') ? 'conodonti' : null);
+    // A group can also refer to the ID of an existing animal with a similar silhouette.
+    const quizGroup = dino => dino.quizLookalikeGroup || (dino.taxonomy?.includes('Conodonta') ? 'conodonti' : dino.id);
     const alternatives = answer => {
       const group = quizGroup(answer);
       return usable.filter(dino => dino.id !== answer.id && (!group || quizGroup(dino) !== group));
@@ -658,15 +662,14 @@
   function chooseDetailSequence(dino) {
     // Keep the opened list stable while browsing, including a favorites-only list.
     if (!quickSelection && currentRoute.startsWith('#dinosaurus/') && detailIds.includes(dino.id)) return;
-    // Searching locates the starting animal; browsing continues through the
-    // category and other active filters without clearing the atlas query.
+    // A name selects the first animal to visit. A collection stays active while browsing.
     const fromAtlas = quickSelection || currentRoute === '#atlas';
     quickSelection = false;
-    detailFilter = fromAtlas ? { ...state, query: '', favorites: new Set(state.favorites) }
+    detailFilter = fromAtlas ? { ...state, query: searchCollection(state, normalize(state.query)) ? state.query : '', favorites: new Set(state.favorites) }
       : { ...state, ...(currentRoute === '#kviz' ? quizFilters : {}), query: '', diet: 'all', favoritesOnly: false };
     let selected = filteredDinosaurs(dinosaurs, detailFilter);
     if (!selected.some(item => item.id === dino.id)) {
-      detailFilter = { ...detailFilter, category: matchesCategory(dino, detailFilter.category) ? detailFilter.category : categoryOf(dino), period: 'all', diet: 'all', favoritesOnly: false };
+      detailFilter = { ...detailFilter, query: '', category: matchesCategory(dino, detailFilter.category) ? detailFilter.category : categoryOf(dino), period: 'all', diet: 'all', favoritesOnly: false };
       selected = filteredDinosaurs(dinosaurs, detailFilter);
     }
     detailIds = selected.map(item => item.id);
@@ -1186,6 +1189,7 @@
       if (!response.ok) throw new Error(`Databáze se nenačetla (${response.status}).`);
       database = await response.json();
       validateDatabase(database);
+      state.searchCollections = database.searchCollections;
       Object.assign(PERIODS, database.periods || {});
       dinosaurs = sortAnimals(database.dinosaurs);
       syncAtlasTimeFilters();

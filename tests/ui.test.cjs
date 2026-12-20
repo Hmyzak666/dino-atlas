@@ -64,6 +64,9 @@ async function openAnimal(page,id) {
       await page.goto(base+'/#atlas');
       await page.locator('#gallery .dino-card').last().waitFor();
       assert.equal(await page.locator('#gallery .dino-card').count(),db.dinosaurs.length);
+      await page.locator('#search').fill('pexeso');
+      assert.equal(await page.locator('#gallery .dino-card').count(),32);
+      await page.locator('#search').fill('');
       for (const [id, ratio] of [['pulmonoscorpius-kirktonensis',3/2],['arthropleura-armata',3/2]]) {
         const frame = page.locator('.card-picture').filter({has:page.locator('img[src="images/'+id+'.webp"]')});
         await frame.scrollIntoViewIfNeeded();
@@ -91,10 +94,11 @@ async function openAnimal(page,id) {
         const fauna27 = require('../docs/fauna-batch27.json');
         const fauna28 = require('../docs/fauna-batch28.json');
         const fauna29 = require('../docs/fauna-batch29.json');
+        const fauna31 = require('../docs/fauna-batch31.json');
         const fauna30 = require('../docs/fauna-batch30.json');
         // Compare the reviewed source orientations with the gallery and detail view.
         const flippedImages = new Set(['plumulites-bengtsoni', 'gerrothorax-pulcherrimus', 'koolasuchus-cleelandi', 'pakasuchus-kapilimai', 'sphenofontis-velserae', 'cryptolithus-tesselatus', 'ventastega-curonica', 'xenacanthus-decheni', 'euparkeria-capensis', 'jamoytius-kerwoodi', 'priscomyzon-riniensis', 'yanliaomyzon-occisor', 'bohemolichas-incola', 'megapiranha-paranensis', 'aspidorhynchus-acutirostris', 'hercoceras-mirum', 'prolimulus-woodwardi', 'adalatherium-hui']);
-        for (const {id} of [...batch.added, ...batch.replacements, ...batch.retained, ...previousFauna.images, ...invertebrates.images, ...fauna13.images, ...fauna14.images, ...fauna15.images, ...fauna16.images, ...fauna17.images, ...fauna18.images, ...fauna19.images, ...fauna20.images, ...fauna21.images, ...fauna22.images, ...fauna23.images, ...fauna24.images, ...fauna25.images, ...fauna26.images, ...fauna27.images, ...fauna28.images, ...fauna29.images, ...fauna30.images]) {
+        for (const {id} of [...batch.added, ...batch.replacements, ...batch.retained, ...previousFauna.images, ...invertebrates.images, ...fauna13.images, ...fauna14.images, ...fauna15.images, ...fauna16.images, ...fauna17.images, ...fauna18.images, ...fauna19.images, ...fauna20.images, ...fauna21.images, ...fauna22.images, ...fauna23.images, ...fauna24.images, ...fauna25.images, ...fauna26.images, ...fauna27.images, ...fauna28.images, ...fauna29.images, ...fauna30.images, ...fauna31.images]) {
           const transform = flippedImages.has(id) ? 'matrix(-1, 0, 0, 1, 0, 0)' : 'none';
           const card = page.locator('#card-' + id);
           const thumbnail = page.locator('#gallery img[src="images/' + id + '.webp"]');
@@ -298,8 +302,8 @@ async function openAnimal(page,id) {
       await page.waitForFunction(y=>Math.abs(scrollY-y)<5,galleryY);
       assert.equal(await page.locator('#favorites-count').textContent(),'2');
       await page.locator('[data-category="marine-reptile"]').click();
-      assert.equal(await page.locator('#gallery .dino-card').count(),24);
-      assert.deepEqual(await page.locator('.card-title-row h3').allTextContents(),['Archelon','Atopodentatus','Elasmosaurus','Hovasaurus','Ichthyosaurus','Kareta obrovská','Kožatka velká','Kožatka z Devínské Nové Vsi','Leguán mořský','Liopleurodon','Mesosaurus','Mořská želva Puppigerus','Mosasaurus','Nothosaurus','Ophthalmosaurus','Pacifichelys','Palaeophis','Plesiosaurus','Pterosphenus','Shonisaurus','Tangasaurus','Tanystropheus','Trachyaspis','Tylosaurus']);
+      assert.equal(await page.locator('#gallery .dino-card').count(),26);
+      assert.deepEqual(await page.locator('.card-title-row h3').allTextContents(),['Archelon','Atopodentatus','Cryptoclidus','Elasmosaurus','Hovasaurus','Ichthyosaurus','Kareta obrovská','Kožatka velká','Kožatka z Devínské Nové Vsi','Leguán mořský','Liopleurodon','Mesosaurus','Mořská želva Puppigerus','Mosasaurus','Nothosaurus','Ophthalmosaurus','Pacifichelys','Palaeophis','Plesiosaurus','Pterosphenus','Shastasaurus sikanniensis','Shonisaurus','Tangasaurus','Tanystropheus','Trachyaspis','Tylosaurus']);
       await noOverflow(page);
 
       if(width===412) {
