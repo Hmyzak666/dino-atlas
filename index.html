@@ -11,9 +11,13 @@
       document.documentElement.dataset.theme = localStorage.getItem('dinoatlas-theme') === 'dark' ? 'dark' : 'light';
     } catch (_) {}
   </script>
-  <link rel="stylesheet" href="./style.css?v=1.1.0-1010032">
+  <link rel="stylesheet" href="./style.css?v=1.1.0-1010033">
+  <link rel="stylesheet" href="./evolution.css?v=1010033">
+  <link rel="stylesheet" href="./scene.css?v=1010033">
+  <script src="./evolution.js?v=1010033" defer></script>
+  <script src="./scene.js?v=1010033" defer></script>
   <script src="./knowledge.js" defer></script>
-  <script src="./app.js?v=1.1.0-1010032" defer></script>
+  <script src="./app.js?v=1.1.0-1010033" defer></script>
 </head>
 <body>
   <a href="#main" class="skip-link">Přejít na obsah</a>
@@ -27,6 +31,7 @@
     </div>
     <nav class="main-nav" aria-label="Hlavní navigace">
       <a href="#atlas" data-nav="atlas" aria-current="page">Atlas</a>
+      <a href="#vyvoj" data-nav="vyvoj">Vývoj člověka</a>
       <a href="#kviz" data-nav="kviz">Obrázkový kvíz</a>
     </nav>
   </header>
@@ -35,6 +40,7 @@
   <main id="main" tabindex="-1">
     <div id="load-state" class="load-state" role="status"><span class="eyebrow">Vítej v pravěku</span><p>Načítám atlas…</p></div>
 
+    <section id="origin-view" class="page" aria-label="Vývoj člověka" hidden></section>
     <section id="atlas-view" class="page" aria-labelledby="atlas-title" hidden>
       <div class="intro">
         <h1 id="atlas-title">Objevuj pravěk.</h1>
@@ -126,10 +132,12 @@
         <input id="compare-search" type="search" autocomplete="off" placeholder="Název zvířete" spellcheck="false">
         <button id="compare-clear" type="button" aria-label="Vymazat hledání druhého zvířete" hidden>×</button>
       </div>
+      <label id="scale-only-wrap"><input type="checkbox" id="scale-only"> Jen dvojice do společného obrázku</label>
       <div id="compare-options" class="animal-list"></div>
     </div>
     <div id="compare-result" hidden>
       <button class="button" type="button" id="compare-change">Vybrat jiné zvíře</button>
+      <div id="pair-scene" hidden></div>
       <div id="compare-pair"></div>
     </div>
   </dialog>

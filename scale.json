@@ -1,0 +1,566 @@
+{
+  "schemaVersion": 1,
+  "extra": {
+    "pyroraptor-olympius": {
+      "valueM": 1.5,
+      "kind": "length",
+      "note": "Velmi nejistý model podle příbuzných. Z pyroraptora známe jen úlomky. Uváděných 1,5 m ber jako příklad.",
+      "url": "https://iknowdino.com/pyroraptor-episode-390/",
+      "spanFraction": 1,
+      "exampleOnly": true
+    },
+    "chindesaurus-bryansmalli": {
+      "valueM": 4,
+      "kind": "length",
+      "note": "Muzejní rekonstrukce rodu. Z neúplné kostry se délka odhaduje obtížně.",
+      "url": "https://www.nhm.ac.uk/discover/dino-directory/chindesaurus.html",
+      "spanFraction": 1,
+      "exampleOnly": false
+    },
+    "anurognathus-ammoni": {
+      "valueM": 0.5,
+      "kind": "wingspan",
+      "note": "Orientační rozpětí roztažených křídel.",
+      "url": "https://pteros.com/pterosaurs/anurognathus/",
+      "spanFraction": 1,
+      "exampleOnly": false
+    },
+    "microraptor-gui": {
+      "valueM": 0.8,
+      "kind": "length",
+      "note": "Orientační délka rodu podle londýnského přírodovědného muzea.",
+      "url": "https://www.nhm.ac.uk/discover/dino-directory/microraptor.html",
+      "spanFraction": 1,
+      "exampleOnly": false
+    },
+    "pachyrhinosaurus-canadensis": {
+      "valueM": 8,
+      "kind": "length",
+      "note": "Ukázka velkého jedince podle muzejního údaje pro rod Pachyrhinosaurus.",
+      "url": "https://www.nhm.ac.uk/discover/dino-directory/pachyrhinosaurus.html",
+      "spanFraction": 1,
+      "exampleOnly": false
+    },
+    "tapejara-wellnhoferi": {
+      "valueM": 1.5,
+      "kind": "wingspan",
+      "note": "Modelový příklad rozpětí křídel tapejary.",
+      "url": "https://pteros.com/pterosaurs/tapejara",
+      "spanFraction": 1,
+      "exampleOnly": false
+    },
+    "basilosaurus": {
+      "valueM": 15,
+      "kind": "length",
+      "note": "Pro představu používáme spodní hranici 15 až 18 m pro Basilosaurus isis.",
+      "url": "https://prod.lsa.umich.edu/paleontology/resources/beyond-exhibits/basilosaurus-isis.html",
+      "spanFraction": 1,
+      "exampleOnly": false
+    },
+    "mamut-srstnaty": {
+      "valueM": 3,
+      "kind": "shoulder",
+      "note": "Měřítko udává výšku v kohoutku, od podložky k ramenům. Pro velké jedince se uvádí asi 3 až 3,5 m.",
+      "url": "https://www.nhm.ac.uk/discover/were-all-mammoths-woolly.html",
+      "spanFraction": 0.86,
+      "exampleOnly": false
+    },
+    "nosorozec-srstnaty": {
+      "valueM": 3.5,
+      "kind": "length",
+      "note": "Orientační délka dospělého v rozmezí 3 až 3,8 m.",
+      "url": "https://mz.pan.pl/nosorozec-wlochaty-en-qr/",
+      "spanFraction": 1,
+      "exampleOnly": false
+    },
+    "smilodon": {
+      "valueM": 1.75,
+      "kind": "length",
+      "note": "Smilodon fatalis od čenichu po záď, bez ocasu.",
+      "url": "https://ielc.libguides.com/sdzg/factsheets/extinctsaber-toothedcat/characteristics",
+      "spanFraction": 0.9,
+      "exampleOnly": false
+    },
+    "udanoceratops": {
+      "valueM": 4,
+      "kind": "length",
+      "note": "Velmi nejistá rekonstrukce podle lebky a proporcí příbuzných.",
+      "url": "https://www.prehistoric-wildlife.com/species/udanoceratops/",
+      "spanFraction": 1,
+      "exampleOnly": true
+    },
+    "tupandactylus-navigans": {
+      "valueM": 2.7,
+      "kind": "wingspan",
+      "note": "Rozpětí křídel podle kostry GP/2E 9266. Část kostí vědci při výpočtu dopočítali.",
+      "url": "https://doi.org/10.1371/journal.pone.0254789",
+      "spanFraction": 1,
+      "exampleOnly": false
+    },
+    "caelestiventus-hanseni": {
+      "valueM": 1.5,
+      "kind": "wingspan",
+      "note": "Přibližné rozpětí křídel podle neúplného nálezu.",
+      "url": "https://pteros.com/pterosaurs/caelestiventus-hanseni/",
+      "spanFraction": 1,
+      "exampleOnly": false
+    },
+    "anteosaurus-magnificus": {
+      "valueM": 5,
+      "kind": "length",
+      "note": "Pouze ukázkový model velkého dospělce. Z rozměrů lebky mláděte uvedených v kartě nelze tuto délku přímo vypočítat.",
+      "url": "https://allaboutcreatures.com/animals/anteosaurus",
+      "spanFraction": 1,
+      "exampleOnly": true
+    },
+    "eocarcharia-dinops": {
+      "valueM": 7,
+      "kind": "length",
+      "note": "Pouze model podle původního odhadu 6 až 8 m. Části lebky mohou patřit různým zvířatům, takže odhad je velmi nejistý.",
+      "url": "https://www.pure.ed.ac.uk/ws/portalfiles/portal/8231129/PDF_SerenoBrusatte2008NigerTheropods.pdf#page=24",
+      "spanFraction": 1,
+      "exampleOnly": true
+    },
+    "plateosaurus-gracilis": {
+      "valueM": 4.5,
+      "kind": "length",
+      "note": "Ukázková rekonstrukce jedince SMNS 5175. Odhady pro tento druh se různí.",
+      "url": "https://moabgiants.com/dinosaur/sellosaurus-gracilis/",
+      "spanFraction": 1,
+      "exampleOnly": true
+    }
+  },
+  "sheets": [
+    {
+      "src": "scale/a.webp",
+      "width": 1024,
+      "height": 1536,
+      "frames": {
+        "tyrannosaurus-rex": [17, 75, 487, 195],
+        "triceratops-horridus": [528, 56, 475, 215],
+        "stegosaurus-stenops": [13, 344, 480, 232],
+        "ankylosaurus-magniventris": [525, 393, 487, 177],
+        "brachiosaurus-altithorax": [12, 619, 458, 277],
+        "brontosaurus-excelsus": [517, 702, 495, 172],
+        "diplodocus-carnegii": [11, 1014, 489, 117],
+        "parasaurolophus-walkeri": [525, 946, 486, 227],
+        "velociraptor-mongoliensis": [13, 1265, 487, 206],
+        "spinosaurus-aegyptiacus": [521, 1242, 491, 224]
+      }
+    },
+    {
+      "src": "scale/b.webp",
+      "width": 1024,
+      "height": 1536,
+      "frames": {
+        "dilophosaurus-wetherilli": [35, 89, 436, 202],
+        "therizinosaurus-cheloniformis": [544, 24, 431, 276],
+        "pachycephalosaurus-wyomingensis": [23, 366, 443, 243],
+        "styracosaurus-albertensis": [537, 333, 463, 279],
+        "protoceratops-andrewsi": [27, 678, 441, 210],
+        "corythosaurus": [524, 653, 468, 240],
+        "lambeosaurus": [16, 927, 466, 259],
+        "edmontosaurus-annectens": [504, 983, 507, 199],
+        "amargasaurus": [14, 1253, 480, 234],
+        "sauropelta-edwardsorum": [518, 1291, 484, 195]
+      }
+    },
+    {
+      "src": "scale/c.webp",
+      "width": 1024,
+      "height": 1536,
+      "frames": {
+        "suchomimus": [15, 94, 484, 170],
+        "eocarcharia-dinops": [527, 79, 483, 186],
+        "inostrancevia-alexandri": [16, 380, 478, 197],
+        "anteosaurus-magnificus": [527, 379, 481, 193],
+        "edaphosaurus-pogonias": [17, 655, 472, 215],
+        "scutosaurus-karpinskii": [534, 669, 465, 201],
+        "rhabdodon-priscus": [17, 944, 471, 235],
+        "plateosaurus-gracilis": [528, 936, 477, 242],
+        "archaeopteryx-lithographica": [17, 1265, 465, 194],
+        "postosuchus-kirkpatricki": [528, 1268, 484, 193]
+      }
+    },
+    {
+      "src": "scale/d.webp",
+      "width": 1024,
+      "height": 1536,
+      "frames": {
+        "sarcosuchus-imperator": [15, 134, 488, 88],
+        "purussaurus-brasiliensis": [537, 117, 467, 107],
+        "cryptoclidus-eurymerus": [22, 400, 461, 141],
+        "plesiosaurus-dolichodeirus": [532, 404, 470, 120],
+        "shastasaurus-sikanniensis": [16, 705, 477, 105],
+        "shonisaurus-popularis": [535, 690, 465, 151],
+        "basilosaurus": [17, 1029, 477, 64],
+        "dorudon": [540, 1019, 466, 89],
+        "ichthyosaurus-communis": [26, 1285, 466, 169],
+        "mosasaurus-hoffmanni": [521, 1305, 489, 132]
+      }
+    },
+    {
+      "src": "scale/e.webp",
+      "width": 1024,
+      "height": 1536,
+      "frames": {
+        "pterodactylus-antiquus": [28, 107, 452, 138],
+        "pteranodon-longiceps": [524, 70, 477, 187],
+        "quetzalcoatlus-northropi": [15, 332, 490, 271],
+        "rhamphorhynchus-muensteri": [526, 397, 476, 211],
+        "eudimorphodon-ranzii": [22, 686, 468, 201],
+        "peteinosaurus-zambellii": [530, 686, 471, 201],
+        "preondactylus-buffarinii": [30, 988, 454, 129],
+        "dimorphodon-macronyx": [528, 964, 473, 219],
+        "argentavis": [20, 1299, 478, 141],
+        "pelagornis": [522, 1322, 486, 89]
+      }
+    },
+    {
+      "src": "scale/f.webp",
+      "width": 1024,
+      "height": 1536,
+      "frames": {
+        "allosaurus-fragilis": [22, 100, 476, 186],
+        "carnotaurus-sastrei": [528, 99, 473, 187],
+        "iguanodon-bernissartensis": [22, 389, 476, 200],
+        "plateosaurus-trossingensis": [527, 367, 473, 226],
+        "apatosaurus-louisae": [18, 695, 482, 171],
+        "camarasaurus-lentus": [524, 662, 477, 213],
+        "ceratosaurus-nasicornis": [17, 983, 476, 194],
+        "megalosaurus-bucklandii": [522, 983, 484, 194],
+        "coelophysis-bauri": [16, 1292, 482, 188],
+        "deinonychus-antirrhopus": [530, 1276, 474, 211]
+      }
+    },
+    {
+      "src": "scale/g.webp",
+      "width": 1024,
+      "height": 1536,
+      "frames": {
+        "eoraptor-lunensis": [16, 81, 459, 184],
+        "herrerasaurus-ischigualastensis": [518, 77, 490, 192],
+        "eodromaeus-murphi": [44, 388, 424, 185],
+        "saturnalia-tupiniquim": [539, 358, 459, 216],
+        "riojasaurus-incertus": [11, 667, 486, 196],
+        "kentrosaurus-aethiopicus": [532, 661, 475, 210],
+        "liliensternus-liliensterni": [16, 959, 473, 210],
+        "torvosaurus-tanneri": [518, 962, 498, 207],
+        "mamenchisaurus-hochuanensis": [521, 1248, 491, 242]
+      }
+    },
+    {
+      "src": "scale/h.webp",
+      "width": 1024,
+      "height": 1536,
+      "frames": {
+        "deinocheirus-mirificus": [23, 50, 471, 244],
+        "oviraptor-philoceratops": [559, 53, 417, 237],
+        "argentinosaurus-huinculensis": [10, 346, 492, 239],
+        "psittacosaurus-mongoliensis": [541, 387, 448, 181],
+        "carcharodontosaurus": [11, 684, 489, 183],
+        "giganotosaurus": [524, 685, 491, 178],
+        "albertosaurus": [11, 976, 490, 196],
+        "baryonyx": [524, 977, 489, 194],
+        "shunosaurus": [14, 1289, 485, 179],
+        "euoplocephalus": [525, 1295, 484, 169]
+      }
+    },
+    {
+      "src": "scale/i.webp",
+      "width": 1024,
+      "height": 1536,
+      "frames": {
+        "stenonychosaurus": [19, 65, 463, 207],
+        "tenontosaurus": [524, 106, 485, 159],
+        "scelidosaurus": [20, 404, 473, 165],
+        "falcarius": [530, 341, 469, 246],
+        "australovenator": [15, 688, 484, 194],
+        "skorpiovenator": [526, 676, 484, 213],
+        "saurolophus": [16, 967, 479, 223],
+        "guanlong": [529, 954, 476, 236],
+        "monolophosaurus": [16, 1292, 483, 197],
+        "marshosaurus": [527, 1304, 482, 185]
+      }
+    },
+    {
+      "src": "scale/j.webp",
+      "width": 1024,
+      "height": 1536,
+      "frames": {
+        "borealopelta": [22, 118, 468, 154],
+        "einiosaurus": [538, 34, 447, 251],
+        "thecodontosaurus-antiquus": [23, 384, 467, 182],
+        "huayangosaurus-taibaii": [537, 361, 460, 206],
+        "sinosauropteryx-prima": [25, 675, 459, 197],
+        "pyroraptor-olympius": [527, 649, 473, 223],
+        "chindesaurus-bryansmalli": [22, 975, 474, 177],
+        "microraptor-gui": [527, 957, 474, 196],
+        "pachyrhinosaurus-canadensis": [22, 1247, 457, 247],
+        "udanoceratops": [522, 1276, 478, 209]
+      }
+    },
+    {
+      "src": "scale/k.webp",
+      "width": 1024,
+      "height": 1536,
+      "frames": {
+        "gomphotherium": [35, 62, 447, 239],
+        "megacerops": [539, 71, 458, 229],
+        "ambulocetus": [16, 422, 480, 145],
+        "diprotodon": [546, 359, 445, 244],
+        "thylacoleo": [18, 674, 478, 206],
+        "bobr-obrovsky": [528, 686, 474, 194],
+        "macrauchenia": [61, 925, 403, 281],
+        "rugosodon-eurasiaticus": [529, 1003, 462, 153],
+        "spinolestes-xenarthrosus": [18, 1284, 477, 189],
+        "mamut-srstnaty": [551, 1240, 452, 266]
+      }
+    },
+    {
+      "src": "scale/l.webp",
+      "width": 1024,
+      "height": 1536,
+      "frames": {
+        "liopleurodon-ferox": [11, 112, 489, 151],
+        "nothosaurus-mirabilis": [522, 97, 491, 157],
+        "palaeophis-colossaeus": [10, 433, 490, 60],
+        "amblyrhynchus-cristatus": [522, 379, 491, 154],
+        "archelon-ischyros": [21, 658, 477, 224],
+        "dimetrodon-grandis": [523, 635, 485, 228],
+        "estemmenosuchus-uralensis": [21, 935, 466, 236],
+        "fossiomanus-sinensis": [530, 990, 467, 141],
+        "placerias-hesternus": [18, 1259, 476, 223],
+        "haptodus-garnettensis": [523, 1312, 488, 110]
+      }
+    },
+    {
+      "src": "scale/m.webp",
+      "width": 1024,
+      "height": 1536,
+      "frames": {
+        "ichthyostega-stensioei": [26, 124, 458, 147],
+        "acanthostega-gunnari": [536, 155, 459, 104],
+        "greererpeton-burkemorani": [24, 470, 462, 68],
+        "crassigyrinus-scoticus": [531, 435, 471, 129],
+        "diplocaulus-magnicornis": [21, 711, 466, 137],
+        "mastodonsaurus-giganteus": [532, 724, 471, 120],
+        "eryops-megacephalus": [21, 992, 469, 168],
+        "metoposaurus-krasiejowensis": [531, 1020, 472, 114],
+        "hylonomus-lyelli": [20, 1318, 462, 127],
+        "petrolacosaurus-kansensis": [531, 1309, 465, 136]
+      }
+    },
+    {
+      "src": "scale/n.webp",
+      "width": 1024,
+      "height": 1536,
+      "frames": {
+        "mesosaurus-tenuidens": [12, 155, 466, 89],
+        "megalania": [530, 120, 480, 140],
+        "simosuchus-clarki": [21, 412, 451, 158],
+        "opisthiamimus-gregori": [531, 393, 471, 171],
+        "hyperodapedon-gordoni": [13, 693, 461, 180],
+        "meiolania-platyceps": [533, 686, 470, 186],
+        "mourasuchus-atopus": [11, 1029, 477, 104],
+        "deinosuchus-riograndensis": [519, 1005, 495, 136],
+        "boverisuchus-vorax": [11, 1275, 480, 187],
+        "voay-robustus": [519, 1297, 491, 149]
+      }
+    },
+    {
+      "src": "scale/o.webp",
+      "width": 1024,
+      "height": 1536,
+      "frames": {
+        "beelzebufo-ampinga": [48, 35, 429, 263],
+        "leiopelma-waitomoensis": [587, 96, 370, 202],
+        "notobatrachus-degiustoi": [70, 358, 378, 236],
+        "incilius-periglenes": [586, 374, 371, 214],
+        "rheobatrachus-silus": [49, 664, 410, 225],
+        "inkayacu-paracasensis": [521, 692, 486, 170],
+        "hieraaetus-moorei": [36, 940, 408, 272],
+        "hovasaurus-boulei": [516, 1010, 494, 157]
+      }
+    },
+    {
+      "src": "scale/p.webp",
+      "width": 1024,
+      "height": 1536,
+      "frames": {
+        "arandaspis-prionotolepis": [22, 135, 462, 77],
+        "birkenia-elegans": [540, 137, 457, 74],
+        "entelognathus-primordialis": [19, 389, 467, 153],
+        "qilinyu-rostrata": [539, 376, 464, 203],
+        "dunkleosteus-terrelli": [17, 664, 464, 198],
+        "bothriolepis-canadensis": [28, 976, 444, 185],
+        "eusthenopteron-foordi": [539, 982, 464, 154],
+        "cladoselache-fyleri": [27, 1281, 463, 168]
+      }
+    },
+    {
+      "src": "scale/q.webp",
+      "width": 1024,
+      "height": 1536,
+      "frames": {
+        "saurichthys-curionii": [543, 126, 459, 92],
+        "haikouichthys-ercaicunensis": [35, 429, 445, 76],
+        "knightia-eocaena": [545, 385, 448, 166],
+        "sacabambaspis-janvieri": [28, 722, 456, 93],
+        "leedsichthys-problematicus": [533, 695, 468, 147],
+        "diplomystus-dentatus": [34, 956, 451, 211],
+        "oncorhynchus-rastrosus": [537, 976, 464, 169],
+        "metaspriggina-walcotti": [28, 1322, 455, 87],
+        "acanthodes-bronni": [532, 1293, 466, 152]
+      }
+    },
+    {
+      "src": "scale/r.webp",
+      "width": 1024,
+      "height": 1536,
+      "frames": {
+        "potanichthys-xingyiensis": [18, 75, 471, 229],
+        "oncorhynchus-keta": [534, 113, 474, 155],
+        "bandringa-rayi": [15, 437, 480, 120],
+        "thrissops-formosus": [532, 406, 477, 172],
+        "xenacanthus-decheni": [15, 722, 477, 106],
+        "ptychodus-decurrens": [529, 678, 480, 197],
+        "psephurus-gladius": [16, 1006, 478, 136],
+        "akmonistion-zangerli": [531, 978, 478, 175],
+        "megapiranha-paranensis": [23, 1252, 462, 215],
+        "triodus-sessilis": [537, 1271, 465, 171]
+      }
+    },
+    {
+      "src": "scale/s.webp",
+      "width": 1024,
+      "height": 1536,
+      "frames": {
+        "aspidorhynchus-acutirostris": [28, 136, 464, 85],
+        "heliobatis-radians": [528, 69, 460, 214],
+        "pikaia-gracilens": [25, 438, 471, 82],
+        "promissum-pulchrum": [526, 443, 474, 70],
+        "shankouclava-anningense": [24, 693, 472, 134],
+        "priscomyzon-riniensis": [530, 721, 471, 92],
+        "myxinikela-siroka": [22, 1035, 471, 64],
+        "yanliaomyzon-occisor": [529, 1032, 479, 60],
+        "tethymyxine-tapirostrum": [26, 1335, 466, 74],
+        "smilodon": [539, 1260, 455, 228]
+      }
+    },
+    {
+      "src": "scale/u.webp",
+      "width": 1024,
+      "height": 1536,
+      "frames": {
+        "marrella-splendens": [54, 85, 412, 197],
+        "isotelus-rex": [544, 103, 443, 169],
+        "asaphus-kowalewskii": [49, 367, 423, 185],
+        "eurypterus-remipes": [543, 393, 446, 150],
+        "acutiramus-bohemicus": [30, 651, 445, 182],
+        "jaekelopterus-rhenaniae": [533, 660, 461, 171],
+        "arthropleura-armata": [26, 998, 465, 106],
+        "pulmonoscorpius-kirktonensis": [550, 922, 445, 231],
+        "triamyxa-coprolithica": [64, 1256, 410, 201],
+        "protoischnurus-axelrodorum": [544, 1291, 451, 148]
+      }
+    },
+    {
+      "src": "scale/v.webp",
+      "width": 1024,
+      "height": 1536,
+      "frames": {
+        "eophyllium-messelensis": [37, 84, 446, 203],
+        "copris-pristinus": [555, 70, 402, 217],
+        "proplebeia-dominicana": [48, 384, 425, 199],
+        "sidneyia-inexpectans": [534, 397, 450, 165],
+        "eldredgeops-rana": [38, 667, 413, 202],
+        "labidura-herculeana": [525, 674, 471, 178],
+        "melanoplus-spretus": [32, 945, 456, 209],
+        "cambroraster-falcatus": [524, 971, 473, 157],
+        "bohemolichas-incola": [38, 1245, 417, 221],
+        "megamonodontium-mccluskyi": [537, 1242, 447, 231]
+      }
+    },
+    {
+      "src": "scale/w.webp",
+      "width": 1024,
+      "height": 1536,
+      "frames": {
+        "calymene-blumenbachii": [39, 80, 441, 184],
+        "prolimulus-woodwardi": [528, 76, 464, 171],
+        "anomalocaris-canadensis": [25, 381, 468, 153],
+        "opabinia-regalis": [530, 381, 469, 135],
+        "hallucigenia-sparsa": [28, 637, 463, 221],
+        "wiwaxia-corrugata": [536, 620, 463, 237],
+        "aegirocassis-benmoulai": [23, 944, 460, 196],
+        "endoceras-proteiforme": [529, 990, 472, 121],
+        "ottoia-prolifica": [23, 1258, 467, 139],
+        "paradoryphoribius-chronocaribbeus": [536, 1226, 455, 203]
+      }
+    },
+    {
+      "src": "scale/x.webp",
+      "width": 1024,
+      "height": 1536,
+      "frames": {
+        "pentamerus-oblongus": [42, 49, 426, 238],
+        "calceola-sandalina": [554, 64, 436, 222],
+        "esconites-zelus": [27, 397, 450, 135],
+        "campanile-giganteum": [542, 394, 454, 136],
+        "clypeaster-altus": [39, 638, 428, 261],
+        "ctenorhabdotus-capulus": [543, 640, 448, 251],
+        "plumulites-bengtsoni": [25, 1011, 454, 116],
+        "furcaster-palaeozoicus": [555, 924, 442, 260],
+        "dendropupa-vetusta": [37, 1290, 422, 166],
+        "colospongia-dubia": [542, 1274, 446, 164]
+      }
+    },
+    {
+      "src": "scale/y.webp",
+      "width": 1024,
+      "height": 1536,
+      "frames": {
+        "pygope-diphya": [81, 53, 358, 239],
+        "nipponites-mirabilis": [557, 64, 404, 211],
+        "cristatella-mucedo": [28, 412, 460, 134],
+        "paleothyris-acadiana": [522, 409, 483, 132],
+        "anurognathus-ammoni": [17, 699, 481, 142],
+        "tapejara-wellnhoferi": [525, 626, 482, 234],
+        "tupandactylus-navigans": [14, 920, 485, 252],
+        "caelestiventus-hanseni": [518, 968, 498, 182],
+        "nosorozec-srstnaty": [33, 1245, 467, 228],
+        "camptosaurus-dispar": [517, 1279, 490, 189]
+      }
+    },
+    {
+      "src": "scale/t.webp",
+      "width": 1024,
+      "height": 1536,
+      "frames": {
+        "gigatitan-vulgaris": [15, 39, 486, 250],
+        "meganeura-monyi": [534, 81, 468, 220],
+        "meganeuropsis-permiana": [11, 373, 490, 220],
+        "titanomyrma-gigantea": [529, 341, 477, 256],
+        "dunbaria-fasciipennis": [15, 641, 482, 266],
+        "protobuthus-ziliolii": [528, 705, 479, 158],
+        "pseudopulex-jurassicus": [67, 958, 389, 238],
+        "santanmantis-axelrodi": [548, 957, 448, 242],
+        "chimerarachne-yingi": [26, 1315, 465, 169],
+        "vulcanidris-cratensis": [533, 1276, 468, 208]
+      }
+    },
+    {
+      "src": "scale/z.webp",
+      "width": 1024,
+      "height": 1536,
+      "frames": {
+        "titanoboa": [8, 131, 1005, 73],
+        "wonambi-naracoortensis": [8, 420, 1003, 59],
+        "tiktaalik-roseae": [14, 630, 999, 157],
+        "edestus-heinrichi": [10, 864, 999, 287],
+        "helicoprion-bessonowi": [13, 1208, 999, 291]
+      }
+    }
+  ]
+}

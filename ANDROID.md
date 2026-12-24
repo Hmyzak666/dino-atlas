@@ -1,4 +1,6 @@
-> Aktuální pracovní verze **1.1.0 (1010032)** obsahuje 445 zvířat a 445 ilustrací. [Sestavení z telefonu na GitHubu](docs/BUILD-ON-GITHUB.md).
+> Pracovní verze **1.1.0 (1010033)** obsahuje 445 zvířat, 24 portrétů a 26 obrazových souborů pro 249 zvířat ve společném měřítku. [Sestavení z telefonu na GitHubu](docs/BUILD-ON-GITHUB.md).
+
+Pro uložení porovnání si uživatel vybere cílový soubor přes systémové okno Androidu. Rozhraní `DinoExport` přijímá z místní stránky PNG 1800 × 1040 px. Oprávnění aplikace se nemění. Při zkoušce na telefonu zkontroluj uložení i zrušení dialogu, popisky v obrázku, čtení karet vývoje a návrat systémovým tlačítkem Zpět.
 
 > Aktuální zdroje: **1.1.0, build 1010002, 132 zvířat**. [Stav a návod](docs/CENOZOIC-BATCH02.md). APK se připraví až po dokončení všech zvířat.
 

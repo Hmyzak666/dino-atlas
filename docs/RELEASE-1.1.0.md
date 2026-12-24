@@ -1,6 +1,23 @@
 # Dino Atlas 1.1.0 — souhrn novinek
 
-**20. 12. 2026.** Verze 1.1.0 (1010032) má 445 zvířat a 445 ilustrací. [Devět zvířat z pexesa](#galerie-31) přibylo v sestavení 1010031.
+**24. 12. 2026 · sestavení 1010033** obsahuje původních 445 zvířat a novou samostatnou sekci s 24 kartami. [Devět zvířat z pexesa](#galerie-31) přibylo v sestavení 1010031.
+
+## Vývoj člověka
+
+- Na **Časové ose** vyber jednu ze 41 zastávek mezi dobou před sedmi miliony let a dneškem. Zkratka **Lucy** ukáže dobu, kdy žila. U doby před 28 tisíci lety najdeš Dolní Věstonice a odkaz na mamuta v atlasu.
+- **Rodokmen** ukazuje větvení našich nejbližších příbuzných podle DNA. Přerušované čáry seskupují starší nálezy s nejistou příbuzností. Zvýraznění znamená překryv v čase. Dvě současně žijící populace mohly obývat různé kontinenty.
+- Ve **Všech kartách** funguje hledání bez diakritiky. Karty obsahují nálezy, informace o životě, nástrojích a potravě, dostupné tělesné rozměry, nejistoty a zdroje. Kde je známá výška, lze ji srovnat se 180 nebo 110 cm. Kartu si můžeš nechat přečíst.
+- Portréty jsou ilustrativní rekonstrukce vytvořené s pomocí AI. Vzhled je do značné míry hypotetický. Denisované mají kartu jako populace. Datace jsou přibližné a vycházejí ze známých nálezů a odhadů.
+
+## Zvířata vedle sebe
+
+1. Na kartě zvířete klepni na **Porovnat zvířata**. Volba **Jen dvojice do společného obrázku** omezí nabídku na zvířata s připravenou ilustrací a rozměrem.
+2. Vyber druhé zvíře. Vyzkoušej třeba tyranosaura a triceratopse nebo mamuta a smilodona. Mezi realistickou rekonstrukcí a siluetami můžeš přepínat i po přiblížení. Obrázkem se dá posouvat prstem. Postavu dospělého nebo dítěte můžeš vypnout.
+3. **Uložit obrázek PNG** uloží celou scénu 1800 × 1040 px včetně jmen, uvedených rozměrů a měřítka i při přiblížení. V Androidu vybereš cílovou složku.
+
+Pro 249 zvířat včetně všech 32 z pexesa je připraveno 30 876 dvojic. Základem je 233 dřívějších rozměrů a 16 doplňků se zdroji. U pěti z nich je délka zvlášť nejistá a slouží jen jako příklad. U 196 zvířat půjde zatím porovnat údaje na kartách bez společné ilustrace.
+
+Měřítko vychází z délky, rozpětí křídel nebo výšky v kohoutku podle popisku. Pozice těla a zakřivení ocasu mohou ovlivnit znázornění. Samostatné obrázky jsou rekonstrukce s pomocí AI. U mimořádně velkých rozdílů označuje poloha šipky i živočicha menšího než bod výsledného obrázku.
 
 ## Galerie a vyhledávání
 

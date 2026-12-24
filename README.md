@@ -1,3 +1,5 @@
+> **24. 12. 2026 · Dino Atlas 1.1.0 (1010033)** přidává [Vývoj člověka a společné porovnání](docs/RELEASE-1.1.0.md#vývoj-člověka). V nové sekci najdeš 24 karet, časovou osu a rodokmen. Z 445 zvířat lze 249 postavit vedle sebe v měřítku, přepnout na siluety a uložit jako PNG.
+
 > **20. 12. 2026 · Dino Atlas 1.1.0 (1010032)** zachová napsaný text po vymazání filtrů. Přibylo listování a promítání v galerii, porovnání dvojic, historie a kvíz z vlastního výběru. [Ovládání a příklady](docs/RELEASE-1.1.0.md#galerie-a-vyhledávání)
 
 > **20. 12. 2026 · Dino Atlas 1.1.0 (1010031)** má 445 zvířat a 445 ilustrací. Do vyhledávání napiš **pexeso** a uvidíš 32 karet podle hry MFP Dino. Devět druhů má novou českou kartu i ilustraci. [Galerie 31](docs/RELEASE-1.1.0.md#galerie-31)

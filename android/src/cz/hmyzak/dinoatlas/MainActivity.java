@@ -92,6 +92,7 @@ public final class MainActivity extends Activity {
         // Only packaged, escaped application content can reach this interface.
         // External resources and navigations are blocked below.
         atlas.addJavascriptInterface(new SpeechBridge(), "DinoSpeech");
+        atlas.addJavascriptInterface(new ImageBridge(), "DinoExport");
         atlas.setWebViewClient(new WebViewClient() {
             @Override public void onPageStarted(WebView view, String url, Bitmap icon) {
                 stopReading();
@@ -128,6 +129,80 @@ public final class MainActivity extends Activity {
         }
         if (state == null || atlas.restoreState(state) == null) atlas.loadUrl(START);
     }
+
+    // BEGIN PNG export
+    private static final int EXPORT_PNG = 301;
+    private byte[] pendingImage;
+
+    private void exportStatus(String message) {
+        if (destroyed || atlas == null) return;
+        atlas.evaluateJavascript("window.dispatchEvent(new CustomEvent('dinoatlas-export',{detail:"
+                + JSONObject.quote(message) + "}));", null);
+    }
+
+    public final class ImageBridge {
+        @JavascriptInterface public void savePng(String encoded, String name) {
+            // Validate off the UI thread. Only accept the atlas comparison canvas.
+            if (encoded == null || encoded.length() > 12000000 || !encoded.startsWith("iVBORw0KGgo")
+                    || name == null || !name.matches("Dino-Atlas-[a-z0-9-]{1,140}[.]png")) return;
+            try {
+                byte[] png = android.util.Base64.decode(encoded, android.util.Base64.NO_WRAP);
+                android.graphics.BitmapFactory.Options info = new android.graphics.BitmapFactory.Options();
+                info.inJustDecodeBounds = true;
+                android.graphics.BitmapFactory.decodeByteArray(png, 0, png.length, info);
+                if (info.outWidth != 1800 || info.outHeight != 1040 || !"image/png".equals(info.outMimeType)) {
+                    ui.post(() -> exportStatus("Obrázek nemá očekávaný formát."));
+                    return;
+                }
+                ui.post(() -> chooseDestination(png, name));
+            } catch (IllegalArgumentException invalid) {
+                ui.post(() -> exportStatus("Obrázek se nepodařilo načíst."));
+            }
+        }
+    }
+
+    private void chooseDestination(byte[] png, String name) {
+        if (destroyed || isFinishing() || atlas == null || atlas.getUrl() == null
+                || !isLocal(Uri.parse(atlas.getUrl())) || pendingImage != null) return;
+        pendingImage = png;
+        try {
+            android.content.Intent intent = new android.content.Intent(android.content.Intent.ACTION_CREATE_DOCUMENT)
+                    .addCategory(android.content.Intent.CATEGORY_OPENABLE)
+                    .setType("image/png")
+                    .putExtra(android.content.Intent.EXTRA_TITLE, name);
+            startActivityForResult(intent, EXPORT_PNG);
+        } catch (RuntimeException unavailable) {
+            pendingImage = null;
+            exportStatus("Výběr souboru se nepodařilo otevřít.");
+        }
+    }
+
+    @Override protected void onActivityResult(int requestCode, int resultCode, android.content.Intent data) {
+        super.onActivityResult(requestCode, resultCode, data);
+        if (requestCode != EXPORT_PNG) return;
+        byte[] png = pendingImage;
+        pendingImage = null;
+        if (resultCode != RESULT_OK) {
+            exportStatus("Ukládání zrušeno.");
+            return;
+        }
+        Uri destination = data == null ? null : data.getData();
+        if (png == null || destination == null || !"content".equals(destination.getScheme())) {
+            exportStatus("Zkus obrázek uložit znovu.");
+            return;
+        }
+        new Thread(() -> {
+            try (java.io.OutputStream stream = getContentResolver().openOutputStream(destination, "w")) {
+                if (stream == null) throw new IOException("Missing output stream");
+                stream.write(png);
+            } catch (IOException | RuntimeException error) {
+                ui.post(() -> exportStatus("Obrázek se nepodařilo uložit."));
+                return;
+            }
+            ui.post(() -> exportStatus("Obrázek je uložený."));
+        }, "DinoAtlasExport").start();
+    }
+    // END PNG export
 
     public final class SpeechBridge {
         @JavascriptInterface public void read(String text, String requestId) {
@@ -301,6 +376,7 @@ public final class MainActivity extends Activity {
             reader = null;
         }
         if (atlas != null) {
+            atlas.removeJavascriptInterface("DinoExport");
             atlas.removeJavascriptInterface("DinoSpeech");
             ((FrameLayout)atlas.getParent()).removeView(atlas);
             atlas.stopLoading();
