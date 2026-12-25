@@ -155,7 +155,8 @@
       "kind": "height",
       "note": "Ukázková výška v rozmezí 1,4 až 2,4 m. Hodně záleží na držení krku.",
       "url": "https://www.paleosarium.com/phorusrhacos/",
-      "spanFraction": 1.0
+      "spanFraction": 1.0,
+      "exampleOnly": true
     },
     "velejelen": {
       "valueM": 3.1,
@@ -666,6 +667,134 @@
       "kind": "length",
       "note": "Rozměr konkrétního exempláře se zachovaným ocasním hrotem.",
       "url": "https://www.sothebys.com/en/buy/auction/2026/natural-history/horseshoe-crab-fossil-with-trackway",
+      "spanFraction": 1.0
+    },
+    "platybelodon": {
+      "valueM": 2.8,
+      "kind": "shoulder",
+      "note": "Odhad pro velkého zástupce rodu Platybelodon. Výška se měří u předních nohou po vrchol hřbetu. Podíl tohoto rozměru na kresbě je orientační.",
+      "url": "https://www.enchantedlearning.com/subjects/mammals/extinct/Platybelodon.shtml",
+      "spanFraction": 0.94
+    },
+    "samotherium": {
+      "valueM": 2.3,
+      "kind": "shoulder",
+      "note": "Odhad pro Samotherium boissieri. Krk a hlava sahaly nad hřbet. Výška se měří u předních nohou po vrchol hřbetu. Podíl tohoto rozměru na kresbě je orientační.",
+      "url": "https://nixillustration.com/science-illustration/2026/samotherium/",
+      "spanFraction": 0.68
+    },
+    "amphicyon": {
+      "valueM": 0.65,
+      "kind": "shoulder",
+      "note": "Model podle rekonstrukce mladé samice. Jiné druhy tohoto rodu mohly být mnohem větší. Výška se měří u předních nohou po vrchol hřbetu. Podíl tohoto rozměru na kresbě je orientační.",
+      "url": "https://en.wikipedia.org/wiki/Amphicyon",
+      "spanFraction": 0.89
+    },
+    "hyaenodon": {
+      "valueM": 0.9,
+      "kind": "shoulder",
+      "note": "Příklad zástupce rodu Hyaenodon o hmotnosti kolem 70 kg. Výška se měří u předních nohou po vrchol hřbetu. Podíl tohoto rozměru na kresbě je orientační.",
+      "url": "https://utheses.univie.ac.at/thesis/16881#page=182",
+      "spanFraction": 0.9
+    },
+    "entelodon": {
+      "valueM": 1.2,
+      "kind": "shoulder",
+      "note": "Jeden z modelů entelodonta. Výška různých druhů se lišila. Výška se měří u předních nohou po vrchol hřbetu. Podíl tohoto rozměru na kresbě je orientační.",
+      "url": "https://utheses.univie.ac.at/thesis/16881#page=182",
+      "spanFraction": 0.97
+    },
+    "chalicotherium": {
+      "valueM": 2.6,
+      "kind": "shoulder",
+      "note": "Odhad pro velkého zástupce rodu Chalicotherium. Výška se měří u předních nohou po vrchol hřbetu. Podíl tohoto rozměru na kresbě je orientační.",
+      "url": "https://www.scientificlib.com/en/Biology/Animalia/Chordata/Mammalia/Chalicotherium.html",
+      "spanFraction": 0.97,
+      "exampleOnly": true
+    },
+    "aepycamelus": {
+      "valueM": 4.0,
+      "kind": "shoulder",
+      "note": "Vysoký odhad pro Aepycamelus major podle floridského muzea. Pro ostatní druhy rodu nemusí platit. Výška se měří u předních nohou po vrchol hřbetu. Podíl tohoto rozměru na kresbě je orientační.",
+      "url": "https://www.floridamuseum.ufl.edu/florida-vertebrate-fossils/species/aepycamelus-major/",
+      "spanFraction": 0.74,
+      "exampleOnly": true
+    },
+    "hyracodon": {
+      "valueM": 0.8,
+      "kind": "shoulder",
+      "note": "Orientační výška drobného nosorožce rodu Hyracodon. Výška se měří u předních nohou po vrchol hřbetu. Podíl tohoto rozměru na kresbě je orientační.",
+      "url": "https://www.npshistory.com/publications/paleontology/grdtr-98-01.pdf#page=30",
+      "spanFraction": 0.94
+    },
+    "merycoidodon": {
+      "valueM": 0.32,
+      "kind": "shoulder",
+      "note": "Výška jedné rekonstruované kostry. Větší jedinci mohli mít jiné rozměry. Výška se měří u předních nohou po vrchol hřbetu. Podíl tohoto rozměru na kresbě je orientační.",
+      "url": "https://de.wikipedia.org/wiki/Merycoidodon",
+      "spanFraction": 0.96
+    },
+    "presbyornis-pervetus": {
+      "valueM": 1.0,
+      "kind": "height",
+      "note": "Když se narovnal, mohl být vysoký asi jeden metr.",
+      "url": "https://www.amnh.org/explore/ology/ology-cards/016-presbyornis-pervetus",
+      "spanFraction": 1.0
+    },
+    "megalochelys-sivalensis": {
+      "valueM": 2.0,
+      "kind": "carapace",
+      "note": "Horní část krunýře mohla měřit na délku kolem dvou metrů. Podíl tohoto rozměru na kresbě je orientační.",
+      "url": "https://www.kasekiken.jp/kaishi/kaishi_42%281%29/kasekiken_42%281%29_1-11.pdf#page=8",
+      "spanFraction": 0.73
+    },
+    "chunerpeton-tianyiense": {
+      "valueM": 0.115,
+      "kind": "snout",
+      "note": "U zkoumaných koster měřila vzdálenost od špičky čenichu k pánvi 2 až 11,5 cm. Ocas se do ní nepočítá. Podíl tohoto rozměru na kresbě je orientační.",
+      "url": "https://ivpp.cas.cn/sourcedb/zw/klt/kycg/gswxyj/202312/P020231011490593612048.pdf#page=3",
+      "spanFraction": 0.54
+    },
+    "yaksha-perettii": {
+      "valueM": 0.05,
+      "kind": "headBody",
+      "note": "Dospělé zvíře mohlo od čenichu po začátek ocasu měřit asi 5 cm. Podíl tohoto rozměru na kresbě je orientační.",
+      "url": "https://www.floridamuseum.ufl.edu/science/earliest-rapid-fire-tongue-found-in-amphibians/",
+      "spanFraction": 0.5
+    },
+    "pakasuchus-kapilimai": {
+      "valueM": 0.3,
+      "kind": "vent",
+      "note": "U typové kostry měří lebka 7 cm a vzdálenost od čenichu po kloaku 30 cm. Ocas pokračoval dál. Podíl tohoto rozměru na kresbě je orientační.",
+      "url": "https://sites.ohio.edu/oconnorp/PDFs/OConnor_etal_TZ_Croc_SuppInfoFinal.pdf",
+      "spanFraction": 0.56
+    },
+    "sphenofontis-velserae": {
+      "valueM": 0.221,
+      "kind": "tail",
+      "note": "Ocas měřil 22,1 cm. Lebka měla od špičky čenichu dozadu odhadem 2,8 cm. Podíl tohoto rozměru na kresbě je orientační.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8101455/",
+      "spanFraction": 0.47
+    },
+    "scelianoma-compacta": {
+      "valueM": 0.009,
+      "kind": "eyeWing",
+      "note": "Od předního okraje oka po konec krovek měřil samec 9 mm. Na šířku měl 3,2 mm. Podíl tohoto rozměru na kresbě je orientační.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5345054/",
+      "spanFraction": 0.79
+    },
+    "walliserops-trifurcatus": {
+      "valueM": 0.074,
+      "kind": "length",
+      "note": "Jeden z exemplářů měří 7,4 cm od špičky trojzubce po konec posledního trnu.",
+      "url": "https://natuurtijdschriften.nl/pub/415334/GEA2004037003006.pdf#page=1",
+      "spanFraction": 1.0
+    },
+    "hercoceras-mirum": {
+      "valueM": 0.1,
+      "kind": "diameter",
+      "note": "Průměr schránek dospělých jedinců je 6,8 až 12,5 cm.",
+      "url": "https://onlinelibrary.wiley.com/doi/full/10.1111/j.1475-4983.2011.01089.x",
       "spanFraction": 1.0
     }
   },
@@ -1232,6 +1361,38 @@
         "isoxys-acutangulus": [516, 958, 492, 208],
         "pupilla-loessica": [183, 1207, 144, 295],
         "mesolimulus-walchi": [478, 1276, 538, 166]
+      }
+    },
+    {
+      "src": "scale/add-00.webp",
+      "width": 1024,
+      "height": 1536,
+      "frames": {
+        "platybelodon": [6, 53, 490, 263],
+        "samotherium": [589, 8, 342, 316],
+        "amphicyon": [4, 367, 500, 211],
+        "hyaenodon": [513, 373, 506, 201],
+        "entelodon": [5, 634, 494, 274],
+        "chalicotherium": [542, 618, 468, 291],
+        "aepycamelus": [52, 922, 380, 336],
+        "hyracodon": [10, 1277, 485, 251],
+        "merycoidodon": [518, 1299, 495, 212]
+      }
+    },
+    {
+      "src": "scale/add-df.webp",
+      "width": 1024,
+      "height": 1536,
+      "frames": {
+        "presbyornis-pervetus": [35, 14, 432, 339],
+        "megalochelys-sivalensis": [521, 15, 495, 329],
+        "chunerpeton-tianyiense": [20, 448, 475, 92],
+        "yaksha-perettii": [540, 452, 463, 80],
+        "pakasuchus-kapilimai": [11, 676, 495, 176],
+        "sphenofontis-velserae": [526, 693, 490, 142],
+        "scelianoma-compacta": [15, 927, 478, 262],
+        "walliserops-trifurcatus": [519, 922, 486, 254],
+        "hercoceras-mirum": [70, 1208, 374, 319]
       }
     }
   ]

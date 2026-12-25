@@ -70,14 +70,14 @@ for (const s of sheets) {
     frames.set(id,{box,measure});
   }
 }
-assert.equal(Object.keys(extra).length,93);
-assert.equal(Object.values(extra).filter(m=>m.exampleOnly).length,5);
+assert.equal(Object.keys(extra).length,111);
+assert.equal(Object.values(extra).filter(m=>m.exampleOnly).length,8);
 for(const [id,m] of Object.entries(extra)) {
   assert.ok(frames.has(id) && !animals.get(id).comparison && m.note.length>20,id);
   assert.equal(new URL(m.url).protocol,'https:');
   assert.ok(m.spanFraction>0 && m.spanFraction<=1);
 }
-assert.equal(frames.size,326);
+assert.equal(frames.size,344);
 for(const a of dinosaurs) assert.equal(frames.has(a.id),Boolean(a.comparison || extra[a.id]), a.id);
 const pexeso = searchCollections.find(s=>s.terms.includes('pexeso')).ids;
 assert.equal(pexeso.length,32);

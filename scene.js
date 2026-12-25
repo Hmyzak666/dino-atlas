@@ -10,6 +10,7 @@
     carapace:'Délka krunýře', standard:'Po kořen ocasu', colony:'Délka kolonie',
     diameter:'Průměr schránky', shellHeight:'Výška ulity', shellWidth:'Šířka schránky',
     snout:'Čenich až pánev', headBody:'Bez ocasu', tadpole:'Délka pulce',
+    eyeWing:'Oko až konec krovek', tail:'Délka ocasu', vent:'Čenich až kloaka',
     imprint:'Výška otisku', body:'Délka těla', preserved:'Délka fosilie'
   };
   const vertical = kind => ['shoulder','height','shellHeight','imprint'].includes(kind);

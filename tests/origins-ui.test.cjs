@@ -106,7 +106,7 @@ async function test(browser) {
   await page.evaluate(()=>{location.hash='dinosaurus/tyrannosaurus-rex';});
   await click('#compare-open');
   await $('#scale-only').check();
-  assert.equal(await $('[data-pair]').count(),325);
+  assert.equal(await $('[data-pair]').count(),343);
   await $('#compare-search').fill('triceratops');
   await click('[data-pair="triceratops-horridus"]');
   await $('#scene-canvas').waitFor();
