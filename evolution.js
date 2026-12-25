@@ -22,7 +22,7 @@
   function create({element, escapeHtml: esc, readControls, navigate}) {
     const $ = id => document.getElementById(id);
     let list, selected, loading, token = 0, scroll = 0, previousFocus;
-    let mode = 'time', ka = 90, term = '', human = 180, branch = '';
+    let compact = false, mode = 'time', ka = 90, term = '', human = 180, branch = '';
     const portrait = (c,lazy=true) => `<img width="1536" height="1024" ${lazy?'loading="lazy"':''} src="${esc(c.image)}" alt="Možná podoba · ${esc(c.name)}">`;
     const cardLink = c => `<a href="#vyvoj/${c.id}" class="origin-card" data-origin="${c.id}">
       ${portrait(c)}<span><strong>${esc(c.name)}</strong><i>${esc(c.scientific)}</i><small>${esc(c.place)}</small></span></a>`;
@@ -112,9 +112,10 @@
     function renderPath() {
       $('origin-content').innerHTML=`<h2>Cesta k nám</h2>
         <p>Co se postupně měnilo u našich předků? Porovnej si ukázky z různých dob. U starších druhů nevíme jistě, které patří mezi naše přímé předky.</p>
-        <ol class="origin-path">${milestones.map(([id,age,title,story])=>{
+        <button type="button" class="button" id="path-density" aria-controls="path-list" aria-pressed="${compact}">Stručná osa</button>
+        <ol id="path-list" class="origin-path${compact?' compact':''}">${milestones.map(([id,age,title,story])=>{
           const c=list.find(item=>item.id===id);
-          return `<li><strong>${age}</strong><h3>${title}</h3>
+          return `<li class="${c?'':'path-gap'}"><strong>${age}</strong><h3>${title}</h3>
             ${c?`<a href="#vyvoj/${id}" data-origin="${id}">${portrait(c)}<span>${esc(c.name)} ›</span></a>`:''}
             <p>${story}</p></li>`;
         }).join('')}</ol>
@@ -235,6 +236,12 @@
       if(!t||t.disabled)return;
       const d=t.dataset;
       if(t.id==='origin-retry') enter(location.hash);
+      if(t.id==='path-density'){
+        compact=!compact;
+        $('path-list').classList.toggle('compact',compact);
+        t.setAttribute('aria-pressed',String(compact));
+        return;
+      }
       if(t.hasAttribute('data-show-tree')){
         ka=90;
         element.querySelector('[data-origin-mode="tree"]').click();

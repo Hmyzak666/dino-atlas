@@ -50,6 +50,15 @@ async function test(browser) {
     assert.equal(await $('.origin-path a').count(),6);
     await checkWidth();
     await shot('origins-path-'+width);
+    await click('#path-density');
+    await checkWidth();
+    await shot('origins-compact-'+width);
+    await click('.origin-path [data-origin="homo-erectus"]');
+    await click('[data-card-step="1"]');
+    await page.waitForURL(/vyvoj\/homo-sapiens$/);
+    await click('#origin-back');
+    await $('.origin-path.compact').waitFor();
+    await click('#path-density');
     await click('[data-show-tree]');
     assert.equal(await $('.origin-leaf.living').count(),3);
     await $('.origin-dna').scrollIntoViewIfNeeded();
@@ -83,7 +92,7 @@ async function test(browser) {
   assert.equal(await $('[data-ka="3200"]').getAttribute('aria-pressed'),'true');
   await click('[data-origin-mode="list"]');
   assert.equal(await $('.origin-card').count(),24);
-  for (const [term,id] of [['clovek rozumny','homo-sapiens'],['clovek moudry','homo-sapiens'],['neandertalec','homo-neanderthalensis'],['clovek denisovsky','denisovane'],['denisovci','denisovane']]) {
+  for (const [term,id] of [['clovek rozumny','homo-sapiens'],['clovek moudry','homo-sapiens'],['neandertalec','homo-neanderthalensis'],['clovek denisovsky','denisovane'],['denisovci','denisovane'],['clovek naledi','homo-naledi'],['clovek hvezdny','homo-naledi']]) {
     await $('#origin-search').fill(term);
     assert.equal(await $('.origin-card[data-origin="'+id+'"]').count(),1);
   }

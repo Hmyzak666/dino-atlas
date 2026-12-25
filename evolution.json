@@ -614,7 +614,8 @@
     },
     {
       "id": "homo-naledi",
-      "name": "Člověk naledi",
+      "name": "Člověk hvězdný",
+      "aliases": ["člověk naledi"],
       "scientific": "Homo naledi",
       "group": "Další větve rodu Homo",
       "fromKa": 335,
@@ -633,6 +634,10 @@
       "note": "Odhady z více nálezů",
       "image": "portraits/homo-naledi.webp",
       "sources": [
+        [
+          "Živa · české názvy několika druhů člověka",
+          "https://www.ziva.avcr.cz/files/ziva/pdf/novy-pohled-na-nejstarsi-anatomicky-moderni-evropa.pdf"
+        ],
         [
           "Smithsonian · Homo naledi",
           "https://humanorigins.si.edu/evidence/human-fossils/species/homo-naledi"

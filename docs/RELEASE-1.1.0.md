@@ -2,8 +2,8 @@
 
 **25. 12. 2026 · sestavení 1010034**
 
-- **Vývoj člověka → Cesta k nám** ukazuje sedm zastávek od prvních stop lidské větve po dnešek. Klepnutím na portrét otevřeš kartu. Šipkami můžeš procházet šest vybraných karet. U dávných nálezů nedokážeme prokázat přímé předky.
-- Ve vyhledávání fungují i názvy člověk rozumný, neandertálec, člověk denisovský, denisovec a přezdívka Ardi.
+- **Vývoj člověka → Cesta k nám** ukazuje sedm zastávek od prvních stop lidské větve po dnešek. Volba **Stručná osa** ponechá vedle portrétů jen data a názvy. Klepnutím na portrét otevřeš kartu. Šipkami můžeš procházet šest vybraných karet. U dávných nálezů nedokážeme prokázat přímé předky.
+- Ve vyhledávání fungují i názvy člověk naledi, člověk rozumný, neandertálec, člověk denisovský, denisovec a přezdívka Ardi.
 - Ve společném měřítku lze zobrazit dalších 77 zvířat. U dílčích rozměrů obrázek uvádí, co se měřilo. Vysvětlení a zdroj najdeš pod obrázkem.
 
 **24. 12. 2026 · sestavení 1010033** obsahuje původních 445 zvířat a novou samostatnou sekci s 24 kartami. [Devět zvířat z pexesa](#galerie-31) přibylo v sestavení 1010031.

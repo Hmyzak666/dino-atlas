@@ -119,3 +119,10 @@
 .origin-path p {margin:0;line-height:1.55;}
 .origin-path a {float:left;width:min(43%,175px);margin:0 14px 6px 0;display:block;text-decoration:none;color:var(--accent);font-size:.9rem;font-weight:650;}
 .origin-path img {display:block;width:100%;height:auto;border-radius:12px;margin-bottom:5px;}
+#path-density[aria-pressed=true] {background:var(--accent);color:var(--on-accent);}
+.origin-path.compact li {padding:0 0 12px 16px;min-height:70px;}
+.origin-path.compact strong {display:block;font-size:.81rem;margin-left:68px;}
+.origin-path.compact h3,.origin-path.compact p {display:none;}
+.origin-path.compact .path-gap h3 {display:block;font-size:.94rem;margin:3px 0 0 68px;}
+.origin-path.compact a {float:none;width:100%;margin:0;min-height:44px;padding:4px 0 0 68px;}
+.origin-path.compact img {position:absolute;left:16px;top:0;width:58px;height:58px;object-fit:cover;border-radius:50%;}
