@@ -2,7 +2,7 @@
 """Build the offline app with the official Android SDK, without Gradle.
 
 project.json owns release metadata; android/ owns the native shell.
-Only the four root web files and database-referenced images enter the APK.
+Only the allowlisted web files and database-referenced artwork enter the APK.
 """
 import argparse
 from html.parser import HTMLParser
@@ -18,7 +18,8 @@ from zipfile import ZipFile, ZIP_DEFLATED
 
 ROOT = Path(__file__).resolve().parent
 ANDROID_NS = 'http://schemas.android.com/apk/res/android'
-WEB_FILES = ('index.html', 'style.css', 'app.js', 'dinosaurs.json')
+WEB_FILES = ('index.html', 'style.css', 'app.js', 'knowledge.js', 'dinosaurs.json',
+             'evolution.js', 'evolution.css', 'evolution.json', 'scene.js', 'scene.css', 'scale.json')
 JAVA_PATH = 'android/src/cz/hmyzak/dinoatlas/MainActivity.java'
 
 
@@ -101,6 +102,28 @@ def render_page(page, version, code):
     return result
 
 
+def additional_images(root):
+    origins, scale = (strict_json(root/name) for name in ('evolution.json', 'scale.json'))
+    if any(d.get('schemaVersion') != 1 for d in (origins, scale)):
+        raise ValueError('Invalid supplementary database version.')
+    portraits = [card['image'] for card in origins['cards']]
+    if any(c['image'] != 'portraits/'+c['id']+'.webp' for c in origins['cards']):
+        raise ValueError('Invalid portrait path.')
+    sheets = [sheet['src'] for sheet in scale['sheets']]
+    for folder, refs in (('portraits', portraits), ('scale', sheets)):
+        actual = {str(p.relative_to(root)) for p in (root/folder).rglob('*') if p.is_file()}
+        if not refs or len(refs) != len(set(refs)) or set(refs) != actual:
+            raise ValueError(folder + '/ must contain only referenced artwork, once per entry.')
+        for name in refs:
+            file = root/name
+            if not re.fullmatch(folder + r'/[a-z0-9-]+\.webp', name) or not file.resolve().is_relative_to(root.resolve()):
+                raise ValueError('Invalid supplementary artwork path: ' + name)
+            data = file.read_bytes()
+            if len(data) < 20 or data[:4] != b'RIFF' or data[8:12] != b'WEBP' or int.from_bytes(data[4:8], 'little') + 8 != len(data):
+                raise ValueError('Invalid or truncated WebP image: ' + name)
+            yield name
+
+
 def validate_inputs(root=ROOT):
     config = load_project(root)
     page = (root/'index.html').read_text(encoding='utf-8')
@@ -137,6 +160,7 @@ def validate_inputs(root=ROOT):
     actual = {str(p.relative_to(root)) for p in (root/'images').rglob('*') if p.is_file()}
     if images != actual:
         raise ValueError('images/ must contain only referenced artwork: ' + ', '.join(sorted(actual ^ images)))
+    images.update(additional_images(root))
     manifest = ET.parse(root/'android/AndroidManifest.xml').getroot()
     java = (root/JAVA_PATH).read_text(encoding='utf-8')
     package = re.search(r'^package ([a-z0-9.]+);', java)

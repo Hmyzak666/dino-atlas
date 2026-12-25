@@ -11,8 +11,13 @@
       document.documentElement.dataset.theme = localStorage.getItem('dinoatlas-theme') === 'dark' ? 'dark' : 'light';
     } catch (_) {}
   </script>
-  <link rel="stylesheet" href="./style.css?v=0.9.0-90001">
-  <script src="./app.js?v=0.9.0-90001" defer></script>
+  <link rel="stylesheet" href="./style.css?v=1.1.0-1010034">
+  <link rel="stylesheet" href="./evolution.css?v=1010034">
+  <link rel="stylesheet" href="./scene.css?v=1010034">
+  <script src="./evolution.js?v=1010034" defer></script>
+  <script src="./scene.js?v=1010034" defer></script>
+  <script src="./knowledge.js" defer></script>
+  <script src="./app.js?v=1.1.0-1010034" defer></script>
 </head>
 <body>
   <a href="#main" class="skip-link">Přejít na obsah</a>
@@ -26,10 +31,28 @@
     </div>
     <nav class="main-nav" aria-label="Hlavní navigace">
       <a href="#atlas" data-nav="atlas" aria-current="page">Atlas</a>
+      <a href="#vyvoj" data-nav="vyvoj">Vývoj člověka</a>
       <a href="#kviz" data-nav="kviz">Obrázkový kvíz</a>
     </nav>
   </header>
 
+
+  <main id="main" tabindex="-1">
+    <div id="load-state" class="load-state" role="status"><span class="eyebrow">Vítej v pravěku</span><p>Načítám atlas…</p></div>
+
+    <section id="origin-view" class="page" aria-label="Vývoj člověka" hidden></section>
+    <section id="atlas-view" class="page" aria-labelledby="atlas-title" hidden>
+      <div class="intro">
+        <h1 id="atlas-title">Objevuj pravěk.</h1>
+        <p id="atlas-intro">Dinosauři, ptakoještěři, mořští plazi i členovci. Objevuj, porovnávej a hraj.</p>
+      </div>
+      <div id="era-filters" aria-label="Geologická éra"></div>
+      <div id="period-filters" class="period-filters" role="group" aria-label="Geologické období">
+        <button type="button" data-period="triassic" aria-pressed="false">Trias</button>
+        <button type="button" data-period="jurassic" aria-pressed="false">Jura</button>
+        <button type="button" data-period="cretaceous" aria-pressed="false">Křída</button>
+        <button type="button" data-period="all" aria-pressed="true">Vše</button>
+      </div>
   <div class="category-wrap">
     <div id="category-filters" class="category-filters" role="group" aria-label="Vyber pravěká zvířata">
       <button type="button" data-category="dinosaur" aria-pressed="false">Dinosauři</button>
@@ -40,31 +63,30 @@
     </div>
   </div>
 
-  <main id="main" tabindex="-1">
-    <div id="load-state" class="load-state" role="status"><span class="eyebrow">Vítej v pravěku</span><p>Načítám atlas…</p></div>
-
-    <section id="atlas-view" class="page" aria-labelledby="atlas-title" hidden>
-      <div class="intro">
-        <h1 id="atlas-title">Objevuj pravěk.</h1>
-        <p id="atlas-intro">Dinosauři, ptakoještěři, mořští plazi i členovci. Objevuj, porovnávej a hraj.</p>
-      </div>
-      <label class="search-field" for="search">
-        <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg>
-        <input id="search" type="search" placeholder="Koho hledáš?" autocomplete="off" spellcheck="false" aria-label="Najdi pravěké zvíře podle názvu">
-      </label>
-      <div id="period-filters" class="period-filters" role="group" aria-label="Geologické období">
-        <button type="button" data-period="triassic" aria-pressed="false">Trias</button>
-        <button type="button" data-period="jurassic" aria-pressed="false">Jura</button>
-        <button type="button" data-period="cretaceous" aria-pressed="false">Křída</button>
-        <button type="button" data-period="all" aria-pressed="true">Vše</button>
-      </div>
       <div class="filter-toolbar">
-        <label class="diet-field" for="diet-filter"><span>Potrava</span><select id="diet-filter"><option value="all">Všechna</option><option value="herbivore">Býložravci</option><option value="carnivore">Masožravci</option><option value="omnivore">Všežravci</option><option value="unknown">Nejistá potrava</option></select></label>
+        <label class="diet-field" for="diet-filter"><span>Potrava</span><button id="diet-open" class="button" type="button" aria-haspopup="dialog">Všechna ▾</button><select id="diet-filter" hidden><option value="all">Všechna</option><option value="herbivore">Býložravci</option><option value="carnivore">Masožravci</option><option value="omnivore">Všežravci</option><option value="suspension-feeder">Filtrátoři</option><option value="other">Jiná potrava</option><option value="unknown">Nejistá potrava</option></select></label>
         <button id="favorites-filter" class="button button-quiet" type="button" aria-pressed="false">♡ Oblíbení <span id="favorites-count">0</span></button>
       </div>
-      <div class="section-heading"><div><h2 id="gallery-title">Prozkoumej atlas</h2><p id="result-count" role="status" aria-live="polite"></p></div><button id="random-button" class="button button-quiet" type="button" aria-label="Otevřít náhodné zvíře z vybraných výsledků">Náhodně ↗</button></div>
+      <div class="search-reset-row">
+      <div class="search-field">
+        <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg>
+        <div class="search-input-wrap"><input id="search" type="search" placeholder="Koho hledáš?" autocomplete="off" spellcheck="false" aria-label="Najdi pravěké zvíře podle názvu">
+        <button id="clear-search" type="button" aria-label="Vymazat hledání" hidden><span aria-hidden="true">×</span></button></div>
+      </div>
+      <button id="clear-filters" class="button button-primary" type="button">Vymazat filtry</button>
+      </div>
+      <div class="section-heading"><div><h2 id="gallery-title">Prozkoumej atlas</h2><p id="result-count" role="status" aria-live="polite"></p></div></div>
+      <div class="atlas-tools">
+        <button id="open-gallery" class="button" type="button" aria-haspopup="dialog">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="3"/><circle cx="9" cy="10" r="1.5"/><path d="m3 17 5-4 3 2 5-6 5 6"/></svg>Galerie
+        </button>
+        <button id="open-recent" class="button" type="button" aria-haspopup="dialog">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11a9 9 0 1 1 2.4 7M3 5v6h6m3-4v5l3 2"/></svg>Historie
+        </button>
+        <button id="random-button" class="button button-quiet" type="button" aria-label="Otevřít náhodné zvíře z vybraných výsledků"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h2c5 0 9 12 14 12h2m-4-4 4 4-4 4M3 18h2c2 0 3-2 5-4m4-5c2-2 3-3 5-3h2m-4-4 4 4-4 4"/></svg>Náhodně</button>
+      </div>
       <div id="gallery" class="gallery"></div>
-      <div id="empty-state" class="empty-state" hidden><h2>Tady zatím nikoho nenajdeme.</h2><p>Zkus jiné hledání nebo uprav filtry.</p><button id="clear-filters" class="button button-primary" type="button">Vymazat filtry</button></div>
+      <div id="empty-state" class="empty-state" hidden><h2>Tady zatím nikoho nenajdeme.</h2><p>Zkus jiné hledání nebo uprav filtry.</p></div>
       <a class="quiz-invitation" href="#kviz"><span class="quiz-invitation-icon" aria-hidden="true">?</span><span><strong>Poznáš je podle obrázku?</strong><span>Krátký kvíz, nápověda a něco nového k objevení.</span></span><span aria-hidden="true">→</span></a>
     </section>
 
@@ -72,6 +94,10 @@
 
     <section id="quiz-view" class="page quiz-page" aria-labelledby="quiz-title" hidden>
       <div class="intro"><span class="eyebrow" id="quiz-category">Hraj si a objevuj</span><h1 id="quiz-title">Kdo je na obrázku?</h1><p>Prohlédni si zvíře a vyber jeho jméno. Můžeš použít nápovědu a zkoušet to znovu.</p></div>
+      <div class="quiz-settings">
+        <label for="quiz-list">Výběr zvířat<select id="quiz-list"><option value="all">Celý atlas</option><option value="results">Výsledky z atlasu</option><option value="pexeso">Pexeso</option></select></label>
+        <label for="quiz-length">Otázky<select id="quiz-length"><option value="5">5</option><option value="10">10</option><option value="all">Vše</option></select></label>
+      </div>
       <div id="quiz-filters" aria-label="Vyber zvířata do kvízu"></div>
       <div id="quiz-content"></div>
     </section>
@@ -79,16 +105,74 @@
     <section id="not-found" class="page empty-state" hidden><h1>Tohle heslo tu zatím není.</h1><p>Vrať se do atlasu a vyber jiné zvíře.</p><a class="button button-primary" href="#atlas">Zpět do atlasu</a></section>
   </main>
 
-  <footer class="site-footer"><p><strong>Dino Atlas</strong><span>Ukázková verze · 0.9.0</span></p><p>Pracovní AI rekonstrukce. Zbarvení je ilustrativní; nejisté znaky vysvětluje detail.</p></footer>
+  <footer class="site-footer"><p><strong>Dino Atlas</strong><span>Ukázková verze · 1.1.0</span></p><p>Pracovní AI rekonstrukce. Zbarvení je ilustrativní; nejisté znaky vysvětluje detail.</p></footer>
   <div id="scroll-controls" class="scroll-controls" role="group" aria-label="Rychlý posun stránky" hidden>
+    <a id="detail-atlas" href="#atlas" aria-label="Zpět do atlasu" title="Zpět do atlasu" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H4m7-7-7 7 7 7"/></svg></a>
+    <button id="quick-search-open" type="button" aria-label="Rychlé vyhledávání" aria-haspopup="dialog"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="6"/><path d="m15 15 6 6"/></svg></button>
     <button id="scroll-up" type="button" data-scroll="up" aria-label="Na začátek stránky" title="Na začátek stránky"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20V4M5 11l7-7 7 7"/></svg></button>
     <button id="scroll-down" type="button" data-scroll="down" aria-label="Na konec stránky" title="Na konec stránky"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v16M5 13l7 7 7-7"/></svg></button>
   </div>
+  <dialog id="diet-dialog" class="atlas-dialog" aria-labelledby="diet-title"><header><h2 id="diet-title">Potrava</h2><button class="button" type="button" data-close-dialog>Zavřít ×</button></header><div id="diet-options" role="radiogroup" aria-label="Potrava"></div></dialog>
+  <dialog id="knowledge-dialog" class="atlas-dialog" aria-labelledby="knowledge-title"><header><h2 id="knowledge-title"></h2><button class="button" type="button" data-close-dialog>Zavřít ×</button></header><div id="knowledge-body"></div></dialog>
+  <dialog id="quick-search-panel" class="atlas-dialog" aria-labelledby="quick-search-title">
+    <header><h2 id="quick-search-title">Najdi zvíře</h2><button class="button" data-close-dialog type="button">Zavřít ×</button></header>
+    <div class="quick-input-wrap"><input id="quick-search" type="search" aria-label="Rychlé hledání zvířete" placeholder="Koho hledáš?" autocomplete="off"><button id="quick-clear" type="button" aria-label="Vymazat hledání">×</button></div>
+    <button id="quick-reset" class="button" type="button">Vymazat filtry</button><p id="quick-count" role="status"></p><div id="quick-results"></div>
+  </dialog>
+  <dialog id="recent-dialog" class="atlas-dialog" aria-labelledby="recent-title">
+    <header><h2 id="recent-title">Naposledy prohlížená zvířata</h2><button class="button" data-close-dialog type="button">Zavřít ×</button></header>
+    <div id="recent-list" class="animal-list"></div>
+    <button id="recent-clear" class="button" type="button">Vymazat historii</button>
+  </dialog>
+  <dialog id="compare-dialog" class="atlas-dialog" aria-labelledby="compare-title">
+    <header><h2 id="compare-title">Porovnání zvířat</h2><button class="button" data-close-dialog type="button">Zavřít ×</button></header>
+    <div id="compare-choose">
+      <label id="compare-label" for="compare-search">Vyber druhé zvíře</label>
+      <div class="quick-input-wrap">
+        <input id="compare-search" type="search" autocomplete="off" placeholder="Název zvířete" spellcheck="false">
+        <button id="compare-clear" type="button" aria-label="Vymazat hledání druhého zvířete" hidden>×</button>
+      </div>
+      <label id="scale-only-wrap"><input type="checkbox" id="scale-only"> Jen dvojice do společného obrázku</label>
+      <div id="compare-options" class="animal-list"></div>
+    </div>
+    <div id="compare-result" hidden>
+      <button class="button" type="button" id="compare-change">Vybrat jiné zvíře</button>
+      <div id="pair-scene" hidden></div>
+      <div id="compare-pair"></div>
+    </div>
+  </dialog>
   <dialog id="image-viewer" class="image-viewer" aria-labelledby="image-viewer-title" aria-describedby="image-viewer-hint">
-    <div class="image-viewer-header"><h2 id="image-viewer-title">Obrázek</h2><button id="image-viewer-close" class="button" type="button" autofocus>Zavřít <span aria-hidden="true">×</span></button></div>
-    <div id="image-viewer-stage" class="image-viewer-stage" tabindex="0" aria-label="Zvětšený obrázek. Přibliž dvěma prsty nebo tlačítky ve spodní části obrazovky."><img id="image-viewer-image" alt="" draggable="false"></div>
-    <div class="image-viewer-controls" role="group" aria-label="Přiblížení obrázku"><button id="image-zoom-out" class="button" type="button" aria-label="Oddálit obrázek">−</button><output id="image-zoom-level" aria-live="off">100 %</output><button id="image-zoom-in" class="button" type="button" aria-label="Přiblížit obrázek">+</button><button id="image-zoom-reset" class="button" type="button">Celý obrázek</button></div>
-    <p id="image-viewer-hint" class="image-viewer-hint">Dvěma prsty přibliž, jedním posouvej.</p>
+    <div class="image-viewer-header">
+      <div aria-live="polite" aria-atomic="true">
+        <span id="image-position"></span>
+        <h2 id="image-viewer-title">Obrázek</h2>
+      </div>
+      <button id="image-detail" class="button" type="button">Detail</button>
+      <button id="image-viewer-close" class="button" type="button" aria-label="Zavřít obrázek" autofocus>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+      </button>
+    </div>
+    <div id="image-viewer-stage" class="image-viewer-stage" tabindex="0" aria-label="Klepnutím skryješ nebo zobrazíš ovládání. Dvojím klepnutím změníš přiblížení."><img id="image-viewer-image" alt="" draggable="false"></div>
+    <div class="image-viewer-footer">
+      <p id="image-viewer-hint" class="image-viewer-hint"></p>
+      <p id="image-status" role="status"></p>
+      <div id="image-browse" role="group" aria-label="Listování obrázky">
+        <button id="image-prev" class="button" type="button" aria-label="Předchozí obrázek"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg></button>
+        <button id="image-play" class="button" type="button" aria-pressed="false">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path class="play" d="M6 4v16l13-8z"/><path class="pause" d="M8 5v14m8-14v14"/></svg><span>Promítat</span>
+        </button>
+        <button id="image-speech" class="button" type="button" aria-pressed="false" aria-label="Předčítat názvy zvířat">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9h4l5-5v16l-5-5H3zM16 9a5 5 0 0 1 0 6M19 6a9 9 0 0 1 0 12"/></svg><span>Číst názvy</span>
+        </button>
+        <button id="image-next" class="button" type="button" aria-label="Další obrázek"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></button>
+      </div>
+      <div class="image-viewer-controls" role="group" aria-label="Přiblížení obrázku">
+        <button id="image-zoom-out" class="button" type="button" aria-label="Oddálit obrázek"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/></svg></button>
+        <output id="image-zoom-level" aria-live="off">100 %</output>
+        <button id="image-zoom-in" class="button" type="button" aria-label="Přiblížit obrázek"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M12 5v14"/></svg></button>
+        <button id="image-zoom-reset" class="button" type="button">Celý obrázek</button>
+      </div>
+    </div>
   </dialog>
   <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
   <noscript><p class="load-state">Pro vyhledávání, detaily a kvíz je potřeba zapnutý JavaScript.</p></noscript>

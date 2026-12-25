@@ -1,0 +1,818 @@
+{
+  "schemaVersion": 1,
+  "cards": [
+    {
+      "id": "sahelanthropus-tchadensis",
+      "name": "Sahelantrop",
+      "scientific": "Sahelanthropus tchadensis",
+      "group": "Raní hominini",
+      "fromKa": 7000,
+      "toKa": 6000,
+      "place": "Střední Afrika · Čad",
+      "title": "Lebka z okraje pouště",
+      "lead": "Když se Toumaï rozhlížel po krajině dnešního Čadu, bývalo tam jezero a kolem něj rostly stromy. Nad očima měl nápadný kostěný val.",
+      "life": "Vědci zkoumají otvor, kudy z lebky vychází mícha. Jeho poloha a stavba nalezené stehenní kosti podporují možnost chůze po dvou. O tom, jak často tak chodil, se stále diskutuje.",
+      "diet": "Zuby jsou hodně obroušené. Mohl sbírat plody i další části rostlin.",
+      "tools": "Výrobu nástrojů u něj nemáme doloženou.",
+      "find": "Toros-Menalla · lebka TM 266, přezdívaná Toumaï.",
+      "limit": "Přesné místo na lidské větvi zůstává otevřené.",
+      "heightCm": null,
+      "massKg": null,
+      "brainCm3": "320–380",
+      "note": "Odhad podle lebky",
+      "image": "portraits/sahelanthropus-tchadensis.webp",
+      "sources": [
+        [
+          "Smithsonian · Sahelanthropus tchadensis",
+          "https://humanorigins.si.edu/evidence/human-fossils/species/sahelanthropus-tchadensis"
+        ],
+        [
+          "Science Advances · doklady chůze po dvou",
+          "https://pubmed.ncbi.nlm.nih.gov/41481701/"
+        ],
+        [
+          "Muséum national d’Histoire naturelle · objemy mozkovny",
+          "https://edu.mnhn.fr/pluginfile.php/23136/mod_resource/content/2/Fiche%20TP%20ligne%CC%81e%20humaine_carac_phyloge%CC%80ne.pdf#page=4"
+        ]
+      ]
+    },
+    {
+      "id": "orrorin-tugenensis",
+      "name": "Orrorin",
+      "scientific": "Orrorin tugenensis",
+      "group": "Raní hominini",
+      "fromKa": 6200,
+      "toKa": 5800,
+      "place": "Východní Afrika · Keňa",
+      "title": "Co prozradí stehenní kost?",
+      "lead": "Jak poznáš chůzi z jediného úlomku? V místě, kde se stehenní kost opírá do kyčle, se zachovaly stopy po zatížení při pohybu.",
+      "life": "Stavba kosti ukazuje na chůzi po dvou. Zakřivený článek prstu zase dobře posloužil při lezení po stromech.",
+      "diet": "Podle nízkých zaoblených stoliček nejspíš jedl ovoce, listí a semena.",
+      "tools": "Žádný nástroj mu zatím nemůžeme s jistotou připsat.",
+      "find": "Tugenské vrchy · nálezy z formace Lukeino včetně stehenní kosti.",
+      "limit": "Známe zuby a části kostry. Tvar většiny tváře zůstává domněnkou.",
+      "heightCm": null,
+      "massKg": null,
+      "brainCm3": null,
+      "note": "Chybí mozkovna",
+      "image": "portraits/orrorin-tugenensis.webp",
+      "sources": [
+        [
+          "Smithsonian · Orrorin tugenensis",
+          "https://humanorigins.si.edu/evidence/human-fossils/species/orrorin-tugenensis"
+        ]
+      ]
+    },
+    {
+      "id": "ardipithecus-kadabba",
+      "name": "Ardipiték kadabba",
+      "scientific": "Ardipithecus kadabba",
+      "group": "Raní hominini",
+      "fromKa": 5800,
+      "toKa": 5200,
+      "place": "Etiopie · údolí řeky Awaš",
+      "title": "Záhada jediného prstu",
+      "lead": "Z chodidla známe jediný článek prstu. Jeho tvar napovídá, že se při kroku mohl prstem odrážet od země.",
+      "life": "Vědci porovnali i špičáky a jejich obroušení. Právě chrup pomohl odlišit tento druh od mladšího příbuzného Ardipithecus ramidus.",
+      "diet": "Podle zadních zubů uměl zpracovat i tuhou vláknitou potravu.",
+      "tools": "Nástroje tomuto druhu nedokážeme přiřadit.",
+      "find": "Střední Awaš · zuby, část čelisti a několik kostí.",
+      "limit": "Z tak malého počtu kostí nelze spolehlivě sestavit obličej ani celý způsob chůze.",
+      "heightCm": null,
+      "massKg": null,
+      "brainCm3": null,
+      "note": "Chybí mozkovna",
+      "image": "portraits/ardipithecus-kadabba.webp",
+      "sources": [
+        [
+          "Smithsonian · Ardipithecus kadabba",
+          "https://humanorigins.si.edu/evidence/human-fossils/species/ardipithecus-kadabba"
+        ]
+      ]
+    },
+    {
+      "id": "ardipithecus-ramidus",
+      "name": "Ardipiték ramidus",
+      "aliases": ["Ardi"],
+      "scientific": "Ardipithecus ramidus",
+      "group": "Raní hominini",
+      "fromKa": 4400,
+      "toKa": 4400,
+      "place": "Etiopie · Aramis a Gona",
+      "title": "Ardi se uměla přidržet nohou",
+      "lead": "Zkus chytit větev palcem u nohy. Ardi to díky palci vybočenému do strany dokázala. Na zemi se přitom uměla pohybovat po dvou.",
+      "life": "Pánev a chodidlo ukazují, jak se v jednom těle spojily dva způsoby pohybu. V krajině, kde Ardi žila, rostlo hodně stromů.",
+      "diet": "Jedla hlavně měkčí potravu včetně plodů. Mohla využívat i živočišnou složku.",
+      "tools": "Z nalezených kostí nepoznáme, zda používala třeba větvičky.",
+      "find": "Aramis · částečná kostra dospělé samice Ardi, ARA-VP-6/500.",
+      "limit": "Rozměry vycházejí z jedné kostry. Ostatní jedinci se mohli lišit.",
+      "heightCm": "120",
+      "massKg": "50",
+      "brainCm3": "300–350",
+      "note": "Ardi",
+      "image": "portraits/ardipithecus-ramidus.webp",
+      "sources": [
+        [
+          "Smithsonian · Ardipithecus ramidus",
+          "https://humanorigins.si.edu/evidence/human-fossils/species/ardipithecus-ramidus"
+        ],
+        [
+          "Suwa a kol. · lebka Ardi",
+          "https://pubmed.ncbi.nlm.nih.gov/19810194/"
+        ]
+      ]
+    },
+    {
+      "id": "australopithecus-anamensis",
+      "name": "Australopiték anamensis",
+      "scientific": "Australopithecus anamensis",
+      "group": "Australopitékové a příbuzní",
+      "fromKa": 4200,
+      "toKa": 3800,
+      "place": "Keňa a Etiopie",
+      "title": "Chůze po břehu jezera",
+      "lead": "Vědci našli u jezera Turkana část holenní kosti. Rozšířený konec u kolena pomáhal nést váhu těla při chůzi po dvou.",
+      "life": "Předloktí si ještě zachovávalo znaky spojené se šplháním. Lebka měla dopředu vysunuté čelisti a vzadu úzkou mozkovnu.",
+      "diet": "Silná zubní sklovina chránila zuby i při zpracování tvrdých plodů nebo semen.",
+      "tools": "Spolehlivě přiřazené nástroje chybějí.",
+      "find": "Woranso-Mille · lebka MRD stará asi 3,8 milionu let.",
+      "limit": "Nejmladší nálezy se časově překrývají s nejstaršími nálezy druhu Lucy.",
+      "heightCm": null,
+      "massKg": null,
+      "brainCm3": "370",
+      "note": "Orientační rekonstrukce",
+      "image": "portraits/australopithecus-anamensis.webp",
+      "sources": [
+        [
+          "Smithsonian · Australopithecus anamensis",
+          "https://humanorigins.si.edu/evidence/human-fossils/species/australopithecus-anamensis"
+        ],
+        [
+          "Haile-Selassie a kol. · nález MRD",
+          "https://www.nature.com/articles/s41586-019-1513-8"
+        ],
+        [
+          "Explorations · biologická antropologie, kap. 9",
+          "https://explorations.americananthro.org/wp-content/uploads/2020/09/Chapter-09.pdf#page=32"
+        ]
+      ]
+    },
+    {
+      "id": "australopithecus-afarensis",
+      "name": "Australopiték afarský",
+      "scientific": "Australopithecus afarensis",
+      "group": "Australopitékové a příbuzní",
+      "fromKa": 3850,
+      "toKa": 2950,
+      "place": "Etiopie, Keňa a Tanzanie",
+      "title": "Lucy a stopy v popelu",
+      "lead": "V Tanzanii kdysi někdo prošel vlhkým sopečným popelem. Stopy v Laetoli ukazují, jak naši dávní příbuzní došlapovali na patu a odráželi se prsty.",
+      "life": "Slavná Lucy měla krátkou širokou pánev a šikmo postavené stehenní kosti. Při chůzi tak měla kolena pod tělem. Dlouhé paže jí pomáhaly šplhat.",
+      "diet": "Převládaly listy, ovoce, semena a kořínky. Mohla jíst i hmyz.",
+      "tools": "U některých kostí se stopami řezů se vědci přou o jejich původ. Výrobce případných nástrojů neznáme.",
+      "find": "Hadar · kostra Lucy, AL 288-1. Je stará asi 3,2 milionu let.",
+      "limit": "Stopy v Laetoli se často připisují tomuto druhu. Nezanechala je přímo Lucy.",
+      "heightCm": "105–151",
+      "massKg": "29–42",
+      "brainCm3": "450",
+      "note": "Menší a větší průměr podle pohlaví",
+      "image": "portraits/australopithecus-afarensis.webp",
+      "sources": [
+        [
+          "Smithsonian · Australopithecus afarensis",
+          "https://humanorigins.si.edu/evidence/human-fossils/species/australopithecus-afarensis"
+        ],
+        [
+          "Australian Museum · Larger brains",
+          "https://australian.museum/learn/science/human-evolution/larger-brains/"
+        ],
+        [
+          "Smithsonian · Lucy, AL 288-1",
+          "https://humanorigins.si.edu/evidence/human-fossils/fossils/al-288-1"
+        ]
+      ]
+    },
+    {
+      "id": "kenyanthropus-platyops",
+      "name": "Kenyantrop",
+      "scientific": "Kenyanthropus platyops",
+      "group": "Australopitékové a příbuzní",
+      "fromKa": 3500,
+      "toKa": 3500,
+      "place": "Keňa · západně od jezera Turkana",
+      "title": "Plochá tvář v rozpraskané lebce",
+      "lead": "U jezera Turkana se našla lebka s nápadně plochým středem obličeje. Sediment ji ale při fosilizaci rozlámal a zdeformoval.",
+      "life": "Podle části vědců patří samostatnému rodu. Jiní zkoumají, jestli by se po opravě deformací nepodobala více známému australopitékovi.",
+      "diet": "Stoličky byly drobnější než u druhu Lucy. Mohli proto využívat odlišné zdroje potravy.",
+      "tools": "Kdo v této části Afriky vyrobil nejstarší kamenné nástroje, zatím bezpečně nevíme.",
+      "find": "Lomekwi · lebka KNM-WT 40000.",
+      "limit": "Obličej i velikost mozkovny se kvůli deformaci těžko rekonstruují.",
+      "heightCm": null,
+      "massKg": null,
+      "brainCm3": null,
+      "note": "Lebka je deformovaná",
+      "image": "portraits/kenyanthropus-platyops.webp",
+      "sources": [
+        [
+          "Smithsonian · Kenyanthropus platyops",
+          "https://humanorigins.si.edu/evidence/human-fossils/species/kenyanthropus-platyops"
+        ],
+        [
+          "Smithsonian · KNM-WT 40000",
+          "https://humanorigins.si.edu/evidence/human-fossils/fossils/knm-wt-40000"
+        ]
+      ]
+    },
+    {
+      "id": "australopithecus-africanus",
+      "name": "Australopiték africký",
+      "scientific": "Australopithecus africanus",
+      "group": "Australopitékové a příbuzní",
+      "fromKa": 3300,
+      "toKa": 2100,
+      "place": "Jižní Afrika · krasové jeskyně",
+      "title": "Co se ukrývalo ve vápenci?",
+      "lead": "Ve vápenci z Taungu se zachoval přirozený odlitek vnitřku dětské lebky. Ukázal i podrobnosti povrchu mozku.",
+      "life": "Na zemi chodil tento druh po dvou. Dlouhé paže a zahnuté prsty se dobře hodily i pro pohyb ve větvích.",
+      "diet": "Zuby svědčí o pestré stravě. Patřily do ní plody a další části rostlin.",
+      "tools": "Nashromážděné kosti z jeskyní mohly pocházet od šelem. Samy o sobě nedokazují používání kostěných nástrojů.",
+      "find": "Taungské dítě a lebka Sts 5 ze Sterkfonteinu zvaná paní Plesová.",
+      "limit": "O stáří některých jihoafrických nalezišť se stále vede diskuse.",
+      "heightCm": "115–138",
+      "massKg": "30–41",
+      "brainCm3": "480",
+      "note": "Menší a větší průměr podle pohlaví",
+      "image": "portraits/australopithecus-africanus.webp",
+      "sources": [
+        [
+          "Smithsonian · Australopithecus africanus",
+          "https://humanorigins.si.edu/evidence/human-fossils/species/australopithecus-africanus"
+        ],
+        [
+          "Australian Museum · A. africanus",
+          "https://australian.museum/learn/science/human-evolution/australopithecus-africanus/"
+        ]
+      ]
+    },
+    {
+      "id": "paranthropus-aethiopicus",
+      "name": "Parantrop etiopský",
+      "scientific": "Paranthropus aethiopicus",
+      "group": "Parantropové",
+      "fromKa": 2700,
+      "toKa": 2300,
+      "place": "Severní Keňa a jižní Etiopie",
+      "title": "Proč je Černá lebka černá?",
+      "lead": "Lebku z břehu jezera Turkana obarvily minerály v zemi. Z její barvy proto nepoznáme, jakou barvu měl kdysi obličej.",
+      "life": "Podél temene vystupoval vysoký kostěný hřeben. Upínaly se na něj mohutné svaly, které pohybovaly dolní čelistí.",
+      "diet": "Podle tvaru a velikosti zubů převládala rostlinná potrava.",
+      "tools": "Kdo v jeho okolí používal nástroje, nedokážeme určit.",
+      "find": "Západní Turkana · KNM-WT 17000, přezdívaná Černá lebka.",
+      "limit": "S druhem spolehlivě nespojíme žádnou úplnou kostru. Výšku z lebky nevyčteme.",
+      "heightCm": null,
+      "massKg": null,
+      "brainCm3": "410",
+      "note": "Lebka KNM-WT 17000",
+      "image": "portraits/paranthropus-aethiopicus.webp",
+      "sources": [
+        [
+          "Smithsonian · Paranthropus aethiopicus",
+          "https://humanorigins.si.edu/evidence/human-fossils/species/paranthropus-aethiopicus"
+        ],
+        [
+          "Smithsonian · Černá lebka",
+          "https://humanorigins.si.edu/evidence/human-fossils/fossils/knm-wt-17000"
+        ]
+      ]
+    },
+    {
+      "id": "australopithecus-garhi",
+      "name": "Australopiték garhi",
+      "scientific": "Australopithecus garhi",
+      "group": "Australopitékové a příbuzní",
+      "fromKa": 2500,
+      "toKa": 2500,
+      "place": "Etiopie · Bouri",
+      "title": "Kdo porcoval maso?",
+      "lead": "Poblíž místa nálezu lebky ležely zvířecí kosti s rýhami po řezání. Některé byly rozbité, jako když se někdo snaží dostat k morku.",
+      "life": "Lebka měla malou mozkovnu a velmi velké zuby. Vědci by rádi věděli, zda k ní patří i nálezy dlouhých stehen z okolí.",
+      "diet": "Místní nálezy svědčí o zpracování masa. Jídelníček přímo tohoto druhu ale známe málo.",
+      "tools": "Rýhy prozrazují použití ostrého kamene. Zůstává záhadou, kdo ho držel.",
+      "find": "Bouri · lebka BOU-VP-12/1 ze středního toku řeky Awaš.",
+      "limit": "V blízkosti nástroje se může najít i kost někoho jiného než jeho výrobce.",
+      "heightCm": null,
+      "massKg": null,
+      "brainCm3": "450",
+      "note": "Lebka z Bouri",
+      "image": "portraits/australopithecus-garhi.webp",
+      "sources": [
+        [
+          "Smithsonian · Australopithecus garhi",
+          "https://humanorigins.si.edu/evidence/human-fossils/species/australopithecus-garhi"
+        ],
+        [
+          "Srovnání vnitřních objemů lebek · tabulka fosilií",
+          "https://d-nb.info/1168232406/34#page=51"
+        ]
+      ]
+    },
+    {
+      "id": "homo-habilis",
+      "name": "Člověk zručný",
+      "scientific": "Homo habilis",
+      "group": "Raný rod Homo",
+      "fromKa": 2400,
+      "toKa": 1400,
+      "place": "Východní a jižní Afrika",
+      "title": "Proč člověk zručný?",
+      "lead": "Když badatelé popsali tento druh, měli za to, že právě on vyráběl první kamenné nástroje. Dnes známe kameny opracované ještě před jeho dobou.",
+      "life": "Měl menší obličej a zuby než mnozí australopitékové. V poměru k tělu mu přitom zůstávaly poměrně dlouhé paže.",
+      "diet": "Rostlinnou potravu zřejmě doplňoval masem a morkem.",
+      "tools": "Úderem kamene o kámen vznikne ostrá hrana, kterou lze řezat. Takové úštěpy známe i z Olduvaje.",
+      "find": "Tanzanie · nález OH 7 zahrnuje dolní čelist, části lebky a kůstky ruky.",
+      "limit": "Kameny opracovávalo patrně více různých skupin.",
+      "heightCm": "100–135",
+      "massKg": "32",
+      "brainCm3": "610",
+      "note": "Orientační rozmezí výšky a průměry",
+      "image": "portraits/homo-habilis.webp",
+      "sources": [
+        [
+          "Smithsonian · Homo habilis",
+          "https://humanorigins.si.edu/evidence/human-fossils/species/homo-habilis"
+        ],
+        [
+          "Australian Museum · Larger brains",
+          "https://australian.museum/learn/science/human-evolution/larger-brains/"
+        ]
+      ]
+    },
+    {
+      "id": "paranthropus-boisei",
+      "name": "Parantrop východoafrický",
+      "scientific": "Paranthropus boisei",
+      "group": "Parantropové",
+      "fromKa": 2300,
+      "toKa": 1200,
+      "place": "Východní Afrika · od Etiopie po Malawi",
+      "title": "Louskáček s obřími stoličkami",
+      "lead": "Přezdívku Louskáček získal díky obrovským stoličkám. Analýza zubů ale ukazuje, že na jídelníčku měly významné místo trávy a ostřice.",
+      "life": "Lícní kosti vystupovaly hodně do stran. V širokém obličeji tak zbylo místo pro mimořádně silné žvýkací svaly.",
+      "diet": "Velkou část potravy získával z travin nebo jiných rostlin, které podobně hospodaří s uhlíkem.",
+      "tools": "Vedle parantropů žili i raní lidé. U kamenných nástrojů často schází důkaz o výrobci.",
+      "find": "Olduvai · lebka OH 5, kterou objevila Mary Leakeyová.",
+      "limit": "Chemické stopy v zubech samy nerozliší semena, listy a podzemní části rostlin.",
+      "heightCm": "124–137",
+      "massKg": "34–49",
+      "brainCm3": "510",
+      "note": "Průměry podle pohlaví, mozkovna KNM-ER 406",
+      "image": "portraits/paranthropus-boisei.webp",
+      "sources": [
+        [
+          "Smithsonian · Paranthropus boisei",
+          "https://humanorigins.si.edu/evidence/human-fossils/species/paranthropus-boisei"
+        ],
+        [
+          "Smithsonian · KNM-ER 406",
+          "https://humanorigins.si.edu/evidence/human-fossils/fossils/knm-er-406"
+        ],
+        [
+          "Cerling a kol. · skladba potravy",
+          "https://pubmed.ncbi.nlm.nih.gov/21536914/"
+        ]
+      ]
+    },
+    {
+      "id": "paranthropus-robustus",
+      "name": "Parantrop robustní",
+      "scientific": "Paranthropus robustus",
+      "group": "Parantropové",
+      "fromKa": 2000,
+      "toKa": 1200,
+      "place": "Jižní Afrika · Drimolen a Swartkrans",
+      "title": "Kost jako nástroj na hrabání",
+      "lead": "Na nástrojích ze zvířecích kostí vědci našli jemné rýhy. Mohly vzniknout třeba při rozhrabávání termitišť.",
+      "life": "Široké lícní kosti a velké stoličky pomáhaly rozmělnit jídlo. Někteří dospělí měli mnohem mohutnější lebky než jiní.",
+      "diet": "Jedl pestrou stravu včetně plodů, semen a možná i hmyzu.",
+      "tools": "Kostěné nástroje mohl používat tento parantrop i lidé rodu Homo z týchž nalezišť.",
+      "find": "Drimolen · nález DNH 152 posunul známý výskyt až k době před dvěma miliony let.",
+      "limit": "Tento druh byl současníkem některých raných lidí, a tak nelze každému nástroji přiřadit tvůrce.",
+      "heightCm": "100–120",
+      "massKg": "40–54",
+      "brainCm3": "530",
+      "note": "Orientační průměry podle pohlaví",
+      "image": "portraits/paranthropus-robustus.webp",
+      "sources": [
+        [
+          "Smithsonian · Paranthropus robustus",
+          "https://humanorigins.si.edu/evidence/human-fossils/species/paranthropus-robustus"
+        ],
+        [
+          "Herries a kol. · Drimolen a souběh tří rodů",
+          "https://pubmed.ncbi.nlm.nih.gov/32241925/"
+        ],
+        [
+          "Berger a kol. · Malapa a srovnání rozměrů lebek",
+          "https://courses.edx.org/c4x/WellesleyX/ANTH_207x/asset/Berger10_sediba_.pdf#page=6"
+        ]
+      ]
+    },
+    {
+      "id": "homo-erectus",
+      "name": "Člověk vzpřímený",
+      "scientific": "Homo erectus",
+      "group": "Raný rod Homo",
+      "fromKa": 2000,
+      "toKa": 110,
+      "place": "Afrika a Asie · od Keni přes Gruzii po Jávu",
+      "title": "Cestovatel s dlouhýma nohama",
+      "lead": "Představ si cestu z Afriky až na ostrovy v jihovýchodní Asii. Populace člověka vzpřímeného se v průběhu mnoha generací dostaly tak daleko.",
+      "life": "Dlouhé nohy a kratší paže usnadňovaly chůzi na velké vzdálenosti. Nad očima se táhl výrazný kostěný val.",
+      "diet": "Jedl rostliny i maso. Velké tělo vyžadovalo pravidelný přísun energie.",
+      "tools": "Některé populace opracovávaly velké kameny z obou stran do tvaru pěstních klínů.",
+      "find": "Nariokotome · částečná kostra chlapce od jezera Turkana, KNM-WT 15000.",
+      "limit": "Do této karty zahrnujeme i africké populace někdy oddělované jako Homo ergaster. Nejstarší zařazení jsou sporná.",
+      "heightCm": "145–185",
+      "massKg": "40–68",
+      "brainCm3": "880",
+      "note": "Rozpětí pro dospělé, mozkovna chlapce z Turkany",
+      "image": "portraits/homo-erectus.webp",
+      "sources": [
+        [
+          "Smithsonian · Homo erectus",
+          "https://humanorigins.si.edu/evidence/human-fossils/species/homo-erectus"
+        ],
+        [
+          "Herries a kol. · Drimolen a souběh tří rodů",
+          "https://pubmed.ncbi.nlm.nih.gov/32241925/"
+        ],
+        [
+          "Smithsonian · KNM-WT 15000",
+          "https://humanorigins.si.edu/evidence/human-fossils/fossils/knm-wt-15000"
+        ]
+      ]
+    },
+    {
+      "id": "australopithecus-sediba",
+      "name": "Australopiték sediba",
+      "scientific": "Australopithecus sediba",
+      "group": "Australopitékové a příbuzní",
+      "fromKa": 1980,
+      "toKa": 1977,
+      "place": "Jižní Afrika · Malapa",
+      "title": "Ruka, která zvládla šplhat i uchopit",
+      "lead": "Dlouhý palec mohl přitisknout drobný předmět k ukazováčku. Silné prsty zase usnadňovaly šplhání.",
+      "life": "V jeskyni Malapa vědci našli pozůstatky dospělé samice a nedospělého samce. Pánev a kotník ukazují neobvyklou kombinaci znaků při chůzi.",
+      "diet": "V zubním kameni se uchovaly zbytky rostlin včetně dřeva nebo kůry.",
+      "tools": "Stavba ruky umožňovala jemný úchop. Přímo z nálezu ale nepoznáme, co v ní držel.",
+      "find": "Malapa · dvě částečné kostry MH1 a MH2.",
+      "limit": "Výška pochází z kostry dospívajícího jedince, který ještě rostl. Nezobrazujeme ji jako výšku dospělého.",
+      "heightCm": null,
+      "massKg": null,
+      "brainCm3": "420",
+      "note": "U MH1 nejvýše 130 cm, objem je dolní odhad",
+      "image": "portraits/australopithecus-sediba.webp",
+      "sources": [
+        [
+          "Smithsonian · Australopithecus sediba",
+          "https://humanorigins.si.edu/evidence/human-fossils/species/australopithecus-sediba"
+        ],
+        [
+          "Berger a kol. · Malapa a srovnání rozměrů lebek",
+          "https://courses.edx.org/c4x/WellesleyX/ANTH_207x/asset/Berger10_sediba_.pdf#page=6"
+        ],
+        [
+          "Henry a kol. · strava v Malapě",
+          "https://www.nature.com/articles/nature11185"
+        ]
+      ]
+    },
+    {
+      "id": "homo-rudolfensis",
+      "name": "Člověk rudolfský",
+      "scientific": "Homo rudolfensis",
+      "group": "Raný rod Homo",
+      "fromKa": 1900,
+      "toKa": 1800,
+      "place": "Východní Afrika · Keňa",
+      "title": "Dvě různé tváře u jednoho jezera",
+      "lead": "V oblasti jezera Turkana se našly dvě podobně staré lebky. Jedna měla široký plochý obličej, druhá byla mnohem menší.",
+      "life": "Lebku s číslem 1470 vědci skládali z mnoha úlomků. Tvar tváře i velikost mozkovny pomohly odlišit jejího nositele od člověka zručného.",
+      "diet": "Široké stoličky se hodily ke zpracování vydatné rostlinné potravy. Přesné složení stravy neznáme.",
+      "tools": "V téže krajině se používaly kamenné nástroje. Nevíme, které vytvořil právě tento druh.",
+      "find": "Koobi Fora · lebka KNM-ER 1470 od jezera Turkana, dříve Rudolfova jezera.",
+      "limit": "O rozdělení raných lidí do druhů se dosud diskutuje.",
+      "heightCm": null,
+      "massKg": null,
+      "brainCm3": "775",
+      "note": "Lebka KNM-ER 1470",
+      "image": "portraits/homo-rudolfensis.webp",
+      "sources": [
+        [
+          "Smithsonian · Homo rudolfensis",
+          "https://humanorigins.si.edu/evidence/human-fossils/species/homo-rudolfensis"
+        ]
+      ]
+    },
+    {
+      "id": "homo-antecessor",
+      "name": "Člověk předchůdce",
+      "scientific": "Homo antecessor",
+      "group": "Další větve rodu Homo",
+      "fromKa": 900,
+      "toKa": 780,
+      "place": "Španělsko · pohoří Atapuerca",
+      "title": "Tvář ze španělské jeskyně",
+      "lead": "Pod očnicemi se kost stáčí podobně jako u dnešního člověka. Nad očima přitom vystupují výrazné nadočnicové oblouky.",
+      "life": "Zkoumání dávných bílkovin uchovaných v zubní sklovině umožnilo porovnat tuto skupinu s pozdějšími lidmi.",
+      "diet": "Na zvířecích kostech v jeskyni se zachovaly stopy po zpracování masa.",
+      "tools": "Z místních kamenů lidé odštěpovali ostré úlomky k řezání.",
+      "find": "Gran Dolina · vrstva TD6 s částmi obličeje, zuby a nástroji.",
+      "limit": "Datování se vztahuje k této vrstvě. Mnohé obličejové kosti patřily dětem a přesná podoba dospělých je nejistá.",
+      "heightCm": "160–180",
+      "massKg": null,
+      "brainCm3": "1 000",
+      "note": "Hrubý odhad výšky mužů",
+      "image": "portraits/homo-antecessor.webp",
+      "sources": [
+        [
+          "Australian Museum · Homo antecessor",
+          "https://australian.museum/learn/science/human-evolution/homo-antecessor/"
+        ],
+        [
+          "Welker a kol. · bílkoviny v zubní sklovině",
+          "https://pubmed.ncbi.nlm.nih.gov/32269345/"
+        ]
+      ]
+    },
+    {
+      "id": "homo-heidelbergensis",
+      "name": "Člověk heidelberský",
+      "scientific": "Homo heidelbergensis",
+      "group": "Další větve rodu Homo",
+      "fromKa": 700,
+      "toKa": 200,
+      "place": "Evropa a podle některých vymezení i Afrika a Asie",
+      "title": "Čelist z pískovny",
+      "lead": "Z písku u německého městečka Mauer vystoupila mohutná spodní čelist. I se všemi zuby jí schází nápadná brada, jakou máme my.",
+      "life": "K této skupině se tradičně řadí lidé se silnými kostmi, širokým obličejem a nápadným valem nad očima.",
+      "diet": "Na tehdejších sídlištích se dochovaly kosti velkých zvířat se stopami porcování.",
+      "tools": "Ze středního pleistocénu známe dřevěné lovecké zbraně. Přesná příslušnost jejich tvůrců je nejistá.",
+      "find": "Mauer u Heidelbergu · spodní čelist nalezená roku 1907.",
+      "limit": "Pod tímto jménem se dříve spojovaly různé populace. Část evropských nálezů se dnes řadí k raným neandertálcům.",
+      "heightCm": "157–175",
+      "massKg": "51–62",
+      "brainCm3": "1 110–1 200",
+      "note": "Orientační průměry podle pohlaví",
+      "image": "portraits/homo-heidelbergensis.webp",
+      "sources": [
+        [
+          "Smithsonian · Homo heidelbergensis",
+          "https://humanorigins.si.edu/evidence/human-fossils/species/homo-heidelbergensis"
+        ],
+        [
+          "Australian Museum · H. heidelbergensis",
+          "https://australian.museum/learn/science/human-evolution/homo-heidelbergensis/"
+        ]
+      ]
+    },
+    {
+      "id": "homo-neanderthalensis",
+      "name": "Člověk neandertálský",
+      "aliases": ["neandertálec", "neandertálci"],
+      "scientific": "Homo neanderthalensis",
+      "group": "Blízcí příbuzní",
+      "fromKa": 400,
+      "toKa": 40,
+      "place": "Evropa a západní až střední Asie",
+      "title": "Neandertálci byli naši příbuzní",
+      "lead": "Neandertálec měl dlouhou nízkou lebku, velký nos a podsadité tělo. Kratší končetiny pomáhaly v chladu udržet tělesné teplo.",
+      "life": "Neandertálci a náš druh měli společné předky. Tam, kde se obě skupiny setkávaly, spolu měly i děti. Svědčí o tom DNA mnoha současných lidí.",
+      "diet": "Vedle masa velkých býložravců jedli podle místa i rostliny a další dostupnou potravu.",
+      "tools": "Opracovávali kámen, používali oheň a připevňovali hroty k dřevěným násadám.",
+      "find": "Údolí Neandertal v Německu · odtud pochází jméno těchto lidí.",
+      "limit": "Velký objem mozkovny nic jednoduchého neříká o tom, jak kdo řešil problémy.",
+      "heightCm": "155–164",
+      "massKg": "54–65",
+      "brainCm3": "1 300–1 600",
+      "note": "Rozdíly mezi průměry žen a mužů",
+      "image": "portraits/homo-neanderthalensis.webp",
+      "sources": [
+        [
+          "Smithsonian · Homo neanderthalensis",
+          "https://humanorigins.si.edu/evidence/human-fossils/species/homo-neanderthalensis"
+        ],
+        [
+          "Communications Biology · tělesné rozměry neandertálců",
+          "https://www.nature.com/articles/s42003-018-0125-4"
+        ],
+        [
+          "Slonová a kol. · genom dívky Denisova 11",
+          "https://pubmed.ncbi.nlm.nih.gov/30135579/"
+        ]
+      ]
+    },
+    {
+      "id": "homo-naledi",
+      "name": "Člověk hvězdný",
+      "aliases": ["člověk naledi"],
+      "scientific": "Homo naledi",
+      "group": "Další větve rodu Homo",
+      "fromKa": 335,
+      "toKa": 236,
+      "place": "Jižní Afrika · jeskyně Rising Star",
+      "title": "Směs překvapivých znaků",
+      "lead": "Chodidla vypadala podobně jako naše. Prsty na rukou byly nápadně zahnuté. Jak asi vypadal jeho den na zemi a ve větvích?",
+      "life": "Když vědci zjistili stáří kostí, překvapilo je. Lidé s poměrně malou mozkovnou žili v Africe ještě v době, kdy už se na kontinentu objevil i náš druh.",
+      "diet": "Zuby nesou stopy opotřebení. Přesný jídelníček z nich zatím nedokážeme sestavit.",
+      "tools": "Nástroje ani používání ohně nejsou v těchto komorách bezpečně přiřazené tomuto druhu.",
+      "find": "Komory Dinaledi a Lesedi · včetně poměrně úplné lebky zvané Neo.",
+      "limit": "Jak se kosti dostaly hluboko do jeskyně a zda šlo o úmyslné pohřbívání, zůstává předmětem diskuse.",
+      "heightCm": "144",
+      "massKg": "40–56",
+      "brainCm3": "460–610",
+      "note": "Odhady z více nálezů",
+      "image": "portraits/homo-naledi.webp",
+      "sources": [
+        [
+          "Živa · české názvy několika druhů člověka",
+          "https://www.ziva.avcr.cz/files/ziva/pdf/novy-pohled-na-nejstarsi-anatomicky-moderni-evropa.pdf"
+        ],
+        [
+          "Smithsonian · Homo naledi",
+          "https://humanorigins.si.edu/evidence/human-fossils/species/homo-naledi"
+        ],
+        [
+          "Hawks a kol. · nálezy z Lesedi",
+          "https://elifesciences.org/articles/24232"
+        ]
+      ]
+    },
+    {
+      "id": "homo-sapiens",
+      "name": "Člověk moudrý",
+      "aliases": ["člověk rozumný"],
+      "scientific": "Homo sapiens",
+      "group": "Blízcí příbuzní",
+      "fromKa": 300,
+      "toKa": 0,
+      "place": "Původ v Africe · dnes po celém světě",
+      "title": "Náš vlastní příběh",
+      "lead": "Do této karty patříš i ty. Lidé našeho druhu dnes žijí ve všech částech světa. K našim typickým znakům patří vysoké čelo a výrazná brada.",
+      "life": "První zástupci našeho druhu žili v Africe. Při šíření do dalších částí světa se některé skupiny setkávaly s neandertálci i denisovany.",
+      "diet": "Lov, rybolov i sběr rostlin pomáhaly lidem přežít v nejrůznějších krajinách. Zemědělství přibylo mnohem později.",
+      "tools": "Lidé zpracovávali kámen, kost, dřevo i hlínu. V Dolních Věstonicích tvořili malé keramické sošky lidí i zvířat.",
+      "find": "Dolní Věstonice pod Pálavou · na Věstonické venuši staré asi 27 až 29 tisíc let se zachoval otisk dětského prstu.",
+      "limit": "Výška a hmotnost ukazují odhady pro jeden evropský soubor z mladého paleolitu. Lidé se tehdy stejně jako dnes lišili.",
+      "heightCm": "158–179",
+      "massKg": "54–67",
+      "brainCm3": "1 300",
+      "note": "Tělesné průměry pro Evropu před vrcholem zalednění, mozkovna dnešní populace",
+      "image": "portraits/homo-sapiens.webp",
+      "sources": [
+        [
+          "Smithsonian · Homo sapiens",
+          "https://humanorigins.si.edu/evidence/human-fossils/species/homo-sapiens"
+        ],
+        [
+          "Hormones · Stature of early Europeans",
+          "https://pubmed.ncbi.nlm.nih.gov/17003019/"
+        ],
+        [
+          "Moravské zemské muzeum · Věstonická venuše",
+          "https://www.mzm.cz/venuse-100"
+        ],
+        [
+          "Reich a kol. · DNA z Denisovy jeskyně",
+          "https://pubmed.ncbi.nlm.nih.gov/21179161/"
+        ]
+      ]
+    },
+    {
+      "id": "denisovane",
+      "name": "Denisované",
+      "aliases": ["člověk denisovský", "denisovec", "denisovci", "denisovan", "denisovanka", "Homo longi"],
+      "scientific": "Člověk denisovský · skupina populací",
+      "group": "Blízcí příbuzní",
+      "fromKa": 200,
+      "toKa": 40,
+      "place": "Asie · Altaj, Čína a Tibetská náhorní plošina",
+      "title": "Příběh malého kousku prstu",
+      "lead": "Z drobné kůstky z Denisovy jeskyně vědci přečetli DNA a rozpoznali dosud neznámou lidskou skupinu. Jejich blízkými příbuznými byli neandertálci.",
+      "life": "Bílkoviny a DNA ze zubního kamene pomohly přiřadit k denisovanům i velkou lebku z čínského Charbinu. To dává nové vodítko k podobě jejich tváře.",
+      "diet": "V jeskyni Paj-š’-ja na Tibetské náhorní plošině zpracovávali zvěř včetně divokých ovcí.",
+      "tools": "Zářezy na kostech dokládají porcování. Vědci našli i kosti využité jako nástroje.",
+      "find": "Denisova jeskyně na Altaji · dívka Denisova 11 měla neandertálskou matku a denisovanského otce.",
+      "limit": "Denisované, také nazývaní denisovci, jsou známí hlavně podle DNA. Lebka z Charbinu byla popsána jako Homo longi. O tom, jak všechny denisovanské nálezy zařadit do druhů, se stále diskutuje. Na ose je přibližné období vybraných nálezů. Rozměr jediné lebky nelze přenést na všechny.",
+      "heightCm": null,
+      "massKg": null,
+      "brainCm3": "1 420",
+      "note": "Lebka z Charbinu",
+      "image": "portraits/denisovane.webp",
+      "sources": [
+        [
+          "Živa · české názvy příbuzných člověka",
+          "https://www.ziva.avcr.cz/files/ziva/pdf/nakonec-jsme-zustali-sami-uvaha-o-extinkci-archaic.pdf"
+        ],
+        [
+          "Nature · příbuznost denisovanských nálezů",
+          "https://www.nature.com/articles/s41586-026-11132-z"
+        ],
+        [
+          "Australian Museum · Denisované",
+          "https://australian.museum/learn/science/human-evolution/the-denisovans/"
+        ],
+        [
+          "Reich a kol. · DNA z Denisovy jeskyně",
+          "https://pubmed.ncbi.nlm.nih.gov/21179161/"
+        ],
+        [
+          "Slonová a kol. · genom dívky Denisova 11",
+          "https://pubmed.ncbi.nlm.nih.gov/30135579/"
+        ],
+        [
+          "Douka a kol. · stáří fosilií z Altaje",
+          "https://www.nature.com/articles/s41586-018-0870-z"
+        ],
+        [
+          "Xia a kol. · život na Tibetské náhorní plošině",
+          "https://www.nature.com/articles/s41586-024-07612-9"
+        ],
+        [
+          "Fu a kol. · bílkoviny z Charbinu",
+          "https://pubmed.ncbi.nlm.nih.gov/40531192/"
+        ],
+        [
+          "Výzkum DNA ze zubního kamene v Charbinu",
+          "https://pubmed.ncbi.nlm.nih.gov/40920634/"
+        ],
+        [
+          "The Innovation · popis lebky z Charbinu",
+          "https://doi.org/10.1016/j.xinn.2021.100130"
+        ]
+      ]
+    },
+    {
+      "id": "homo-luzonensis",
+      "name": "Člověk luzonský",
+      "scientific": "Homo luzonensis",
+      "group": "Další větve rodu Homo",
+      "fromKa": 134,
+      "toKa": 134,
+      "place": "Filipíny · ostrov Luzon",
+      "title": "Tajemství ostrova Luzon",
+      "lead": "Vědci měli zpočátku jen jednu nártní kost. Teprve další nálezy zubů a kostí prstů odhalily neobvyklou kombinaci znaků.",
+      "life": "Stoličky byly drobné a článek prstu zakřivený. Takové spojení rysů překvapilo i znalce ostatních ostrovních lidí.",
+      "diet": "Z několika zubů nedokážeme spolehlivě sestavit jídelníček.",
+      "tools": "Opracované kosti z jiných míst na Luzonu zatím nelze s jistotou spojit s tímto druhem.",
+      "find": "Jeskyně Callao · kosti končetin a zuby nejméně tří jedinců.",
+      "limit": "Na ose je novější odhad stáří jednoho nálezu, asi 134 ± 14 tisíc let. Starší práce uváděly minimální stáří 50 až 67 tisíc let. Neznáme dobu vymizení ani tvář.",
+      "heightCm": null,
+      "massKg": null,
+      "brainCm3": null,
+      "note": "Z nálezu chybí celá lebka",
+      "image": "portraits/homo-luzonensis.webp",
+      "sources": [
+        [
+          "Détroit a kol. · jeskyně Callao",
+          "https://www.nature.com/articles/s41586-019-1067-9"
+        ],
+        [
+          "Lambard a kol. · novější datování nálezu z Luzonu",
+          "https://doi.org/10.1016/j.quageo.2024.101597"
+        ]
+      ]
+    },
+    {
+      "id": "homo-floresiensis",
+      "name": "Člověk floreský",
+      "scientific": "Homo floresiensis",
+      "group": "Další větve rodu Homo",
+      "fromKa": 100,
+      "toKa": 50,
+      "place": "Indonésie · ostrov Flores",
+      "title": "Dospělý jako malé dítě?",
+      "lead": "Dospělá žena z jeskyně Liang Bua měřila jen něco přes metr. I při tak malé postavě měla překvapivě dlouhá chodidla.",
+      "life": "Na ostrovech se některé druhy zmenšují a jiné naopak rostou. Na Flores žili i malí příbuzní slonů a obří krysy.",
+      "diet": "Významným zdrojem potravy mohla být místní zvířata. Podíl rostlin a masa přesně neznáme.",
+      "tools": "V jeskyni se zachovaly kamenné úštěpy. Kosti tohoto druhu jsou staré asi 100 až 60 tisíc let, nástroje mohou být mladší.",
+      "find": "Liang Bua · částečná kostra LB1, přezdívaná hobit.",
+      "limit": "Doba na ose zahrnuje i pozdní nástroje. Přesný předek drobných lidí z Flores zůstává neznámý.",
+      "heightCm": "106",
+      "massKg": "30",
+      "brainCm3": "426",
+      "note": "Dospělá žena LB1",
+      "image": "portraits/homo-floresiensis.webp",
+      "sources": [
+        [
+          "Smithsonian · Homo floresiensis",
+          "https://humanorigins.si.edu/evidence/human-fossils/species/homo-floresiensis"
+        ],
+        [
+          "Kubo a kol. · objem lebky LB1",
+          "https://pubmed.ncbi.nlm.nih.gov/23595271/"
+        ]
+      ]
+    }
+  ]
+}

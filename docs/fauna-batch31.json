@@ -1,0 +1,134 @@
+{
+  "previousCount": 436,
+  "countAfter": 445,
+  "previousCatalogSha256": "16be3af22e62156ff1703b6ac1116c4fda7187cd04e5685de1280572d205b948",
+  "edition": "MFP Dino",
+  "date": "2026-12-20",
+  "format": "WebP, 1536 × 1024, quality 94",
+  "images": [
+    {
+      "id": "anteosaurus-magnificus",
+      "src": "images/anteosaurus-magnificus.webp",
+      "width": 1536,
+      "height": 1024,
+      "sourceSha256": "8ebe66cabc4699de19b2a2e7b6245fa2929e95746e375c847d9e443806dc4b35",
+      "sha256": "2bb91ccd18eaf59d90a14f03c23e14e38b830e312036d5fdd3f5320cb19a1630",
+      "sourceIds": [
+        "pexeso-anteosaurus-1",
+        "pexeso-anteosaurus-2",
+        "pexeso-anteosaurus-3"
+      ],
+      "reconstruction": "Na obrázku je dospělý jedinec. Zesílené kosti kolem očí a velké špičáky známe z lebek. Zbarvení kůže, obrysy svalů a zastávka u vody jsou domyšlené."
+    },
+    {
+      "id": "cryptoclidus-eurymerus",
+      "src": "images/cryptoclidus-eurymerus.webp",
+      "width": 1536,
+      "height": 1024,
+      "sourceSha256": "806d478ea2eb49f999a5a87e59ff4f641470627068ee1ffd8c7e04fa6d938626",
+      "sha256": "4c647b7a686cacb6872a1f6dbc4f2a62a0804bb064736ad97f693077b96614cd",
+      "sourceIds": [
+        "pexeso-cryptoclidus-1",
+        "pexeso-cryptoclidus-2",
+        "pexeso-cryptoclidus-3"
+      ],
+      "reconstruction": "Krk je jen mírně prohnutý. Jeho pohyblivost vychází z modelu obratlů. Vzor na kůži i okamžik záběru ploutví jsou výtvarnou volbou."
+    },
+    {
+      "id": "eocarcharia-dinops",
+      "src": "images/eocarcharia-dinops.webp",
+      "width": 1536,
+      "height": 1024,
+      "sourceSha256": "cc77a6e494949becd17936bcd443bd5b47525b509c5cf10a85ce153430c2bace",
+      "sha256": "3c84991e97509c93bb5137fbb312003c2cbc566df9b8c975c28bd1578ba27214",
+      "sourceIds": [
+        "pexeso-eocarcharia-1",
+        "pexeso-eocarcharia-3"
+      ],
+      "reconstruction": "Známe hlavně část lebky. Delší čenich a přední končetiny vycházejí z hypotézy o příbuznosti se spinosauridy z roku 2025. Celkový tvar těla i barvy zůstávají nejisté."
+    },
+    {
+      "id": "postosuchus-kirkpatricki",
+      "src": "images/postosuchus-kirkpatricki.webp",
+      "width": 1536,
+      "height": 1024,
+      "sourceSha256": "f0fb39c742b76ba1a548e35acff5896c2fca1513cd1a711af6cb00b251cac70d",
+      "sha256": "634cc7d738509d69abb490098f6678e8a12f08e0f4b9c2bd3bc44fd3ce4d8cdf",
+      "sourceIds": [
+        "pexeso-postosuchus-1",
+        "pexeso-postosuchus-2",
+        "pexeso-postosuchus-4"
+      ],
+      "reconstruction": "Pozice u vody je jednou z možností. Z kostry zatím nelze rozhodnout, jak často při chůzi používal přední nohy. Vzor na kůži neznáme."
+    },
+    {
+      "id": "rhabdodon-priscus",
+      "src": "images/rhabdodon-priscus.webp",
+      "width": 1536,
+      "height": 1024,
+      "sourceSha256": "f403fc19a92f6da2d70b1b9ad1f3f1a83522a0d634af3de5c9243e71d20e172d",
+      "sha256": "e0aea61508b0a3d207e2f14280548bc7b8a34f8394a0a98d1251ca5feaf74000",
+      "sourceIds": [
+        "pexeso-rhabdodon-1",
+        "pexeso-rhabdodon-2",
+        "pexeso-rhabdodon-3"
+      ],
+      "reconstruction": "Proporce končetin vycházejí z koster rhabdodontidů. Postoj uprostřed kroku, skvrny a přesný obrys zobáku jsou rekonstrukcí."
+    },
+    {
+      "id": "sarcosuchus-imperator",
+      "src": "images/sarcosuchus-imperator.webp",
+      "width": 1536,
+      "height": 1024,
+      "sourceSha256": "368c8b609239b5051687854a7bc7c1c06a7e35ba850de5bf6e5f8a8078788702",
+      "sha256": "157862ce648369c348ed0b4a73a17c5573a215515bf6515638dfd476515d49eb",
+      "sourceIds": [
+        "pexeso-sarcosuchus-1",
+        "pexeso-sarcosuchus-3"
+      ],
+      "reconstruction": "Tvar čenichu a umístění očí vycházejí z lebky. Zbarvení a přesný tvar měkkých tkání kolem nozder neznáme."
+    },
+    {
+      "id": "sauropelta-edwardsorum",
+      "src": "images/sauropelta-edwardsorum.webp",
+      "width": 1536,
+      "height": 1024,
+      "sourceSha256": "0b8a2990f65a3066b1b84ed92d0ddaa9e9c59c0f740b2e7344dc069501a1caea",
+      "sha256": "c221aa2403154bf2ddd2070c64725bf443f9224c5353be59bd6fa39c1518e9f7",
+      "sourceIds": [
+        "pexeso-sauropelta-1",
+        "pexeso-sauropelta-2",
+        "pexeso-sauropelta-3"
+      ],
+      "reconstruction": "Ramenní trny a kostěné štíty dokládají nálezy. Počet a natočení všech trnů, délka jejich rohovitého krytu i barvy kůže jsou nejisté."
+    },
+    {
+      "id": "plateosaurus-gracilis",
+      "src": "images/plateosaurus-gracilis.webp",
+      "width": 1536,
+      "height": 1024,
+      "sourceSha256": "97092921142794ccdaba6b1f9f561c1a5b3c18dda5e017e518d1c2fde1fb55e6",
+      "sha256": "7ff9870742e969140a726c91084e6a3b3d9dcc35a1fcc26c20e19f59d683b11b",
+      "sourceIds": [
+        "pexeso-plateosaurus-1",
+        "pexeso-plateosaurus-3",
+        "pexeso-plateosaurus-4"
+      ],
+      "reconstruction": "Zvíře známé jako Sellosaurus je tu zobrazené podle kostí druhu gracilis a příbuzných plateosaurů. Poloha rukou, povrch těla a okusování listů jsou rekonstrukcí."
+    },
+    {
+      "id": "shastasaurus-sikanniensis",
+      "src": "images/shastasaurus-sikanniensis.webp",
+      "width": 1536,
+      "height": 1024,
+      "sourceSha256": "c6f420ae4c45fd8516dae342605f0d7ba6dba07f930664939acd89375de8f473",
+      "sha256": "5ff9c1b8958f0237fc09e931f28843d3fe3918f0ef6c93d6231928f3a132470a",
+      "sourceIds": [
+        "pexeso-shastasaurus-1",
+        "pexeso-shastasaurus-2",
+        "pexeso-shastasaurus-3"
+      ],
+      "reconstruction": "Používáme jedno z navržených rodových jmen. Tvar čenichu vychází z výkladu z roku 2011. Profil hřbetu, obrys ocasní ploutve a vzor kůže zůstávají hypotetické."
+    }
+  ]
+}

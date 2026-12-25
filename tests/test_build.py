@@ -21,7 +21,9 @@ class BuildTests(unittest.TestCase):
         config, db, images = build.validate_inputs()
         baseline = json.loads((build.ROOT/'tests/fixtures/verified-0.8.0.json').read_text())
         self.assertGreater(config['versionCode'], baseline['versionCode'])
-        self.assertEqual(len(images), len(db['dinosaurs']))
+        cards = build.strict_json(build.ROOT/'evolution.json')['cards']
+        sheets = build.strict_json(build.ROOT/'scale.json')['sheets']
+        self.assertEqual(len(images), len(db['dinosaurs']) + len(cards) + len(sheets))
         page = (build.ROOT/'index.html').read_text()
         with self.assertRaisesRegex(ValueError, 'Incomplete'):
             build.validate_markup(page.split('</body>')[0])
@@ -65,7 +67,15 @@ class BuildTests(unittest.TestCase):
             target.parent.mkdir(parents=True)
             shutil.copyfile(build.ROOT/name, target)
             (root/'dinosaurs.json').write_text(json.dumps(db))
+            for folder in ('portraits', 'scale'):
+                shutil.copytree(build.ROOT/folder, root/folder)
             build.validate_inputs(root)
+            for folder in ('portraits', 'scale'):
+                bad = root/folder/'old.webp'
+                bad.write_bytes(b'old')
+                with self.assertRaisesRegex(ValueError, 'only referenced artwork'):
+                    build.validate_inputs(root)
+                bad.unlink()
             extra = root/'images/app.js'
             extra.write_text('obsolete copy')
             with self.assertRaisesRegex(ValueError, 'only referenced artwork'):
