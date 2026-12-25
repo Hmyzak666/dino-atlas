@@ -107,9 +107,15 @@
   .origin-modes button+button, .scene-buttons button+button {margin-left:4px;}
 }
 
-.origin-modes {display:grid;grid-template-columns:repeat(4,minmax(0,1fr));}
-@media(max-width:520px){.origin-modes{grid-template-columns:1fr 1fr;}}
+#origin-view > .origin-modes {display:grid;grid-template-columns:repeat(4,minmax(0,1fr));}
+@media(max-width:520px){#origin-view > .origin-modes{grid-template-columns:1fr 1fr;}}
 .origin-leaf {min-width:0;hyphens:auto;}
+#origin-content > h2:first-child {margin-top:20px;}
+@media (max-width:380px) {
+  .origin-sisters .origin-fork {grid-template-columns:55% 45%;}
+  .origin-sisters .origin-fork::after {left:27.5%;right:22.5%;}
+  .origin-leaf {letter-spacing:-.02em;}
+}
 .origin-path {margin:24px 0 20px 10px;padding:0;list-style:none;border-left:2px dashed var(--line);}
 .origin-path li {position:relative;padding:0 0 22px 22px;display:flow-root;}
 .origin-path li::before {content:"";position:absolute;left:-8px;top:4px;width:10px;height:10px;border:2px solid var(--accent);border-radius:50%;background:var(--surface);}
@@ -124,5 +130,5 @@
 .origin-path.compact strong {display:block;font-size:.81rem;margin-left:68px;}
 .origin-path.compact h3,.origin-path.compact p {display:none;}
 .origin-path.compact .path-gap h3 {display:block;font-size:.94rem;margin:3px 0 0 68px;}
-.origin-path.compact a {float:none;width:100%;margin:0;min-height:44px;padding:4px 0 0 68px;}
+.origin-path.compact a {display:block;float:none;width:100%;margin:0;min-height:44px;padding:4px 0 0 68px;}
 .origin-path.compact img {position:absolute;left:16px;top:0;width:58px;height:58px;object-fit:cover;border-radius:50%;}
