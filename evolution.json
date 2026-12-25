@@ -92,7 +92,8 @@
     },
     {
       "id": "ardipithecus-ramidus",
-      "name": "Ardi",
+      "name": "Ardipiték ramidus",
+      "aliases": ["Ardi"],
       "scientific": "Ardipithecus ramidus",
       "group": "Raní hominini",
       "fromKa": 4400,
@@ -577,7 +578,8 @@
     },
     {
       "id": "homo-neanderthalensis",
-      "name": "Neandertálec",
+      "name": "Člověk neandertálský",
+      "aliases": ["neandertálec", "neandertálci"],
       "scientific": "Homo neanderthalensis",
       "group": "Blízcí příbuzní",
       "fromKa": 400,
@@ -643,7 +645,8 @@
     },
     {
       "id": "homo-sapiens",
-      "name": "Člověk rozumný",
+      "name": "Člověk moudrý",
+      "aliases": ["člověk rozumný"],
       "scientific": "Homo sapiens",
       "group": "Blízcí příbuzní",
       "fromKa": 300,
@@ -683,7 +686,8 @@
     {
       "id": "denisovane",
       "name": "Denisované",
-      "scientific": "Denisovská populace",
+      "aliases": ["člověk denisovský", "denisovec", "denisovci", "denisovan", "denisovanka", "Homo longi"],
+      "scientific": "Člověk denisovský · skupina populací",
       "group": "Blízcí příbuzní",
       "fromKa": 200,
       "toKa": 40,
@@ -694,13 +698,21 @@
       "diet": "V jeskyni Paj-š’-ja na Tibetské náhorní plošině zpracovávali zvěř včetně divokých ovcí.",
       "tools": "Zářezy na kostech dokládají porcování. Vědci našli i kosti využité jako nástroje.",
       "find": "Denisova jeskyně na Altaji · dívka Denisova 11 měla neandertálskou matku a denisovanského otce.",
-      "limit": "Zde je uvádíme jako genetickou skupinu. Na ose je přibližné období vybraných nálezů. Rozměr jediné lebky nelze přenést na všechny.",
+      "limit": "Denisované, také nazývaní denisovci, jsou známí hlavně podle DNA. Lebka z Charbinu byla popsána jako Homo longi. O tom, jak všechny denisovanské nálezy zařadit do druhů, se stále diskutuje. Na ose je přibližné období vybraných nálezů. Rozměr jediné lebky nelze přenést na všechny.",
       "heightCm": null,
       "massKg": null,
       "brainCm3": "1 420",
       "note": "Lebka z Charbinu",
       "image": "portraits/denisovane.webp",
       "sources": [
+        [
+          "Živa · české názvy příbuzných člověka",
+          "https://www.ziva.avcr.cz/files/ziva/pdf/nakonec-jsme-zustali-sami-uvaha-o-extinkci-archaic.pdf"
+        ],
+        [
+          "Nature · příbuznost denisovanských nálezů",
+          "https://www.nature.com/articles/s41586-026-11132-z"
+        ],
         [
           "Australian Museum · Denisované",
           "https://australian.museum/learn/science/human-evolution/the-denisovans/"

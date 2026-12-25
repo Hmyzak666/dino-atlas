@@ -4,7 +4,7 @@ const path = require('node:path');
 const { cards } = require('../evolution.json');
 const { stops, present, span } = require('../evolution.js');
 const { extra, sheets } = require('../scale.json');
-const { geometry } = require('../scene.js');
+const { geometry, dimensions:labels } = require('../scene.js');
 const { dinosaurs, searchCollections } = require('../dinosaurs.json');
 
 function dimensions(name, alpha) {
@@ -66,18 +66,18 @@ for (const s of sheets) {
     for(const [a,b,c,d] of seen) assert.ok(x>=a+c || a>=x+w || y>=b+d || b>=y+h,'Overlapping crops: '+id);
     seen.push(box);
     const measure = extra[id] || animals.get(id).comparison;
-    assert.ok(measure?.valueM > 0 && ['length','shoulder','wingspan'].includes(measure.kind),id);
+    assert.ok(measure?.valueM > 0 && Object.hasOwn(labels,measure.kind),id);
     frames.set(id,{box,measure});
   }
 }
-assert.equal(Object.keys(extra).length,16);
+assert.equal(Object.keys(extra).length,93);
 assert.equal(Object.values(extra).filter(m=>m.exampleOnly).length,5);
 for(const [id,m] of Object.entries(extra)) {
   assert.ok(frames.has(id) && !animals.get(id).comparison && m.note.length>20,id);
   assert.equal(new URL(m.url).protocol,'https:');
   assert.ok(m.spanFraction>0 && m.spanFraction<=1);
 }
-assert.equal(frames.size,249);
+assert.equal(frames.size,326);
 for(const a of dinosaurs) assert.equal(frames.has(a.id),Boolean(a.comparison || extra[a.id]), a.id);
 const pexeso = searchCollections.find(s=>s.terms.includes('pexeso')).ids;
 assert.equal(pexeso.length,32);
@@ -94,7 +94,7 @@ for(let i=0;i<sprites.length;i++) for(let j=0;j<i;j++) {
     for (const n of [0,1]) {
       const m=pair[n].measure, r=animal[n];
       assert.ok(r.h>0 && r.w>0 && r.h<=625.001);
-      const px=m.kind==='shoulder'?r.h:r.w;
+      const px=['shoulder','height','shellHeight','imprint'].includes(m.kind)?r.h:r.w;
       assert.ok(Math.abs(px*(m.spanFraction||1)/scale-m.valueM)<1e-8);
     }
   }

@@ -3,10 +3,20 @@
 (function(root){
   'use strict';
   const W=1800,H=1040;
+  // The measured span can be a shell or body segment. Only the matching
+  // fraction of the drawing represents that distance in the source.
+  const dimensions = {
+    wingspan:'Rozpětí', length:'Délka', shoulder:'V kohoutku', height:'Výška',
+    carapace:'Délka krunýře', standard:'Po kořen ocasu', colony:'Délka kolonie',
+    diameter:'Průměr schránky', shellHeight:'Výška ulity', shellWidth:'Šířka schránky',
+    snout:'Čenich až pánev', headBody:'Bez ocasu', tadpole:'Délka pulce',
+    imprint:'Výška otisku', body:'Délka těla', preserved:'Délka fosilie'
+  };
+  const vertical = kind => ['shoulder','height','shellHeight','imprint'].includes(kind);
   function geometry(items,human) {
     const shapes=items.map(({box,measure:m})=>{
       const fraction=m.spanFraction||1, ratio=box[2]/box[3];
-      const width=m.kind==='shoulder'?m.valueM*ratio/fraction:m.valueM/fraction;
+      const width=vertical(m.kind)?m.valueM*ratio/fraction:m.valueM/fraction;
       return {width,height:width/ratio};
     });
     const personWidth=human*.31, gap=human?44:62;
@@ -36,13 +46,13 @@
       // Explicitly hypothetical examples and shoulder heights stay in the picture.
       for(const a of animals){
         const m=extra[a.id];
-        if(m&&!a.comparison&&!m.exampleOnly&&m.kind!=='shoulder')
+        if(m&&!a.comparison&&!m.exampleOnly&&['length','wingspan'].includes(m.kind))
           a.comparison={...m,confidence:'estimate',note:{cs:m.note}};
       }
     }
     function measure(a){return extra[a.id]||a.comparison;}
     function supports(a){return !!(a&&frames.has(a.id)&&measure(a)?.valueM>0);}
-    const label=m=>({wingspan:'Rozpětí',length:'Délka',shoulder:'V kohoutku'})[m.kind]+' asi '+units(m.valueM)+(m.exampleOnly?' · nejistý model':'');
+    const label=m=>dimensions[m.kind]+' asi '+units(m.valueM)+(m.exampleOnly?' · nejistý model':'');
     const canvas=(w,h)=>{const a=document.createElement('canvas');a.width=w;a.height=h;return a;};
     async function sprite(a) {
       const {src,box}=frames.get(a.id);
@@ -162,7 +172,7 @@
             <button type="button" class="button" data-scene-cm="110">Dítě<br>110 cm</button></div>
           <p id="scene-small" class="scene-note" hidden>Šipka označuje polohu drobného zvířete. Při velkém rozdílu může být menší než jeden bod obrázku.</p>
           <div class="scene-key">${items.map(v=>`<div><strong>${esc(v.name)}</strong>${label(v.measure)}</div>`).join('')}</div>
-          <p class="scene-note">Měřítko vychází z uvedených rozměrů. Postoj i zakřivení těla výsledek ovlivňují.</p>
+          <p class="scene-note">Měřítko vychází z uvedených rozměrů. U části zvířat známe jen rozměr krunýře nebo části těla. Zbytek kresby je přibližný. Postoj i zakřivení těla ovlivňují měřítko.</p>
           ${items.filter(v=>extra[v.id]).map(v=>`<details class="scene-estimate" ${v.measure.exampleOnly?'open':''}><summary>${esc(v.name)} · ${v.measure.exampleOnly?'nejistý model':'odhad'}</summary><p>${esc(v.measure.note)}</p><small>${esc(v.measure.url)}</small></details>`).join('')}
           <button type="button" class="button" id="scene-save">Uložit obrázek PNG</button>
           <span id="scene-status" role="status"></span>`;
@@ -228,6 +238,6 @@
     window.addEventListener('dinoatlas-export',e=>{if($('scene-status'))$('scene-status').textContent=e.detail;});
     return {load,extend,show,clear,supports,setHeight};
   }
-  if(typeof module==='object'&&module.exports)module.exports={geometry};
+  if(typeof module==='object'&&module.exports)module.exports={geometry,dimensions};
   else root.DinoScene={create};
 })(typeof window==='undefined'?globalThis:window);

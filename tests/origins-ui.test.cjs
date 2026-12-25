@@ -45,7 +45,12 @@ async function test(browser) {
     await page.setViewportSize({width,height});
     await checkWidth();
     await shot('origins-time-'+width);
-    await click('[data-origin-mode="tree"]');
+    await click('[data-origin-mode="path"]');
+    assert.equal(await $('.origin-path li').count(),7);
+    assert.equal(await $('.origin-path a').count(),6);
+    await checkWidth();
+    await shot('origins-path-'+width);
+    await click('[data-show-tree]');
     assert.equal(await $('.origin-leaf.living').count(),3);
     await $('.origin-dna').scrollIntoViewIfNeeded();
     await checkWidth();
@@ -78,6 +83,10 @@ async function test(browser) {
   assert.equal(await $('[data-ka="3200"]').getAttribute('aria-pressed'),'true');
   await click('[data-origin-mode="list"]');
   assert.equal(await $('.origin-card').count(),24);
+  for (const [term,id] of [['clovek rozumny','homo-sapiens'],['clovek moudry','homo-sapiens'],['neandertalec','homo-neanderthalensis'],['clovek denisovsky','denisovane'],['denisovci','denisovane']]) {
+    await $('#origin-search').fill(term);
+    assert.equal(await $('.origin-card[data-origin="'+id+'"]').count(),1);
+  }
   await $('#origin-search').fill('vestonice');
   await click('.origin-card[data-origin="homo-sapiens"]');
   await click('#origin-back');
@@ -88,7 +97,7 @@ async function test(browser) {
   await page.evaluate(()=>{location.hash='dinosaurus/tyrannosaurus-rex';});
   await click('#compare-open');
   await $('#scale-only').check();
-  assert.equal(await $('[data-pair]').count(),248);
+  assert.equal(await $('[data-pair]').count(),325);
   await $('#compare-search').fill('triceratops');
   await click('[data-pair="triceratops-horridus"]');
   await $('#scene-canvas').waitFor();
@@ -127,6 +136,12 @@ async function test(browser) {
   await page.evaluate(()=>window.dispatchEvent(new CustomEvent('dinoatlas-export',{detail:'Uloženo'})));
   assert.equal(await $('#scene-status').innerText(),'Uloženo');
   await click('[data-scene-cm="0"]');
+  await click('#compare-change');
+  await $('#compare-search').fill('stupendemys');
+  await click('[data-pair="stupendemys-geographica"]');
+  await $('#scene-canvas').waitFor();
+  assert.match(await $('.scene-key').innerText(),/Délka krunýře/);
+  await shot('scene-carapace');
   await click('#compare-change');
   await $('#compare-search').fill('austrolimulus');
   await click('[data-pair="austrolimulus-fletcheri"]');

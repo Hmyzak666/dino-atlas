@@ -1,5 +1,11 @@
 # Dino Atlas 1.1.0 — souhrn novinek
 
+**25. 12. 2026 · sestavení 1010034**
+
+- **Vývoj člověka → Cesta k nám** ukazuje sedm zastávek od prvních stop lidské větve po dnešek. Klepnutím na portrét otevřeš kartu. Šipkami můžeš procházet šest vybraných karet. U dávných nálezů nedokážeme prokázat přímé předky.
+- Ve vyhledávání fungují i názvy člověk rozumný, neandertálec, člověk denisovský, denisovec a přezdívka Ardi.
+- Ve společném měřítku lze zobrazit dalších 77 zvířat. U dílčích rozměrů obrázek uvádí, co se měřilo. Vysvětlení a zdroj najdeš pod obrázkem.
+
 **24. 12. 2026 · sestavení 1010033** obsahuje původních 445 zvířat a novou samostatnou sekci s 24 kartami. [Devět zvířat z pexesa](#galerie-31) přibylo v sestavení 1010031.
 
 ## Vývoj člověka
@@ -15,9 +21,9 @@
 2. Vyber druhé zvíře. Vyzkoušej třeba tyranosaura a triceratopse nebo mamuta a smilodona. Mezi realistickou rekonstrukcí a siluetami můžeš přepínat i po přiblížení. Obrázkem se dá posouvat prstem. Postavu dospělého nebo dítěte můžeš vypnout.
 3. **Uložit obrázek PNG** uloží celou scénu 1800 × 1040 px včetně jmen, uvedených rozměrů a měřítka i při přiblížení. V Androidu vybereš cílovou složku.
 
-Pro 249 zvířat včetně všech 32 z pexesa je připraveno 30 876 dvojic. Základem je 233 dřívějších rozměrů a 16 doplňků se zdroji. U pěti z nich je délka zvlášť nejistá a slouží jen jako příklad. U 196 zvířat půjde zatím porovnat údaje na kartách bez společné ilustrace.
+Pro 326 zvířat včetně všech 32 z pexesa je připraveno 52 975 dvojic. Základem je 233 dřívějších rozměrů a 93 doplňků se zdroji. U pěti z nich je délka zvlášť nejistá a slouží jen jako příklad. U 119 zvířat půjde zatím porovnat údaje na kartách bez společné ilustrace.
 
-Měřítko vychází z délky, rozpětí křídel nebo výšky v kohoutku podle popisku. Pozice těla a zakřivení ocasu mohou ovlivnit znázornění. Samostatné obrázky jsou rekonstrukce s pomocí AI. U mimořádně velkých rozdílů označuje poloha šipky i živočicha menšího než bod výsledného obrázku.
+Měřítko vychází z délky, rozpětí křídel, výšky nebo rozměru uvedené části těla podle popisku. Pozice těla a zakřivení ocasu mohou ovlivnit znázornění. Samostatné obrázky jsou rekonstrukce s pomocí AI. U mimořádně velkých rozdílů označuje poloha šipky i živočicha menšího než bod výsledného obrázku.
 
 ## Galerie a vyhledávání
 

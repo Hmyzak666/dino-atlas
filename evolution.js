@@ -60,6 +60,7 @@
         <h1 id="origin-heading" tabindex="-1">Vývoj člověka</h1>
         </div><div class="origin-modes" role="group" aria-label="Zobrazení vývoje člověka">
         <button type="button" data-origin-mode="time">Časová osa</button>
+        <button type="button" data-origin-mode="path">Cesta k nám</button>
         <button type="button" data-origin-mode="tree">Rodokmen</button>
         <button type="button" data-origin-mode="list">Všechny karty</button></div>
         <div id="origin-tools"></div><div id="origin-content"></div>
@@ -79,6 +80,11 @@
     function renderMode() {
       element.querySelectorAll('[data-origin-mode]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.originMode===mode)));
       const tools=$('origin-tools');
+      if (mode==='path') {
+        tools.innerHTML='';
+        renderPath();
+        return;
+      }
       tools.innerHTML=mode==='list'? `<label class="origin-search">Jméno, místo nebo nález
         <input type="search" id="origin-search" placeholder="Zkus Lucy nebo Věstonice" value="${esc(term)}" autocomplete="off"></label>` :
         `<div class="origin-time"><div class="origin-step">
@@ -89,6 +95,35 @@
           <div class="origin-ticks">${[[7000,'7 mil. let'],[3200,'Lucy'],[1980,'1,98 mil.'],[90,'90 tis.'],[0,'Dnes']].map(([v,l])=>`<button data-ka="${v}" type="button" aria-label="${date(v)}">${l}</button>`).join('')}</div>
         </div>`;
       update();
+    }
+    // Milestones illustrate traits, not a series of proven parent species.
+    const milestones = [
+      ['sahelanthropus-tchadensis','Před 7 až 6 miliony let','První stopy v Africe','V této době hledáme počátky lidské větve. Lebka z Čadu ukazuje jednoho z možných raných příbuzných. Jeho přesné místo v rodokmenu neznáme.'],
+      ['ardipithecus-ramidus','Před 4 400 000 lety','Na zemi i ve větvích','Ardi se uměla pohybovat po dvou. Palcem u nohy se přitom dokázala přidržet větve.'],
+      ['australopithecus-afarensis','Před 3 200 000 lety','Chůze po dvou','Pánev a koleno Lucy ukazují, že chodila vzpřímeně. Mozek přitom měla mnohem menší než my.'],
+      ['homo-habilis','Před 2 400 000 až 1 400 000 lety','Raní lidé','U některých raných lidí se zvětšil mozek a zmenšily zuby. Kdo přesně stál na počátku našeho rodu, nevíme.'],
+      ['homo-erectus','Asi před 1 900 000 lety','Delší krok','V Africe už žili lidé s dlouhýma nohama a kratšími pažemi, podobně jako máme my. Dokázali ujít velké vzdálenosti.'],
+      [null,'Před vznikem našeho druhu','Více afrických populací','Naši předci žili v různých částech Afriky. Skupiny se po mnoho generací oddělovaly a znovu setkávaly. Pro tuto etapu nemáme jediný jistý portrét.'],
+      ['homo-sapiens','Od doby před 300 tisíci lety dodnes','Náš druh','Z Afriky známe rané nálezy našeho druhu. Dnes k němu patří všichni lidé na Zemi.']
+    ];
+    function pathCards() {
+      return milestones.filter(([id])=>id).map(([id])=>list.find(c=>c.id===id));
+    }
+    function renderPath() {
+      $('origin-content').innerHTML=`<h2>Cesta k nám</h2>
+        <p>Co se postupně měnilo u našich předků? Porovnej si ukázky z různých dob. U starších druhů nevíme jistě, které patří mezi naše přímé předky.</p>
+        <ol class="origin-path">${milestones.map(([id,age,title,story])=>{
+          const c=list.find(item=>item.id===id);
+          return `<li><strong>${age}</strong><h3>${title}</h3>
+            ${c?`<a href="#vyvoj/${id}" data-origin="${id}">${portrait(c)}<span>${esc(c.name)} ›</span></a>`:''}
+            <p>${story}</p></li>`;
+        }).join('')}</ol>
+        <aside class="origin-story"><h3>Kde jsou ostatní?</h3>
+        <p>Neandertálci a denisované tvořili příbuzné větve. S naším druhem měli i společné potomky. Část jejich DNA se tak u některých lidí zachovala dodnes.</p>
+        <button type="button" class="button" data-show-tree>Ukázat větvení před 90 tisíci lety</button></aside>
+        <details class="origin-guide"><summary>Jak jsme vybrali zastávky?</summary>
+        <p>Časové rozestupy nejsou stejné. Data označují stáří vybraných nálezů nebo období. Zdroje najdeš na kartách.</p>
+        <p>Africké populace · Ragsdale a kol., Nature (2023)<br>https://www.nature.com/articles/s41586-023-06055-y</p></details>`;
     }
     function update() {
       let chosen;
@@ -102,7 +137,7 @@
       } else {
         const words=fold(term).split(/\s+/);
         chosen=list.filter(c=>{
-          const text=fold([c.name,c.scientific,c.place,c.title,c.group,c.lead,c.find,c.life,c.diet,c.tools,c.limit,c.id.replace(/-/g,' ')].join(' '));
+          const text=fold([c.name,...(c.aliases||[]),c.scientific,c.place,c.title,c.group,c.lead,c.find,c.life,c.diet,c.tools,c.limit,c.id.replace(/-/g,' ')].join(' '));
           return words.every(w=>text.includes(w));
         });
       }
@@ -160,12 +195,13 @@
         ${low!==high?'<p class="origin-sub">Světlejší úsek ukazuje rozdíl mezi uvedenými odhady výšky.</p>':''}`;
     }
     function detail(c) {
-      const i=list.indexOf(c);
+      const route=mode==='path'&&pathCards().includes(c)?pathCards():list;
+      const i=route.indexOf(c);
       const alt=list.filter(other=>other!==c && other.fromKa>=c.toKa && other.toKa<=c.fromKa);
       element.innerHTML=`<nav class="origin-pager" aria-label="Listovat kartami vývoje">
         <a class="button" id="origin-back" href="#vyvoj">‹ Zpět na vývoj</a>
         <button type="button" class="button" data-card-step="-1" aria-label="Předchozí karta" ${i?'':'disabled'}>‹</button>
-        <small>${i+1}/${list.length}</small><button type="button" class="button" data-card-step="1" aria-label="Další karta" ${i===list.length-1?'disabled':''}>›</button>
+        <small>${i+1}/${route.length}</small><button type="button" class="button" data-card-step="1" aria-label="Další karta" ${i===route.length-1?'disabled':''}>›</button>
       </nav><article class="origin-detail">
         <div class="origin-hero"><figure>${portrait(c,false)}<figcaption>Rekonstrukce s pomocí AI · přesná podoba je nejistá</figcaption></figure>
           <div><p class="eyebrow">${esc(c.group)}</p><h1 id="origin-heading" tabindex="-1">${esc(c.name)}</h1>
@@ -199,6 +235,13 @@
       if(!t||t.disabled)return;
       const d=t.dataset;
       if(t.id==='origin-retry') enter(location.hash);
+      if(t.hasAttribute('data-show-tree')){
+        ka=90;
+        element.querySelector('[data-origin-mode="tree"]').click();
+        $('origin-heading').focus();
+        $('origin-heading').scrollIntoView();
+        return;
+      }
       if(d.originMode){
         mode=d.originMode;
         if(mode==='tree') branch=list.find(c=>present(c,ka)&&c.group!=='Blízcí příbuzní')?.group||'';
@@ -220,7 +263,8 @@
       }
       if(d.origin && !selected) { previousFocus=d.origin;scroll=window.scrollY; }
       if(d.cardStep) {
-        const c=list[list.indexOf(selected)+Number(d.cardStep)];
+        const route=mode==='path'&&pathCards().includes(selected)?pathCards():list;
+        const c=route[route.indexOf(selected)+Number(d.cardStep)];
         if(c) navigate('#vyvoj/'+c.id);
       }
     });

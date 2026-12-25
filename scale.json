@@ -128,6 +128,545 @@
       "url": "https://moabgiants.com/dinosaur/sellosaurus-gracilis/",
       "spanFraction": 1,
       "exampleOnly": true
+    },
+    "paraceratherium": {
+      "valueM": 4.8,
+      "kind": "shoulder",
+      "note": "Odhad pro velkého zástupce rodu Paraceratherium. Výška se měří u předních nohou po vrchol hřbetu. Podíl tohoto rozměru na kresbě je orientační.",
+      "url": "https://paleontologyworld.com/node/811",
+      "spanFraction": 0.86
+    },
+    "deinotherium": {
+      "valueM": 4.5,
+      "kind": "shoulder",
+      "note": "Model velkého jedince. Některé odhady přesahují 4,5 m. Výška se měří u předních nohou po vrchol hřbetu. Podíl tohoto rozměru na kresbě je orientační.",
+      "url": "https://www.mnhn.fr/fr/deinotherium-giganteum",
+      "spanFraction": 0.91
+    },
+    "gastornis": {
+      "valueM": 1.7,
+      "kind": "height",
+      "note": "Výška evropského gastornise závisela i na postoji.",
+      "url": "https://museum.toulouse-metropole.fr/wp-content/uploads/sites/6/2024/12/BC-Biblio_Gastornis_051224_.pdf#page=2",
+      "spanFraction": 1.0
+    },
+    "phorusrhacos": {
+      "valueM": 1.8,
+      "kind": "height",
+      "note": "Ukázková výška v rozmezí 1,4 až 2,4 m. Hodně záleží na držení krku.",
+      "url": "https://www.paleosarium.com/phorusrhacos/",
+      "spanFraction": 1.0
+    },
+    "velejelen": {
+      "valueM": 3.1,
+      "kind": "height",
+      "note": "Výška samce včetně paroží při zvednuté hlavě.",
+      "url": "https://www.kents-cavern.co.uk/uploads/Downloads/irishelk.pdf#page=1",
+      "spanFraction": 1.0
+    },
+    "pratur": {
+      "valueM": 1.8,
+      "kind": "shoulder",
+      "note": "Příklad velkého býka. Krávy bývaly menší. Výška se měří u předních nohou po vrchol hřbetu. Podíl tohoto rozměru na kresbě je orientační.",
+      "url": "https://rewildingeurope.com/wp-content/uploads/2016/01/Aurochs-genetics_summary_final.pdf#page=25",
+      "spanFraction": 0.86
+    },
+    "mastodont-americky": {
+      "valueM": 3.0,
+      "kind": "shoulder",
+      "note": "Přibližná výška dospělého mastodonta amerického. Výška se měří u předních nohou po vrchol hřbetu. Podíl tohoto rozměru na kresbě je orientační.",
+      "url": "https://www.nps.gov/articles/000/mammut_americanum.htm",
+      "spanFraction": 0.94
+    },
+    "medved-kratkocely": {
+      "valueM": 1.5,
+      "kind": "shoulder",
+      "note": "Medvěd stojí na všech čtyřech. Výška se měří u předních nohou po vrchol hřbetu. Podíl tohoto rozměru na kresbě je orientační.",
+      "url": "https://www.desertmuseum.org/fileexchange/fileexchange/bears.pdf#page=24",
+      "spanFraction": 0.96
+    },
+    "moa": {
+      "valueM": 2.0,
+      "kind": "height",
+      "note": "Velké samice rodu Dinornis mohly přesahovat dva metry.",
+      "url": "https://teara.govt.nz/en/moa/page-3",
+      "spanFraction": 1.0
+    },
+    "procoptodon": {
+      "valueM": 2.0,
+      "kind": "height",
+      "note": "Přibližná výška velkého klokana ve vzpřímeném postoji.",
+      "url": "https://enhm.com.au/museum/megafauna/procoptodon-goliah/",
+      "spanFraction": 1.0
+    },
+    "ophthalmosaurus-icenicus": {
+      "valueM": 4.0,
+      "kind": "length",
+      "note": "Délka od špičky čenichu po konec ocasu mírně přesahovala čtyři metry.",
+      "url": "https://bjo.bmj.com/content/bjophthalmol/86/2/130.full.pdf#page=1",
+      "spanFraction": 1.0
+    },
+    "tylosaurus-proriger": {
+      "valueM": 8.24,
+      "kind": "length",
+      "note": "Odhad celkové délky typového exempláře druhu Tylosaurus proriger.",
+      "url": "https://natuurtijdschriften.nl/pub/1039900/Deinsea_2026_1-Erratum-DEF-06072026.pdf#page=1",
+      "spanFraction": 1.0
+    },
+    "megalodon": {
+      "valueM": 15.9,
+      "kind": "length",
+      "note": "Jeden rekonstruovaný jedinec podle modelu Cooper a kol. (2022). O tvaru těla a maximální délce se stále diskutuje.",
+      "url": "https://www.science.org/doi/pdf/10.1126/sciadv.abl6529?download=true#page=2",
+      "spanFraction": 1.0
+    },
+    "xiphactinus-audax": {
+      "valueM": 4.0,
+      "kind": "length",
+      "note": "Velcí jedinci dosahovali délky přes 4 m.",
+      "url": "https://scholars.fhsu.edu/sternberg_photos/52/",
+      "spanFraction": 1.0
+    },
+    "enchodus-petrosus": {
+      "valueM": 1.35,
+      "kind": "length",
+      "note": "Podle neobvykle velkých čelistí z Kansasu mohl jejich majitel měřit přibližně 1,2 až 1,5 m.",
+      "url": "https://oceansofkansas.com/FieldGuide2.html",
+      "spanFraction": 1.0
+    },
+    "jamoytius-kerwoodi": {
+      "valueM": 0.16,
+      "kind": "length",
+      "note": "Popsaní jedinci měřili přibližně 14 až 18 cm.",
+      "url": "https://pdfs.semanticscholar.org/200b/88b25ea3e7d2679de9f69619cbfee0a02599.pdf#page=5",
+      "spanFraction": 1.0
+    },
+    "elasmosaurus-platyurus": {
+      "valueM": 10.3,
+      "kind": "length",
+      "note": "Rekonstrukce celého těla včetně krku a ocasu. Délka závisí na odhadu chybějících částí.",
+      "url": "https://en.wikipedia.org/wiki/Elasmosaurus",
+      "spanFraction": 1.0
+    },
+    "tanystropheus-hydroides": {
+      "valueM": 6.0,
+      "kind": "length",
+      "note": "Velká forma rodu Tanystropheus měla krk dlouhý téměř jako zbytek těla.",
+      "url": "https://serwisnaukowy.uw.edu.pl/en/it-had-an-extraordinarily-long-neck-and-an-apparent-preference-for-what-is-now-poland-researchers-are-still-asking-why/",
+      "spanFraction": 1.0
+    },
+    "pakicetus": {
+      "valueM": 1.5,
+      "kind": "length",
+      "note": "Pro obrázek používáme střed odhadovaného rozmezí jednoho až dvou metrů.",
+      "url": "https://www.nyit.edu/medicine/college-of-osteopathic-medicine/anatomy/evolution-of-dolphins-and-whales/cetacean-family-tree/pakicetus-spp/",
+      "spanFraction": 1.0
+    },
+    "castorocauda-lutrasimilis": {
+      "valueM": 0.425,
+      "kind": "preserved",
+      "note": "Od čenichu po zachovaný konec ocasu měří fosilie 42,5 cm. Živé zvíře bylo ještě o něco delší.",
+      "url": "https://doc.rero.ch/record/13437/files/PAL_E249.pdf#page=4",
+      "spanFraction": 1.0
+    },
+    "megatherium": {
+      "valueM": 5.0,
+      "kind": "length",
+      "note": "Odhad pro Megatherium americanum včetně ocasu.",
+      "url": "https://www.mnhn.fr/fr/paresseux-geant",
+      "spanFraction": 1.0
+    },
+    "glyptodon": {
+      "valueM": 3.0,
+      "kind": "length",
+      "note": "Příklad velkého glyptodonta podle pařížského muzea.",
+      "url": "https://www.mnhn.fr/fr/glyptodonte",
+      "spanFraction": 1.0
+    },
+    "doedicurus": {
+      "valueM": 3.0,
+      "kind": "length",
+      "note": "Délka velkého zástupce rodu Doedicurus i s ocasem.",
+      "url": "https://www.macnconicet.gob.ar/wp-content/uploads/Autoguia-Museo-Argentino-de-Ciencias-Naturales-FINAL.pdf#page=11",
+      "spanFraction": 1.0
+    },
+    "toxodon": {
+      "valueM": 3.0,
+      "kind": "length",
+      "note": "Přibližná délka těla podle bolivijského přehledu fosilií.",
+      "url": "https://biblioteca.uajms.edu.bo/biblioteca/opac_css/doc_num.php?explnum_id=46216#page=35",
+      "spanFraction": 1.0
+    },
+    "elasmotherium": {
+      "valueM": 2.0,
+      "kind": "shoulder",
+      "note": "Velcí jedinci mohli v kohoutku přesáhnout dva metry. Výška se měří u předních nohou po vrchol hřbetu. Podíl tohoto rozměru na kresbě je orientační.",
+      "url": "https://natuurtijdschriften.nl/pub/523514/CRAN2005022001004.pdf#page=4",
+      "spanFraction": 0.81
+    },
+    "dromornis": {
+      "valueM": 3.0,
+      "kind": "height",
+      "note": "Příklad velkého dospělého ptáka druhu Dromornis stirtoni.",
+      "url": "https://australian.museum/learn/australia-over-time/extinct-animals/dromornis-stirtoni/",
+      "spanFraction": 1.0
+    },
+    "raphus-cucullatus": {
+      "valueM": 1.0,
+      "kind": "height",
+      "note": "Odhad výšky dospělého ptáka. Držení těla ovlivňuje výslednou výšku.",
+      "url": "https://oumnh.ox.ac.uk/oxford-dodo-0",
+      "spanFraction": 1.0
+    },
+    "pinguinus-impennis": {
+      "valueM": 0.7,
+      "kind": "height",
+      "note": "Ve vzpřímeném postoji dosahovala přibližně 70 cm.",
+      "url": "https://animaldiversity.org/accounts/Pinguinus_impennis/",
+      "spanFraction": 1.0
+    },
+    "pravlk": {
+      "valueM": 0.74,
+      "kind": "shoulder",
+      "note": "Střed uváděného rozmezí 68 až 80 cm. Výška se měří u předních nohou po vrchol hřbetu. Podíl tohoto rozměru na kresbě je orientační.",
+      "url": "https://www.cpp.edu/sci/geological-sciences/docs/ms-thesis-archive/gillespy-patrick-thesis-2018-final.pdf#page=41",
+      "spanFraction": 0.94
+    },
+    "medved-jeskynni": {
+      "valueM": 1.5,
+      "kind": "shoulder",
+      "note": "Velký dospělý medvěd při postoji na čtyřech. Výška se měří u předních nohou po vrchol hřbetu. Podíl tohoto rozměru na kresbě je orientační.",
+      "url": "https://artsandculture.google.com/story/the-bears-of-chauvet-cave-grotte-chauvet/owWRJA5ZuHCZJA?hl=en",
+      "spanFraction": 0.99
+    },
+    "lev-jeskynni": {
+      "valueM": 1.2,
+      "kind": "shoulder",
+      "note": "Orientační výška jeskynního lva podle muzea Creswell Crags. Výška se měří u předních nohou po vrchol hřbetu. Podíl tohoto rozměru na kresbě je orientační.",
+      "url": "https://www.creswell-crags.org.uk/images/downloads/Ice-Age-Animal-Factsheets.pdf#page=8",
+      "spanFraction": 0.97
+    },
+    "arsinoitherium": {
+      "valueM": 1.84,
+      "kind": "shoulder",
+      "note": "Odhad podle zveřejněné rekonstrukce těla. Výška se měří u předních nohou po vrchol hřbetu. Podíl tohoto rozměru na kresbě je orientační.",
+      "url": "https://commons.wikimedia.org/wiki/File%3AArsinoitherium_by_Ant%C3%B3n.jpg",
+      "spanFraction": 0.87
+    },
+    "mesohippus": {
+      "valueM": 0.61,
+      "kind": "shoulder",
+      "note": "Odhad podle rekonstrukce druhu Mesohippus bairdi. Výška se měří u předních nohou po vrchol hřbetu. Podíl tohoto rozměru na kresbě je orientační.",
+      "url": "https://www.dmr.nd.gov/dmr/sites/www/files/documents/paleontology/pdfs/prehistoric-life-map/Mesohippus-bairdi.pdf#page=1",
+      "spanFraction": 0.79
+    },
+    "daeodon": {
+      "valueM": 1.8,
+      "kind": "shoulder",
+      "note": "Přibližná výška velkého jedince rodu Daeodon. Výška se měří u předních nohou po vrchol hřbetu.",
+      "url": "https://scienceblogs.com/tetrapodzoology/2007/07/11/tet-zoo-picture-of-the-day-23",
+      "spanFraction": 1.0
+    },
+    "uintatherium": {
+      "valueM": 1.5,
+      "kind": "shoulder",
+      "note": "Jeden z publikovaných odhadů pro rod Uintatherium. Výška se měří u předních nohou po vrchol hřbetu. Podíl tohoto rozměru na kresbě je orientační.",
+      "url": "https://en.wikipedia.org/wiki/Uintatherium",
+      "spanFraction": 0.91
+    },
+    "moeritherium": {
+      "valueM": 0.85,
+      "kind": "shoulder",
+      "note": "Pro ilustraci bereme střed rozmezí 70 až 100 cm. Výška se měří u předních nohou po vrchol hřbetu. Podíl tohoto rozměru na kresbě je orientační.",
+      "url": "https://bspg.snsb.de/wp-content/uploads/sites/7/2022/01/77b8b79e.pdf#page=2",
+      "spanFraction": 0.98
+    },
+    "sivatherium": {
+      "valueM": 2.2,
+      "kind": "shoulder",
+      "note": "Výška hřbetu u předních nohou bez hlavy a výrůstků na ní. Výška se měří u předních nohou po vrchol hřbetu. Podíl tohoto rozměru na kresbě je orientační.",
+      "url": "https://blog.everythingdinosaur.com/blog/_archives/2026/08/16",
+      "spanFraction": 0.74
+    },
+    "eohippus": {
+      "valueM": 0.35,
+      "kind": "shoulder",
+      "note": "Příklad drobného raného koně z rozmezí 25 až 50 cm. Výška se měří u předních nohou po vrchol hřbetu. Podíl tohoto rozměru na kresbě je orientační.",
+      "url": "https://www.egyankosh.ac.in/bitstream/123456789/69613/1/Unit-11.pdf#page=5",
+      "spanFraction": 0.78
+    },
+    "homotherium": {
+      "valueM": 1.0,
+      "kind": "shoulder",
+      "note": "U šavlozubé kočky rodu Homotherium se uvádí 90 až 110 cm. Výška se měří u předních nohou po vrchol hřbetu. Podíl tohoto rozměru na kresbě je orientační.",
+      "url": "https://books.ub.uni-heidelberg.de/propylaeum/catalog/view/1006/1718/98116#page=3",
+      "spanFraction": 0.99
+    },
+    "teleoceras": {
+      "valueM": 1.1,
+      "kind": "shoulder",
+      "note": "Příklad druhu Teleoceras major s nápadně krátkými končetinami. Výška se měří u předních nohou po vrchol hřbetu. Podíl tohoto rozměru na kresbě je orientační.",
+      "url": "https://etd.ohiolink.edu/acprod/odb_etd/ws/send_file/send?accession=bgsu1763121922211407&disposition=inline#page=15",
+      "spanFraction": 0.98
+    },
+    "proganochelys-quenstedtii": {
+      "valueM": 0.6,
+      "kind": "carapace",
+      "note": "Hřbetní část krunýře dosahovala délky asi 60 cm. Podíl tohoto rozměru na kresbě je orientační.",
+      "url": "https://doc.rero.ch/record/16517/files/PAL_E3519.pdf",
+      "spanFraction": 0.5
+    },
+    "stupendemys-geographica": {
+      "valueM": 2.86,
+      "kind": "carapace",
+      "note": "Největší popsané krunýře měřily na délku až 2,86 m. Jde o rozměr krunýře bez hlavy a ocasu. Podíl tohoto rozměru na kresbě je orientační.",
+      "url": "https://doi.org/10.1016/j.heliyon.2021.e08591",
+      "spanFraction": 0.81
+    },
+    "puppigerus-camperi": {
+      "valueM": 0.39,
+      "kind": "carapace",
+      "note": "U několika kosterně dospělých belgických jedinců měřil hřbetní krunýř přibližně 38 až 40 cm. Podíl tohoto rozměru na kresbě je orientační.",
+      "url": "https://www.tandfonline.com/doi/pdf/10.1080/02724634.2021.1938590#page=10",
+      "spanFraction": 0.69
+    },
+    "eileanchelys-waldmani": {
+      "valueM": 0.28,
+      "kind": "carapace",
+      "note": "Hřbetní část krunýře měřila zhruba 25 až 30 cm. Podíl tohoto rozměru na kresbě je orientační.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2664364/",
+      "spanFraction": 0.68
+    },
+    "ticinolepis-longaeva": {
+      "valueM": 0.15,
+      "kind": "standard",
+      "note": "Většina nálezů měří 10 až 20 cm od špičky tlamy po kořen ocasu. Největší asi 25 cm bez ocasní ploutve. Podíl tohoto rozměru na kresbě je orientační.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4957996/",
+      "spanFraction": 0.81
+    },
+    "pyrosoma-atlanticum": {
+      "valueM": 0.6,
+      "kind": "colony",
+      "note": "Kolonie může být dlouhá až 60 cm. Jednotliví živočichové v její stěně měří jen několik milimetrů.",
+      "url": "https://www.fisheries.noaa.gov/science-blog/pyrosomes",
+      "spanFraction": 1.0
+    },
+    "parapuzosia-seppenradensis": {
+      "valueM": 1.74,
+      "kind": "diameter",
+      "note": "Schránka nalezená u Seppenrade měří v průměru 1,74 m.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8580234/",
+      "spanFraction": 1.0
+    },
+    "ecphora-gardnerae": {
+      "valueM": 0.11,
+      "kind": "shellHeight",
+      "note": "Ve sbírce Smithsonova institutu je ulita o rozměrech 11 × 9,5 cm.",
+      "url": "https://www.si.edu/object/gastropod%3Anmnheducation_17163677",
+      "spanFraction": 1.0
+    },
+    "vauxia-gracilenta": {
+      "valueM": 0.08,
+      "kind": "height",
+      "note": "Některé exempláře dosahují výšky až 8 cm.",
+      "url": "https://burgess-shale.rom.on.ca/fossils/vauxia-gracilenta/",
+      "spanFraction": 1.0
+    },
+    "lystrosaurus-murrayi": {
+      "valueM": 0.5,
+      "kind": "length",
+      "note": "Orientační délka pro druh Lystrosaurus murrayi. Příbuzné druhy se velikostí lišily.",
+      "url": "https://en.wikipedia.org/wiki/Lystrosaurus",
+      "spanFraction": 1.0
+    },
+    "thrinaxodon-liorhinus": {
+      "valueM": 0.5,
+      "kind": "length",
+      "note": "Přibližná délka dospělého zvířete včetně ocasu.",
+      "url": "https://www.mcgoodwin.net/pages/geobiologyess313.pdf#page=167",
+      "spanFraction": 1.0
+    },
+    "euparkeria-capensis": {
+      "valueM": 0.65,
+      "kind": "length",
+      "note": "Délka podle rekonstrukce těla i s dlouhým ocasem.",
+      "url": "https://bpb-eu-w2.wpmucdn.com/blogs.bristol.ac.uk/dist/5/537/files/2019/07/1985Classification.pdf#page=32",
+      "spanFraction": 1.0
+    },
+    "desmatosuchus-spurensis": {
+      "valueM": 5.0,
+      "kind": "length",
+      "note": "Pro rod Desmatosuchus uvádí Smithsonian délku až pět metrů.",
+      "url": "https://www.naturalhistory.si.edu/sites/default/files/media/file/evolve-or-perish-guidebook-3-12-20.pdf#page=35",
+      "spanFraction": 1.0
+    },
+    "atopodentatus-unicus": {
+      "valueM": 3.0,
+      "kind": "length",
+      "note": "Přibližná délka celé rekonstrukce včetně ocasu.",
+      "url": "https://video.kqed.org/video/the-triassic-reptile-with-two-faces-zzipct/",
+      "spanFraction": 1.0
+    },
+    "koolasuchus-cleelandi": {
+      "valueM": 4.0,
+      "kind": "length",
+      "note": "Odhad pro velkého jedince z Austrálie. Různé rekonstrukce se liší.",
+      "url": "https://museum.wa.gov.au/explore/dinosaur-discovery/cretaceous-amphibians/index.html",
+      "spanFraction": 1.0
+    },
+    "gerrothorax-pulcherrimus": {
+      "valueM": 1.0,
+      "kind": "length",
+      "note": "Přibližná délka plochého těla i s ocasem.",
+      "url": "https://en.wikipedia.org/wiki/Gerrothorax",
+      "spanFraction": 1.0
+    },
+    "archegosaurus-decheni": {
+      "valueM": 1.0,
+      "kind": "length",
+      "note": "Dospělec v publikovaném modelu mírně přesahoval jeden metr.",
+      "url": "https://agris.fao.org/search/en/providers/122193/records/6a96c9badd5645257f1c45f8",
+      "spanFraction": 1.0
+    },
+    "karaurus-sharovi": {
+      "valueM": 0.12,
+      "kind": "snout",
+      "note": "Od špičky čenichu k pánvi měřil asi 12 cm. Podíl tohoto rozměru na kresbě je orientační.",
+      "url": "https://www.ivpp.cas.cn/cbw/gjzdwxb/xbwzxz/200812/W020090813369657880960.pdf",
+      "spanFraction": 0.56
+    },
+    "repenomamus-robustus": {
+      "valueM": 0.412,
+      "kind": "headBody",
+      "note": "Délka od čenichu po kořen ocasu jednoho jedince. Podíl tohoto rozměru na kresbě je orientační.",
+      "url": "https://en.wikipedia.org/wiki/Repenomamus",
+      "spanFraction": 0.72
+    },
+    "adalatherium-hui": {
+      "valueM": 0.508,
+      "kind": "length",
+      "note": "Rozměr vystaveného modelu kostry. Délka živého zvířete je nejistá.",
+      "url": "https://www.trieboldpaleontology.com/mammals/adalatherium-hui",
+      "spanFraction": 1.0
+    },
+    "dermochelys-coriacea": {
+      "valueM": 1.5,
+      "kind": "carapace",
+      "note": "U dnešních kožatek může délka krunýře měřená po oblouku přesáhnout 1,5 m. Přepočet na přímku je přibližný. Podíl tohoto rozměru na kresbě je orientační.",
+      "url": "https://media.fisheries.noaa.gov/dam-migration/leatherback_criticalhabitat_biological-508.pdf#page=7",
+      "spanFraction": 0.69
+    },
+    "chelonia-mydas": {
+      "valueM": 1.0,
+      "kind": "carapace",
+      "note": "Střed rozmezí 80 až 120 cm pro přímou délku krunýře dnešních dospělců. Podíl tohoto rozměru na kresbě je orientační.",
+      "url": "https://media.eaza.net/uploads/2021_Cheloniidae_Sea_Turtles_EAZA_Best_Practice_Guidelines_Approved_b9004c7d17.pdf#page=10",
+      "spanFraction": 0.64
+    },
+    "hesperornis-regalis": {
+      "valueM": 1.8,
+      "kind": "length",
+      "note": "Při potápění měřil pták s nataženým tělem zhruba šest stop.",
+      "url": "https://geokansas.ku.edu/hesperornis-regalis",
+      "spanFraction": 1.0
+    },
+    "ichthyornis-dispar": {
+      "valueM": 0.2,
+      "kind": "length",
+      "note": "Délka podle modelu kostry. Poloha krku může výsledek ovlivnit.",
+      "url": "https://www.trieboldpaleontology.com/birds/ichthyornis-dispar",
+      "spanFraction": 1.0
+    },
+    "confuciusornis-sanctus": {
+      "valueM": 0.5,
+      "kind": "length",
+      "note": "Odhad celkové délky včetně dlouhých per, která nemáme doložená u každého jedince.",
+      "url": "https://en.wikipedia.org/wiki/Confuciusornis",
+      "spanFraction": 1.0
+    },
+    "latonia-gigantea": {
+      "valueM": 0.2,
+      "kind": "snout",
+      "note": "U velkých fosilních žab rodu Latonia se uvádí až 20 cm od čenichu ke kloace. Jednotlivé nálezy tohoto druhu jsou zpravidla oddělené kosti. Podíl tohoto rozměru na kresbě je orientační.",
+      "url": "https://www.fosfarbase.org/~madelaine/Boehme_Sandelzhausen_2010.pdf#page=12",
+      "spanFraction": 0.88
+    },
+    "eopelobates-bayeri": {
+      "valueM": 0.1,
+      "kind": "tadpole",
+      "note": "Největší pulci rodu Eopelobates mohli i s ocasem dosáhnout asi 10 cm. Velikost se během vývoje měnila.",
+      "url": "https://www.nmnhs.com/historia-naturalis-bulgarica/pdfs/hnb-2021-43-3.pdf#page=7",
+      "spanFraction": 1.0
+    },
+    "periarchus-lyelli": {
+      "valueM": 0.09,
+      "kind": "diameter",
+      "note": "Jedna schránka měřila napříč 9 cm, ale vysoká byla jen 1,2 cm.",
+      "url": "https://echinologia.com/galeries/Protoscutellidae/index.html",
+      "spanFraction": 1.0
+    },
+    "venericor-planicosta": {
+      "valueM": 0.09,
+      "kind": "shellWidth",
+      "note": "U jednoho vyobrazeného exempláře ze spodního lutetu uvádí přehled rozměr 90 mm.",
+      "url": "https://www.geoforum.fr/applications/core/interface/file/attachment.php?id=535158&key=fd6cb6d82e05b2f88d52879c2c94c782#page=56",
+      "spanFraction": 1.0
+    },
+    "aulacopleura-koninckii": {
+      "valueM": 0.03,
+      "kind": "carapace",
+      "note": "Vědci popsali i jedince s krunýřem dlouhým přibližně 3 cm.",
+      "url": "https://trilobyte.ucr.edu/sites/default/files/2020-07/fusco_et_al_2004.pdf#page=22",
+      "spanFraction": 1.0
+    },
+    "cryptolithus-tesselatus": {
+      "valueM": 0.03,
+      "kind": "carapace",
+      "note": "Krunýř zástupců tohoto rodu měřil až kolem 3 cm.",
+      "url": "https://www.ordovicianatlas.org/atlas/arthropoda/trilobita/asaphida/trinucleidae/cryptolithus/cryptolithus-tesselatus/",
+      "spanFraction": 1.0
+    },
+    "cretapsara-athanata": {
+      "valueM": 0.002,
+      "kind": "shellWidth",
+      "note": "Krunýř známého jedince je asi 2 mm široký, rozpětí nohou činí přibližně 5 mm. Podíl tohoto rozměru na kresbě je orientační.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8528423/",
+      "spanFraction": 0.36
+    },
+    "megasiphon-thylakos": {
+      "valueM": 0.032,
+      "kind": "imprint",
+      "note": "Zachovaný otisk měří 3,2 cm. Každá z obou trubic zabírá skoro centimetr.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10325964/",
+      "spanFraction": 1.0
+    },
+    "nuucichthys-rhynchocephalus": {
+      "valueM": 0.0324,
+      "kind": "body",
+      "note": "Tělo měřilo 32,4 mm bez vyčnívajícího oka a hrotu na ocase. Na výšku mělo necelých 8 mm. Podíl tohoto rozměru na kresbě je orientační.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11267725/",
+      "spanFraction": 0.94
+    },
+    "isoxys-acutangulus": {
+      "valueM": 0.04,
+      "kind": "carapace",
+      "note": "Hřbetní krunýř měřil přibližně 1 až 4 cm. Podíl tohoto rozměru na kresbě je orientační.",
+      "url": "https://burgess-shale.rom.on.ca/fossils/isoxys-acutangulus/",
+      "spanFraction": 0.95
+    },
+    "pupilla-loessica": {
+      "valueM": 0.003,
+      "kind": "shellHeight",
+      "note": "Výška ulity asi 3 mm.",
+      "url": "https://egqsj.copernicus.org/articles/58/55/2009/egqsj-58-55-2009.pdf",
+      "spanFraction": 1.0
+    },
+    "mesolimulus-walchi": {
+      "valueM": 0.175,
+      "kind": "length",
+      "note": "Rozměr konkrétního exempláře se zachovaným ocasním hrotem.",
+      "url": "https://www.sothebys.com/en/buy/auction/2026/natural-history/horseshoe-crab-fossil-with-trackway",
+      "spanFraction": 1.0
     }
   },
   "sheets": [
@@ -560,6 +1099,139 @@
         "tiktaalik-roseae": [14, 630, 999, 157],
         "edestus-heinrichi": [10, 864, 999, 287],
         "helicoprion-bessonowi": [13, 1208, 999, 291]
+      }
+    },
+    {
+      "src": "scale/add-f3.webp",
+      "width": 1024,
+      "height": 1536,
+      "frames": {
+        "paraceratherium": [28, 7, 443, 291],
+        "deinotherium": [530, 7, 462, 288],
+        "gastornis": [75, 310, 364, 298],
+        "phorusrhacos": [596, 312, 348, 295],
+        "velejelen": [49, 614, 378, 311],
+        "pratur": [530, 629, 464, 284],
+        "mastodont-americky": [25, 939, 465, 267],
+        "medved-kratkocely": [537, 937, 462, 268],
+        "moa": [131, 1217, 267, 316],
+        "procoptodon": [580, 1218, 403, 315]
+      }
+    },
+    {
+      "src": "scale/add-44.webp",
+      "width": 1024,
+      "height": 1536,
+      "frames": {
+        "ophthalmosaurus-icenicus": [10, 80, 494, 185],
+        "tylosaurus-proriger": [521, 112, 494, 133],
+        "megalodon": [9, 345, 494, 248],
+        "xiphactinus-audax": [520, 367, 494, 189],
+        "enchodus-petrosus": [12, 689, 484, 150],
+        "jamoytius-kerwoodi": [519, 732, 496, 74],
+        "elasmosaurus-platyurus": [7, 1006, 497, 129],
+        "tanystropheus-hydroides": [523, 1013, 493, 94],
+        "pakicetus": [10, 1278, 493, 189],
+        "castorocauda-lutrasimilis": [521, 1291, 494, 156]
+      }
+    },
+    {
+      "src": "scale/add-58.webp",
+      "width": 1024,
+      "height": 1536,
+      "frames": {
+        "megatherium": [9, 20, 485, 246],
+        "glyptodon": [527, 12, 483, 256],
+        "doedicurus": [10, 321, 492, 238],
+        "toxodon": [525, 317, 484, 255],
+        "elasmotherium": [13, 623, 487, 265],
+        "dromornis": [575, 605, 394, 293],
+        "raphus-cucullatus": [78, 912, 357, 310],
+        "pinguinus-impennis": [616, 903, 303, 315],
+        "pravlk": [11, 1241, 486, 282],
+        "medved-jeskynni": [513, 1224, 503, 298]
+      }
+    },
+    {
+      "src": "scale/add-9d.webp",
+      "width": 1024,
+      "height": 1536,
+      "frames": {
+        "lev-jeskynni": [10, 47, 489, 242],
+        "arsinoitherium": [531, 15, 481, 274],
+        "mesohippus": [61, 343, 364, 253],
+        "daeodon": [525, 326, 478, 274],
+        "uintatherium": [10, 634, 494, 275],
+        "moeritherium": [532, 671, 477, 239],
+        "sivatherium": [53, 925, 400, 335],
+        "eohippus": [581, 1018, 366, 233],
+        "homotherium": [11, 1289, 486, 237],
+        "teleoceras": [522, 1298, 491, 220]
+      }
+    },
+    {
+      "src": "scale/add-13.webp",
+      "width": 1024,
+      "height": 1536,
+      "frames": {
+        "proganochelys-quenstedtii": [11, 62, 492, 180],
+        "stupendemys-geographica": [520, 46, 492, 209],
+        "puppigerus-camperi": [14, 352, 470, 219],
+        "eileanchelys-waldmani": [529, 359, 485, 178],
+        "ticinolepis-longaeva": [14, 605, 489, 267],
+        "pyrosoma-atlanticum": [527, 675, 483, 124],
+        "parapuzosia-seppenradensis": [90, 879, 326, 307],
+        "ecphora-gardnerae": [678, 869, 211, 325],
+        "vauxia-gracilenta": [121, 1197, 244, 323]
+      }
+    },
+    {
+      "src": "scale/add-c0.webp",
+      "width": 1024,
+      "height": 1536,
+      "frames": {
+        "lystrosaurus-murrayi": [25, 78, 462, 202],
+        "thrinaxodon-liorhinus": [535, 104, 475, 158],
+        "euparkeria-capensis": [9, 414, 494, 152],
+        "desmatosuchus-spurensis": [526, 368, 491, 210],
+        "atopodentatus-unicus": [6, 724, 496, 132],
+        "koolasuchus-cleelandi": [517, 719, 504, 143],
+        "gerrothorax-pulcherrimus": [3, 1019, 503, 133],
+        "archegosaurus-decheni": [518, 1017, 505, 121],
+        "karaurus-sharovi": [517, 1317, 502, 114]
+      }
+    },
+    {
+      "src": "scale/add-ba.webp",
+      "width": 1024,
+      "height": 1536,
+      "frames": {
+        "repenomamus-robustus": [13, 50, 485, 216],
+        "adalatherium-hui": [525, 74, 489, 178],
+        "dermochelys-coriacea": [7, 337, 498, 259],
+        "chelonia-mydas": [523, 354, 491, 225],
+        "hesperornis-regalis": [11, 697, 495, 113],
+        "ichthyornis-dispar": [606, 628, 353, 256],
+        "confuciusornis-sanctus": [13, 953, 489, 232],
+        "latonia-gigantea": [15, 1255, 469, 242],
+        "eopelobates-bayeri": [525, 1324, 488, 75]
+      }
+    },
+    {
+      "src": "scale/add-40.webp",
+      "width": 1024,
+      "height": 1536,
+      "frames": {
+        "periarchus-lyelli": [40, 138, 439, 60],
+        "venericor-planicosta": [542, 35, 436, 235],
+        "aulacopleura-koninckii": [44, 401, 438, 127],
+        "cryptolithus-tesselatus": [562, 315, 404, 288],
+        "cretapsara-athanata": [12, 692, 502, 189],
+        "megasiphon-thylakos": [650, 624, 207, 292],
+        "nuucichthys-rhynchocephalus": [17, 1028, 481, 69],
+        "isoxys-acutangulus": [516, 958, 492, 208],
+        "pupilla-loessica": [183, 1207, 144, 295],
+        "mesolimulus-walchi": [478, 1276, 538, 166]
       }
     }
   ]
